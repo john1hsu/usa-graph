@@ -1822,6 +1822,15 @@
 <https://github.com/john1hsu/usa-graph/id/minor-v-happersett#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/minor-v-happersett/s4> .
 <https://github.com/john1hsu/usa-graph/id/minor-v-happersett#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/minor-v-happersett/s5> .
 <https://github.com/john1hsu/usa-graph/id/minor-v-happersett#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/minor-v-happersett/s6> .
+<https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
+<https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/usa-graph/blob/main/articles/rights-and-law/west-coast-hotel-co-v-parrish.md" .
+<https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s1> .
+<https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s2> .
+<https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s3> .
+<https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s4> .
+<https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s5> .
+<https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s6> .
 <https://github.com/john1hsu/usa-graph/id/apollo-11#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://github.com/john1hsu/usa-graph/id/apollo-11#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/usa-graph/id/apollo-11> .
 <https://github.com/john1hsu/usa-graph/id/apollo-11#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/usa-graph/blob/main/articles/science-and-innovation/apollo-11.md" .
@@ -27582,6 +27591,148 @@
   <https://github.com/john1hsu/usa-graph/id/source/minor-v-happersett/s6> <https://schema.org/url> <https://constitutioncenter.org/blog/on-this-day-supreme-court-refuses-women-right-to-vote> .
 }
 
+<https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish#graph> {
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s1> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s1> <http://purl.org/dc/terms/publisher> "Supreme Court of the United States, via GovInfo (U.S. Government Publishing Office)" .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s1> <http://purl.org/dc/terms/title> "U.S. Reports: West Coast Hotel Co. v. Parrish, 300 U.S. 379 (1937)" .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s1> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "primary" .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s1> <https://schema.org/url> <https://www.govinfo.gov/content/pkg/USREPORTS-300/pdf/USREPORTS-300-379.pdf> .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s2> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s2> <http://purl.org/dc/terms/publisher> "Washington Secretary of State, Legacy Washington (Bob Young)" .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s2> <http://purl.org/dc/terms/title> "Working Class Shero: Elsie Parrish" .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s2> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s2> <https://schema.org/url> <https://www2.sos.wa.gov/_assets/legacy/aotc/elsie-parrish.pdf> .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s3> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s3> <http://purl.org/dc/terms/publisher> "Journal of Legal Analysis 2, no. 1 (2010) (Daniel E. Ho and Kevin M. Quinn)" .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s3> <http://purl.org/dc/terms/title> "Did a Switch in Time Save Nine?" .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s3> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "peer-reviewed" .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s3> <https://schema.org/url> <https://dho.stanford.edu/wp-content/uploads/Switch.pdf> .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s4> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s4> <http://purl.org/dc/terms/publisher> "National Constitution Center, Supreme Court Case Library" .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s4> <http://purl.org/dc/terms/title> "West Coast Hotel Co. v. Parrish (1937)" .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s4> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "institutional" .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s4> <https://schema.org/url> <https://constitutioncenter.org/the-constitution/supreme-court-case-library/west-coast-hotel-co-v-parrish> .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s5> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s5> <http://purl.org/dc/terms/publisher> "National Constitution Center, Constitution Daily" .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s5> <http://purl.org/dc/terms/title> "How FDR lost his brief war on the Supreme Court" .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s5> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "institutional" .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s5> <https://schema.org/url> <https://constitutioncenter.org/blog/how-fdr-lost-his-brief-war-on-the-supreme-court-2> .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s6> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s6> <http://purl.org/dc/terms/publisher> "Wenatchee Valley Museum & Cultural Center (Chris Rader and Margie Jones)" .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s6> <http://purl.org/dc/terms/title> "Wenatchee Chambermaid's Lawsuit Helps Set National Minimum Wage Policy" .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s6> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "museum" .
+  <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s6> <https://schema.org/url> <https://www.wenatcheevalleymuseum.org/?p=56219> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Misconception> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/misconception> <https://github.com/john1hsu/usa-graph/ontology#fact> "The justices voted on Parrish in conference on December 19, 1936, with Roberts on the side upholding the law, weeks before Roosevelt unveiled the plan on February 5, 1937; only the announcement came afterward." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/misconception> <https://github.com/john1hsu/usa-graph/ontology#myth> "Justice Owen Roberts switched his vote in Parrish to head off Roosevelt's court-packing plan." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/misconception> <https://github.com/john1hsu/usa-graph/ontology#why> "Because the public first learned of the decision in March 1937, it looked like a response to the plan; historians who discount that link still debate whether the 1936 election or legal reasoning moved Roberts." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/review/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/review/1> <http://www.w3.org/2000/01/rdf-schema#label> "Why did Elsie Parrish's claim for about $216 in back pay become a test of the Constitution?" .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/review/1> <https://github.com/john1hsu/usa-graph/ontology#answer> "Her claim depended on Washington's 1913 minimum wage law for women, and the hotel argued that such laws violated the liberty of contract protected by the Fourteenth Amendment's Due Process Clause, as the Court had held in Adkins; deciding her case meant deciding whether Adkins still stood." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/review/1> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/review/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/review/2> <http://www.w3.org/2000/01/rdf-schema#label> "How did Chief Justice Hughes answer the argument that minimum wage laws violated freedom of contract?" .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/review/2> <https://github.com/john1hsu/usa-graph/ontology#answer> "He wrote that the Constitution protects liberty, not freedom of contract as such, and that liberty is subject to reasonable regulation in the public interest; protecting women from exploitative employers was reasonable, and underpaying workers shifted the cost of their support onto the community." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/review/2> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/review/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/review/3> <http://www.w3.org/2000/01/rdf-schema#label> "Why do many historians doubt that the court-packing plan caused the \"switch in time\"?" .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/review/3> <https://github.com/john1hsu/usa-graph/ontology#answer> "The conference vote in which Roberts sided with upholding the law took place on December 19, 1936, before Roosevelt announced the plan on February 5, 1937; the plan could not have caused a vote already cast, though some scholars argue the 1936 election may have influenced him." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/review/3> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/10> <http://www.w3.org/2000/01/rdf-schema#label> "The Court announces its 5–4 decision upholding the Washington law and overruling Adkins." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/10> <https://github.com/john1hsu/usa-graph/ontology#date> "1937-03-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/11> <http://www.w3.org/2000/01/rdf-schema#label> "The Senate sets aside the court-packing bill for good." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/11> <https://github.com/john1hsu/usa-graph/ontology#date> "1937-07"^^<http://www.w3.org/2001/XMLSchema#gYearMonth> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/1> <http://www.w3.org/2000/01/rdf-schema#label> "Washington's legislature passes a minimum wage law for women and minors, creating an Industrial Welfare Commission to set wage standards." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/1> <https://github.com/john1hsu/usa-graph/ontology#date> "1913"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/2> <http://www.w3.org/2000/01/rdf-schema#label> "Elsie Parrish begins work as a chambermaid at the Cascadian Hotel in Wenatchee, owned by the West Coast Hotel Company." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/2> <https://github.com/john1hsu/usa-graph/ontology#date> "1933-08"^^<http://www.w3.org/2001/XMLSchema#gYearMonth> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/3> <http://www.w3.org/2000/01/rdf-schema#label> "Parrish and her husband sue the hotel company in Chelan County for back pay owed under the state minimum wage." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/3> <https://github.com/john1hsu/usa-graph/ontology#date> "1935-06-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/4> <http://www.w3.org/2000/01/rdf-schema#label> "Superior Court Judge William O. Parr, relying on Adkins, rules the state minimum wage unconstitutional." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/4> <https://github.com/john1hsu/usa-graph/ontology#date> "1935-10"^^<http://www.w3.org/2001/XMLSchema#gYearMonth> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/5> <http://www.w3.org/2000/01/rdf-schema#label> "The Washington Supreme Court unanimously reverses and upholds the law." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/5> <https://github.com/john1hsu/usa-graph/ontology#date> "1936-04-02"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/6> <http://www.w3.org/2000/01/rdf-schema#label> "In Morehead v. New York ex rel. Tipaldo, a 5–4 Court strikes down New York's minimum wage law for women." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/6> <https://github.com/john1hsu/usa-graph/ontology#date> "1936-06"^^<http://www.w3.org/2001/XMLSchema#gYearMonth> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/7> <http://www.w3.org/2000/01/rdf-schema#label> "The U.S. Supreme Court hears two days of argument in West Coast Hotel Co. v. Parrish." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/7> <https://github.com/john1hsu/usa-graph/ontology#date> "1936-12-16"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/8> <http://www.w3.org/2000/01/rdf-schema#label> "At conference the justices split 4–4, with Justice Stone absent in the hospital; the vote is held until he returns." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/8> <https://github.com/john1hsu/usa-graph/ontology#date> "1936-12-19"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/9> <http://www.w3.org/2000/01/rdf-schema#label> "President Franklin D. Roosevelt unveils his plan to add justices to the Court." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/9> <https://github.com/john1hsu/usa-graph/ontology#date> "1937-02-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://purl.org/dc/terms/created> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#CourtCase> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2000/01/rdf-schema#label> "West Coast Hotel Co. v. Parrish" .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#altLabel> "300 U.S. 379 (1937)" .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#altLabel> "Elsie Parrish case" .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#altLabel> "Parrish v. West Coast Hotel Co." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#altLabel> "the Wenatchee chambermaid case" .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/usa-graph/id/due-process> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#definition> "The 5–4 Supreme Court decision of March 29, 1937, that upheld Washington State's minimum wage law for women, brought by Wenatchee hotel chambermaid Elsie Parrish, and overruled Adkins v. Children's Hospital, ending the era in which the Court used \"freedom of contract\" to strike down wage laws." .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/usa-graph/id/scheme/rights-and-law> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#prefLabel> "West Coast Hotel Co. v. Parrish" .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/adkins-v-childrens-hospital> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/elsie-parrish> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/franklin-d-roosevelt> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/george-sutherland> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/great-depression> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/judicial-procedures-reform-bill-of-1937> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/lochner-v-new-york> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/minimum-wage> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/morehead-v-new-york-ex-rel-tipaldo> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/new-deal> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/owen-roberts> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/supreme-court-of-the-united-states> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/switch-in-time-that-saved-nine> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/washington> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s1> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s2> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s3> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s4> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s5> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s6> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#authoredBy> <https://github.com/john1hsu/usa-graph/id/charles-evans-hughes> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#contrastsWith> <https://github.com/john1hsu/usa-graph/id/lochner-v-new-york> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#domain> "rights-and-law" .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#evidenceStatus> "interpretive" .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#file> "articles/rights-and-law/west-coast-hotel-co-v-parrish.md" .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#interprets> <https://github.com/john1hsu/usa-graph/id/due-process> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#interprets> <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#level> "intermediate" .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#misconception> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/misconception> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#overturns> <https://github.com/john1hsu/usa-graph/id/adkins-v-childrens-hospital> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/10> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/11> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/1> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/2> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/3> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/4> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/5> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/6> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/7> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/8> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/9> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://schema.org/startDate> "1937-03-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+}
+
 <https://github.com/john1hsu/usa-graph/id/apollo-11#graph> {
   <https://github.com/john1hsu/usa-graph/id/apollo-11/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Misconception> .
   <https://github.com/john1hsu/usa-graph/id/apollo-11/misconception> <https://github.com/john1hsu/usa-graph/ontology#fact> "Physical evidence still testifies to the landing — astronomers continue to bounce lasers off the retroreflector the crew set up, and NASA's Lunar Reconnaissance Orbiter has photographed the abandoned descent stage and the astronauts' footpaths." .
@@ -32965,8 +33116,12 @@
   <https://github.com/john1hsu/usa-graph/id/act-prohibiting-importation-of-slaves> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/thomas-jefferson> .
   <https://github.com/john1hsu/usa-graph/id/adams-onis-treaty> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/monroe-doctrine> .
   <https://github.com/john1hsu/usa-graph/id/adams-onis-treaty> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/louisiana-purchase> .
+  <https://github.com/john1hsu/usa-graph/id/adkins-v-childrens-hospital> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Document> .
+  <https://github.com/john1hsu/usa-graph/id/adkins-v-childrens-hospital> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/adkins-v-childrens-hospital> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/minimum-wage> .
   <https://github.com/john1hsu/usa-graph/id/adkins-v-childrens-hospital> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/nineteenth-amendment> .
+  <https://github.com/john1hsu/usa-graph/id/adkins-v-childrens-hospital> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
+  <https://github.com/john1hsu/usa-graph/id/adkins-v-childrens-hospital> <https://github.com/john1hsu/usa-graph/ontology#overturnedBy> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/affordable-care-act/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/affordable-care-act/review/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/affordable-care-act/review/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
@@ -33226,6 +33381,7 @@
   <https://github.com/john1hsu/usa-graph/id/american-civil-war> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> .
   <https://github.com/john1hsu/usa-graph/id/american-civil-war> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/voting-rights-act-of-1965> .
   <https://github.com/john1hsu/usa-graph/id/american-civil-war> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/w-e-b-du-bois> .
+  <https://github.com/john1hsu/usa-graph/id/american-civil-war> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/american-colonization-society> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/abolitionism> .
   <https://github.com/john1hsu/usa-graph/id/american-colonization-society> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/star-spangled-banner> .
   <https://github.com/john1hsu/usa-graph/id/american-colonization-society> <https://github.com/john1hsu/usa-graph/ontology#hasMember> <https://github.com/john1hsu/usa-graph/id/james-madison> .
@@ -33708,6 +33864,7 @@
   <https://github.com/john1hsu/usa-graph/id/bill-of-rights> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/united-states-constitution> .
   <https://github.com/john1hsu/usa-graph/id/bill-of-rights> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/due-process> .
   <https://github.com/john1hsu/usa-graph/id/bill-of-rights> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/due-process> .
+  <https://github.com/john1hsu/usa-graph/id/bill-of-rights> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/bill-of-rights> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/james-madison> .
   <https://github.com/john1hsu/usa-graph/id/bill-of-rights> <https://github.com/john1hsu/usa-graph/ontology#hasPart> <https://github.com/john1hsu/usa-graph/id/due-process> .
   <https://github.com/john1hsu/usa-graph/id/bill-of-rights> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/articles-of-confederation> .
@@ -34000,6 +34157,9 @@
   <https://github.com/john1hsu/usa-graph/id/chae-chan-ping-v-united-states> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/chinese-exclusion-act> .
   <https://github.com/john1hsu/usa-graph/id/charles-cornwallis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/battle-of-the-capes> .
   <https://github.com/john1hsu/usa-graph/id/charles-cotesworth-pinckney> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/xyz-affair> .
+  <https://github.com/john1hsu/usa-graph/id/charles-evans-hughes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/charles-evans-hughes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Person> .
+  <https://github.com/john1hsu/usa-graph/id/charles-evans-hughes> <https://github.com/john1hsu/usa-graph/ontology#authored> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/charles-thomson> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/charles-thomson> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Person> .
   <https://github.com/john1hsu/usa-graph/id/charles-thomson> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/e-pluribus-unum> .
@@ -34836,8 +34996,11 @@
   <https://github.com/john1hsu/usa-graph/id/due-process> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> .
   <https://github.com/john1hsu/usa-graph/id/due-process> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/reconstruction-amendments> .
   <https://github.com/john1hsu/usa-graph/id/due-process> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/united-states-constitution> .
+  <https://github.com/john1hsu/usa-graph/id/due-process> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
+  <https://github.com/john1hsu/usa-graph/id/due-process> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/due-process> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/bill-of-rights> .
   <https://github.com/john1hsu/usa-graph/id/due-process> <https://github.com/john1hsu/usa-graph/ontology#contrastsWith> <https://github.com/john1hsu/usa-graph/id/equal-protection> .
+  <https://github.com/john1hsu/usa-graph/id/due-process> <https://github.com/john1hsu/usa-graph/ontology#interpretedIn> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/due-process> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/minimum-wage> .
   <https://github.com/john1hsu/usa-graph/id/due-process> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/obergefell-v-hodges> .
   <https://github.com/john1hsu/usa-graph/id/due-process> <https://github.com/john1hsu/usa-graph/ontology#protectedBy> <https://github.com/john1hsu/usa-graph/id/bill-of-rights> .
@@ -35010,6 +35173,7 @@
   <https://github.com/john1hsu/usa-graph/id/ellis-island> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/angel-island-immigration-station> .
   <https://github.com/john1hsu/usa-graph/id/ellis-island> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/immigration-to-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/ellis-island> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/new-york-city> .
+  <https://github.com/john1hsu/usa-graph/id/elsie-parrish> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/elwood-mead> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/hoover-dam> .
   <https://github.com/john1hsu/usa-graph/id/emancipation-proclamation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/abolitionism> .
   <https://github.com/john1hsu/usa-graph/id/emancipation-proclamation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/abraham-lincoln> .
@@ -35290,6 +35454,7 @@
   <https://github.com/john1hsu/usa-graph/id/founding-documents-of-the-united-states> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/mcculloch-v-maryland> .
   <https://github.com/john1hsu/usa-graph/id/founding-documents-of-the-united-states> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/treaty-of-paris-1783> .
   <https://github.com/john1hsu/usa-graph/id/founding-documents-of-the-united-states> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/united-states-constitution> .
+  <https://github.com/john1hsu/usa-graph/id/founding-documents-of-the-united-states> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment/review/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment/review/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
@@ -35315,6 +35480,7 @@
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/equal-protection> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/due-process> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/equal-protection> .
+  <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/african-americans> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/american-civil-war> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/bill-of-rights> .
@@ -35336,6 +35502,7 @@
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#interpretedIn> <https://github.com/john1hsu/usa-graph/id/minor-v-happersett> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#interpretedIn> <https://github.com/john1hsu/usa-graph/id/obergefell-v-hodges> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#interpretedIn> <https://github.com/john1hsu/usa-graph/id/plessy-v-ferguson> .
+  <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#interpretedIn> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/brown-v-board-of-education> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/desegregation-of-little-rock-central-high-school> .
@@ -35354,6 +35521,7 @@
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/susan-b-anthony> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/voting-rights-act-of-1965> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/w-e-b-du-bois> .
+  <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/reconstruction-era> .
   <https://github.com/john1hsu/usa-graph/id/fourth-amendment> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/bill-of-rights> .
@@ -35414,6 +35582,7 @@
   <https://github.com/john1hsu/usa-graph/id/franklin-d-roosevelt> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/supreme-court-of-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/franklin-d-roosevelt> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/thanksgiving> .
   <https://github.com/john1hsu/usa-graph/id/franklin-d-roosevelt> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/third-locks-project> .
+  <https://github.com/john1hsu/usa-graph/id/franklin-d-roosevelt> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/franklin-d-roosevelt> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/winged-figures-of-the-republic> .
   <https://github.com/john1hsu/usa-graph/id/franklin-d-roosevelt> <https://github.com/john1hsu/usa-graph/ontology#introduced> <https://github.com/john1hsu/usa-graph/id/good-neighbor-policy> .
   <https://github.com/john1hsu/usa-graph/id/franklin-d-roosevelt> <https://github.com/john1hsu/usa-graph/ontology#introduced> <https://github.com/john1hsu/usa-graph/id/new-deal> .
@@ -35549,6 +35718,7 @@
   <https://github.com/john1hsu/usa-graph/id/george-f-kennan> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/cold-war> .
   <https://github.com/john1hsu/usa-graph/id/george-mason> <https://github.com/john1hsu/usa-graph/ontology#influenced> <https://github.com/john1hsu/usa-graph/id/bill-of-rights> .
   <https://github.com/john1hsu/usa-graph/id/george-percy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/starving-time> .
+  <https://github.com/john1hsu/usa-graph/id/george-sutherland> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/george-w-bush> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/department-of-homeland-security> .
   <https://github.com/john1hsu/usa-graph/id/george-w-bush> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/great-recession> .
   <https://github.com/john1hsu/usa-graph/id/george-w-bush> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/september-11-attacks> .
@@ -35705,6 +35875,7 @@
   <https://github.com/john1hsu/usa-graph/id/great-depression> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/great-recession> .
   <https://github.com/john1hsu/usa-graph/id/great-depression> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/hollywood> .
   <https://github.com/john1hsu/usa-graph/id/great-depression> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/minimum-wage> .
+  <https://github.com/john1hsu/usa-graph/id/great-depression> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/great-depression> <https://github.com/john1hsu/usa-graph/ontology#contrastsWith> <https://github.com/john1hsu/usa-graph/id/great-recession> .
   <https://github.com/john1hsu/usa-graph/id/great-depression> <https://github.com/john1hsu/usa-graph/ontology#periodOf> <https://github.com/john1hsu/usa-graph/id/dust-bowl> .
   <https://github.com/john1hsu/usa-graph/id/great-depression> <https://github.com/john1hsu/usa-graph/ontology#periodOf> <https://github.com/john1hsu/usa-graph/id/new-deal> .
@@ -36727,6 +36898,7 @@
   <https://github.com/john1hsu/usa-graph/id/joseph-rainey> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/house-of-representatives> .
   <https://github.com/john1hsu/usa-graph/id/judicial-procedures-reform-bill-of-1937> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/new-deal> .
   <https://github.com/john1hsu/usa-graph/id/judicial-procedures-reform-bill-of-1937> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/supreme-court-of-the-united-states> .
+  <https://github.com/john1hsu/usa-graph/id/judicial-procedures-reform-bill-of-1937> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/judicial-review/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/judicial-review/review/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/judicial-review/review/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
@@ -36996,6 +37168,8 @@
   <https://github.com/john1hsu/usa-graph/id/little-rock> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Place> .
   <https://github.com/john1hsu/usa-graph/id/little-rock> <https://github.com/john1hsu/usa-graph/ontology#siteOf> <https://github.com/john1hsu/usa-graph/id/desegregation-of-little-rock-central-high-school> .
   <https://github.com/john1hsu/usa-graph/id/lochner-v-new-york> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/due-process> .
+  <https://github.com/john1hsu/usa-graph/id/lochner-v-new-york> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
+  <https://github.com/john1hsu/usa-graph/id/lochner-v-new-york> <https://github.com/john1hsu/usa-graph/ontology#contrastsWith> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/logan-act> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/xyz-affair> .
   <https://github.com/john1hsu/usa-graph/id/lone-wolf-v-hitchcock> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/dawes-act> .
   <https://github.com/john1hsu/usa-graph/id/lorenzo-dow-turner> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/gullah-geechee> .
@@ -37377,6 +37551,7 @@
   <https://github.com/john1hsu/usa-graph/id/minimum-wage> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/labor-law-in-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/minimum-wage> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/labor-movement> .
   <https://github.com/john1hsu/usa-graph/id/minimum-wage> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/triangle-shirtwaist-factory-fire> .
+  <https://github.com/john1hsu/usa-graph/id/minimum-wage> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/minimum-wage> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/articles-of-confederation> .
   <https://github.com/john1hsu/usa-graph/id/minimum-wage> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/constitutional-convention> .
   <https://github.com/john1hsu/usa-graph/id/minimum-wage> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/declaration-of-independence> .
@@ -37546,6 +37721,7 @@
   <https://github.com/john1hsu/usa-graph/id/montgomery> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/wright-company-school-of-aviation> .
   <https://github.com/john1hsu/usa-graph/id/montgomery> <https://github.com/john1hsu/usa-graph/ontology#siteOf> <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> .
   <https://github.com/john1hsu/usa-graph/id/moon-landing-hoax-myth> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/apollo-11> .
+  <https://github.com/john1hsu/usa-graph/id/morehead-v-new-york-ex-rel-tipaldo> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/morrill-act-of-1890> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/morrill-land-grant-college-act> .
   <https://github.com/john1hsu/usa-graph/id/morrill-land-grant-college-act/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/morrill-land-grant-college-act/review/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
@@ -37834,6 +38010,7 @@
   <https://github.com/john1hsu/usa-graph/id/new-deal> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/servicemens-readjustment-act-of-1944> .
   <https://github.com/john1hsu/usa-graph/id/new-deal> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/stock-market-crash-of-1929> .
   <https://github.com/john1hsu/usa-graph/id/new-deal> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/triangle-shirtwaist-factory-fire> .
+  <https://github.com/john1hsu/usa-graph/id/new-deal> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/new-deal> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/winged-figures-of-the-republic> .
   <https://github.com/john1hsu/usa-graph/id/new-deal> <https://github.com/john1hsu/usa-graph/ontology#hasPart> <https://github.com/john1hsu/usa-graph/id/social-security-act> .
   <https://github.com/john1hsu/usa-graph/id/new-deal> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/great-depression> .
@@ -38125,6 +38302,7 @@
   <https://github.com/john1hsu/usa-graph/id/outer-continental-shelf-lands-act> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/bureau-of-ocean-energy-management> .
   <https://github.com/john1hsu/usa-graph/id/outer-continental-shelf-lands-act> <https://github.com/john1hsu/usa-graph/ontology#influenced> <https://github.com/john1hsu/usa-graph/id/bureau-of-ocean-energy-management> .
   <https://github.com/john1hsu/usa-graph/id/overthrow-of-the-hawaiian-kingdom> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/hawaii> .
+  <https://github.com/john1hsu/usa-graph/id/owen-roberts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/pacific-ocean> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/pacific-ocean> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Place> .
   <https://github.com/john1hsu/usa-graph/id/pacific-ocean> <https://github.com/john1hsu/usa-graph/ontology#contains> <https://github.com/john1hsu/usa-graph/id/hawaii> .
@@ -38541,6 +38719,7 @@
   <https://github.com/john1hsu/usa-graph/id/reconstruction-amendments> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/fifteenth-amendment> .
   <https://github.com/john1hsu/usa-graph/id/reconstruction-amendments> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> .
   <https://github.com/john1hsu/usa-graph/id/reconstruction-amendments> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> .
+  <https://github.com/john1hsu/usa-graph/id/reconstruction-amendments> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/reconstruction-amendments> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/reconstruction-era> .
   <https://github.com/john1hsu/usa-graph/id/reconstruction-era-national-historical-park> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/reconstruction-era> .
   <https://github.com/john1hsu/usa-graph/id/reconstruction-era/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
@@ -39019,6 +39198,7 @@
   <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/underground-railroad> .
   <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/voting-rights-act-of-1965> .
   <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/w-e-b-du-bois> .
+  <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/womens-suffrage-movement> .
   <https://github.com/john1hsu/usa-graph/id/smith-lever-act> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/morrill-land-grant-college-act> .
   <https://github.com/john1hsu/usa-graph/id/smithsonian-institution> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/apollo-11> .
@@ -39289,6 +39469,7 @@
   <https://github.com/john1hsu/usa-graph/id/susan-b-anthony> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/susan-b-anthony> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> .
   <https://github.com/john1hsu/usa-graph/id/susquehanna-river> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/chesapeake-bay> .
+  <https://github.com/john1hsu/usa-graph/id/switch-in-time-that-saved-nine> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/taft-hartley-act> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/labor-movement> .
   <https://github.com/john1hsu/usa-graph/id/taliban> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/war-in-afghanistan> .
   <https://github.com/john1hsu/usa-graph/id/talleyrand> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/xyz-affair> .
@@ -39629,6 +39810,7 @@
   <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/susan-b-anthony> .
   <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/voting-rights-act-of-1965> .
   <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/w-e-b-du-bois> .
+  <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/abolitionism> .
   <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/american-civil-war> .
   <https://github.com/john1hsu/usa-graph/id/thomas-dale> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
@@ -39999,6 +40181,7 @@
   <https://github.com/john1hsu/usa-graph/id/united-states-constitution> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/due-process> .
   <https://github.com/john1hsu/usa-graph/id/united-states-constitution> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/federalism> .
   <https://github.com/john1hsu/usa-graph/id/united-states-constitution> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/mcculloch-v-maryland> .
+  <https://github.com/john1hsu/usa-graph/id/united-states-constitution> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/united-states-constitution> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/federalist-papers> .
   <https://github.com/john1hsu/usa-graph/id/united-states-constitution> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/frederick-douglass> .
   <https://github.com/john1hsu/usa-graph/id/united-states-constitution> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/fugitive-slave-act-of-1850> .
@@ -40391,11 +40574,37 @@
   <https://github.com/john1hsu/usa-graph/id/washington-dc> <https://github.com/john1hsu/usa-graph/ontology#contains> <https://github.com/john1hsu/usa-graph/id/united-states-congress> .
   <https://github.com/john1hsu/usa-graph/id/washington-dc> <https://github.com/john1hsu/usa-graph/ontology#siteOf> <https://github.com/john1hsu/usa-graph/id/war-of-1812> .
   <https://github.com/john1hsu/usa-graph/id/washington-wooden-teeth-myth> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/george-washington> .
+  <https://github.com/john1hsu/usa-graph/id/washington> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> .
   <https://github.com/john1hsu/usa-graph/id/wernher-von-braun> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/apollo-11> .
   <https://github.com/john1hsu/usa-graph/id/wesberry-v-sanders> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/reynolds-v-sims> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/review/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/review/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/review/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Document> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/bill-of-rights> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/due-process> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/founding-documents-of-the-united-states> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/reconstruction-amendments> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/united-states-constitution> .
   <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/due-process> .
-  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/supreme-court-of-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#influenced> <https://github.com/john1hsu/usa-graph/id/minimum-wage> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/american-civil-war> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> .
+  <https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> .
   <https://github.com/john1hsu/usa-graph/id/west-virginia-state-board-of-education-v-barnette> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/west-virginia-state-board-of-education-v-barnette> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/pledge-of-allegiance> .
   <https://github.com/john1hsu/usa-graph/id/west-virginia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .

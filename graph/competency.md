@@ -124,7 +124,7 @@ _Which nodes are myths, contested or open to competing interpretations, and what
 | `us:george-washington` | interpretive |  |
 | `us:gilded-age` | interpretive |  |
 
-…and 60 more.
+…and 61 more.
 
 ## Places with nothing tied to them (gap)
 

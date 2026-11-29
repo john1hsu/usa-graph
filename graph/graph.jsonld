@@ -44253,6 +44253,90 @@
    "uso:sourceType": "government"
   },
   {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s1",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Supreme Court of the United States, via GovInfo (U.S. Government Publishing Office)",
+   "dcterms:title": "U.S. Reports: West Coast Hotel Co. v. Parrish, 300 U.S. 379 (1937)",
+   "schema:url": {
+    "@id": "https://www.govinfo.gov/content/pkg/USREPORTS-300/pdf/USREPORTS-300-379.pdf"
+   },
+   "uso:sourceType": "primary"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s2",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Washington Secretary of State, Legacy Washington (Bob Young)",
+   "dcterms:title": "Working Class Shero: Elsie Parrish",
+   "schema:url": {
+    "@id": "https://www2.sos.wa.gov/_assets/legacy/aotc/elsie-parrish.pdf"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s3",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Journal of Legal Analysis 2, no. 1 (2010) (Daniel E. Ho and Kevin M. Quinn)",
+   "dcterms:title": "Did a Switch in Time Save Nine?",
+   "schema:url": {
+    "@id": "https://dho.stanford.edu/wp-content/uploads/Switch.pdf"
+   },
+   "uso:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s4",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "National Constitution Center, Supreme Court Case Library",
+   "dcterms:title": "West Coast Hotel Co. v. Parrish (1937)",
+   "schema:url": {
+    "@id": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/west-coast-hotel-co-v-parrish"
+   },
+   "uso:sourceType": "institutional"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s5",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "National Constitution Center, Constitution Daily",
+   "dcterms:title": "How FDR lost his brief war on the Supreme Court",
+   "schema:url": {
+    "@id": "https://constitutioncenter.org/blog/how-fdr-lost-his-brief-war-on-the-supreme-court-2"
+   },
+   "uso:sourceType": "institutional"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s6",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Wenatchee Valley Museum & Cultural Center (Chris Rader and Margie Jones)",
+   "dcterms:title": "Wenatchee Chambermaid's Lawsuit Helps Set National Minimum Wage Policy",
+   "schema:url": {
+    "@id": "https://www.wenatcheevalleymuseum.org/?p=56219"
+   },
+   "uso:sourceType": "museum"
+  },
+  {
    "@id": "https://github.com/john1hsu/usa-graph/id/source/winged-figures-of-the-republic/s1",
    "@type": "uso:Source",
    "dcterms:date": {
@@ -49603,6 +49687,139 @@
    "uso:date": {
     "@type": "xsd:date",
     "@value": "1813-10-05"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/misconception",
+   "@type": "uso:Misconception",
+   "uso:fact": "The justices voted on Parrish in conference on December 19, 1936, with Roberts on the side upholding the law, weeks before Roosevelt unveiled the plan on February 5, 1937; only the announcement came afterward.",
+   "uso:myth": "Justice Owen Roberts switched his vote in Parrish to head off Roosevelt's court-packing plan.",
+   "uso:why": "Because the public first learned of the decision in March 1937, it looked like a response to the plan; historians who discount that link still debate whether the 1936 election or legal reasoning moved Roberts."
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/review/1",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why did Elsie Parrish's claim for about $216 in back pay become a test of the Constitution?",
+   "uso:answer": "Her claim depended on Washington's 1913 minimum wage law for women, and the hotel argued that such laws violated the liberty of contract protected by the Fourteenth Amendment's Due Process Clause, as the Court had held in Adkins; deciding her case meant deciding whether Adkins still stood.",
+   "uso:questionFor": {
+    "@id": "us:west-coast-hotel-co-v-parrish"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/review/2",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "How did Chief Justice Hughes answer the argument that minimum wage laws violated freedom of contract?",
+   "uso:answer": "He wrote that the Constitution protects liberty, not freedom of contract as such, and that liberty is subject to reasonable regulation in the public interest; protecting women from exploitative employers was reasonable, and underpaying workers shifted the cost of their support onto the community.",
+   "uso:questionFor": {
+    "@id": "us:west-coast-hotel-co-v-parrish"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/review/3",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why do many historians doubt that the court-packing plan caused the \"switch in time\"?",
+   "uso:answer": "The conference vote in which Roberts sided with upholding the law took place on December 19, 1936, before Roosevelt announced the plan on February 5, 1937; the plan could not have caused a vote already cast, though some scholars argue the 1936 election may have influenced him.",
+   "uso:questionFor": {
+    "@id": "us:west-coast-hotel-co-v-parrish"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/1",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Washington's legislature passes a minimum wage law for women and minors, creating an Industrial Welfare Commission to set wage standards.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1913"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/10",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Court announces its 5–4 decision upholding the Washington law and overruling Adkins.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1937-03-29"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/11",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Senate sets aside the court-packing bill for good.",
+   "uso:date": {
+    "@type": "xsd:gYearMonth",
+    "@value": "1937-07"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/2",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Elsie Parrish begins work as a chambermaid at the Cascadian Hotel in Wenatchee, owned by the West Coast Hotel Company.",
+   "uso:date": {
+    "@type": "xsd:gYearMonth",
+    "@value": "1933-08"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/3",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Parrish and her husband sue the hotel company in Chelan County for back pay owed under the state minimum wage.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1935-06-10"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/4",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Superior Court Judge William O. Parr, relying on Adkins, rules the state minimum wage unconstitutional.",
+   "uso:date": {
+    "@type": "xsd:gYearMonth",
+    "@value": "1935-10"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/5",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Washington Supreme Court unanimously reverses and upholds the law.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1936-04-02"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/6",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "In Morehead v. New York ex rel. Tipaldo, a 5–4 Court strikes down New York's minimum wage law for women.",
+   "uso:date": {
+    "@type": "xsd:gYearMonth",
+    "@value": "1936-06"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/7",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The U.S. Supreme Court hears two days of argument in West Coast Hotel Co. v. Parrish.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1936-12-16"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/8",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "At conference the justices split 4–4, with Justice Stone absent in the hospital; the vote is held until he returns.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1936-12-19"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/9",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "President Franklin D. Roosevelt unveils his plan to add justices to the Court.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1937-02-05"
    }
   },
   {
@@ -78528,6 +78745,159 @@
     },
     {
      "@id": "https://github.com/john1hsu/usa-graph/id/war-of-1812/timeline/9"
+    }
+   ]
+  },
+  {
+   "@id": "us:west-coast-hotel-co-v-parrish",
+   "@type": "uso:CourtCase",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/west-coast-hotel-co-v-parrish/s6"
+    }
+   ],
+   "rdfs:label": "West Coast Hotel Co. v. Parrish",
+   "schema:startDate": {
+    "@type": "xsd:date",
+    "@value": "1937-03-29"
+   },
+   "skos:altLabel": [
+    "300 U.S. 379 (1937)",
+    "Elsie Parrish case",
+    "Parrish v. West Coast Hotel Co.",
+    "the Wenatchee chambermaid case"
+   ],
+   "skos:broader": {
+    "@id": "us:due-process"
+   },
+   "skos:definition": "The 5–4 Supreme Court decision of March 29, 1937, that upheld Washington State's minimum wage law for women, brought by Wenatchee hotel chambermaid Elsie Parrish, and overruled Adkins v. Children's Hospital, ending the era in which the Court used \"freedom of contract\" to strike down wage laws.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/scheme/rights-and-law"
+   },
+   "skos:prefLabel": "West Coast Hotel Co. v. Parrish",
+   "skos:related": [
+    {
+     "@id": "us:adkins-v-childrens-hospital"
+    },
+    {
+     "@id": "us:elsie-parrish"
+    },
+    {
+     "@id": "us:franklin-d-roosevelt"
+    },
+    {
+     "@id": "us:george-sutherland"
+    },
+    {
+     "@id": "us:great-depression"
+    },
+    {
+     "@id": "us:judicial-procedures-reform-bill-of-1937"
+    },
+    {
+     "@id": "us:lochner-v-new-york"
+    },
+    {
+     "@id": "us:minimum-wage"
+    },
+    {
+     "@id": "us:morehead-v-new-york-ex-rel-tipaldo"
+    },
+    {
+     "@id": "us:new-deal"
+    },
+    {
+     "@id": "us:owen-roberts"
+    },
+    {
+     "@id": "us:supreme-court-of-the-united-states"
+    },
+    {
+     "@id": "us:switch-in-time-that-saved-nine"
+    },
+    {
+     "@id": "us:washington"
+    }
+   ],
+   "uso:authoredBy": {
+    "@id": "us:charles-evans-hughes"
+   },
+   "uso:contrastsWith": {
+    "@id": "us:lochner-v-new-york"
+   },
+   "uso:domain": "rights-and-law",
+   "uso:evidenceStatus": "interpretive",
+   "uso:file": "articles/rights-and-law/west-coast-hotel-co-v-parrish.md",
+   "uso:interprets": [
+    {
+     "@id": "us:due-process"
+    },
+    {
+     "@id": "us:fourteenth-amendment"
+    }
+   ],
+   "uso:level": "intermediate",
+   "uso:misconception": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/misconception"
+   },
+   "uso:overturns": {
+    "@id": "us:adkins-v-childrens-hospital"
+   },
+   "uso:requires": {
+    "@id": "us:fourteenth-amendment"
+   },
+   "uso:timelineEntry": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/west-coast-hotel-co-v-parrish/timeline/9"
     }
    ]
   },

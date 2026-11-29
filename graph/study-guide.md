@@ -2359,6 +2359,21 @@ Every review question (with its answer) and every myth-versus-fact in the graph,
 - **Q:** How did the decision change the strategy of the woman suffrage movement?
   **A:** By closing the courts as a route to the ballot, it led suffragists to campaign state by state and to seek a federal constitutional amendment, which Senator Aaron Sargent proposed in 1878 and which was ratified as the Nineteenth Amendment in 1920.
 
+### [West Coast Hotel Co. v. Parrish](../articles/rights-and-law/west-coast-hotel-co-v-parrish.md) — CourtCase
+
+| Myth | Fact |
+|---|---|
+| Justice Owen Roberts switched his vote in Parrish to head off Roosevelt's court-packing plan. | The justices voted on Parrish in conference on December 19, 1936, with Roberts on the side upholding the law, weeks before Roosevelt unveiled the plan on February 5, 1937; only the announcement came afterward. |
+
+**Why it matters:** Because the public first learned of the decision in March 1937, it looked like a response to the plan; historians who discount that link still debate whether the 1936 election or legal reasoning moved Roberts.
+
+- **Q:** Why did Elsie Parrish's claim for about $216 in back pay become a test of the Constitution?
+  **A:** Her claim depended on Washington's 1913 minimum wage law for women, and the hotel argued that such laws violated the liberty of contract protected by the Fourteenth Amendment's Due Process Clause, as the Court had held in Adkins; deciding her case meant deciding whether Adkins still stood.
+- **Q:** How did Chief Justice Hughes answer the argument that minimum wage laws violated freedom of contract?
+  **A:** He wrote that the Constitution protects liberty, not freedom of contract as such, and that liberty is subject to reasonable regulation in the public interest; protecting women from exploitative employers was reasonable, and underpaying workers shifted the cost of their support onto the community.
+- **Q:** Why do many historians doubt that the court-packing plan caused the "switch in time"?
+  **A:** The conference vote in which Roberts sided with upholding the law took place on December 19, 1936, before Roosevelt announced the plan on February 5, 1937; the plan could not have caused a vote already cast, though some scholars argue the 1936 election may have influenced him.
+
 ## science-and-innovation
 
 ### [Apollo 11](../articles/science-and-innovation/apollo-11.md) — Event

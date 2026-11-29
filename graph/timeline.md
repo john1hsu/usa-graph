@@ -1416,6 +1416,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1913 | AT&T gives up its stake in Western Union under federal antitrust pressure (the Kingsbury Commitment). — [Electric telegraph](../articles/science-and-innovation/telegraph.md) |
 | 1913 | Charles Beard makes Federalist No. 10 the centrepiece of his economic critique of the framers. — [The Federalist Papers](../articles/constitution-and-government/federalist-papers.md) |
 | 1913 | The Seventeenth Amendment, providing for direct election of senators, is ratified. — [Muckrakers](../articles/gilded-age-and-progressive-era/muckrakers.md) |
+| 1913 | Washington's legislature passes a minimum wage law for women and minors, creating an Industrial Welfare Commission to set wage standards. — [West Coast Hotel Co. v. Parrish](../articles/rights-and-law/west-coast-hotel-co-v-parrish.md) |
 | 1913-03-03 | Alice Paul's suffrage procession in Washington, held the day before Woodrow Wilson's inauguration, is attacked by hostile crowds. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
 | 1913-03-10 | Dies of pneumonia in Auburn and is buried at Fort Hill Cemetery. — [Harriet Tubman](../articles/people-who-shaped-america/harriet-tubman.md) |
 | 1913-03-17 | Sworn in as assistant secretary of the Navy. — [Franklin D. Roosevelt](../articles/presidents-and-founders/franklin-d-roosevelt.md) |
@@ -1598,6 +1599,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1933-05-12 | The Agricultural Adjustment Act begins paying farmers to cut production. — [New Deal](../articles/depression-and-world-war/new-deal.md) |
 | 1933-06 | The Glass-Steagall Banking Act separates commercial and investment banking and creates the FDIC; the Hundred Days end. — [New Deal](../articles/depression-and-world-war/new-deal.md) |
 | 1933-06-06 | The first concrete is placed. — [Hoover Dam](../articles/regions-cities-and-landmarks/hoover-dam.md) |
+| 1933-08 | Elsie Parrish begins work as a chambermaid at the Cascadian Hotel in Wenatchee, owned by the West Coast Hotel Company. — [West Coast Hotel Co. v. Parrish](../articles/rights-and-law/west-coast-hotel-co-v-parrish.md) |
 | 1933-09 | The Soil Erosion Service is set up in the Interior Department with Hugh Hammond Bennett as chief. — [Dust Bowl](../articles/depression-and-world-war/dust-bowl.md) |
 | 1933-12 | At the Montevideo Conference the Roosevelt administration backs a declaration that no state has the right to intervene in another's affairs. — [Monroe Doctrine](../articles/early-republic-and-expansion/monroe-doctrine.md) |
 | 1933-12-22 | At Montevideo, Secretary of State Cordell Hull votes for the convention's non-intervention article but enters a U.S. reservation. — [Good Neighbor Policy](../articles/foreign-relations-and-military/good-neighbor-policy.md) |
@@ -1630,6 +1632,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1935-05 | In the Schechter case the Supreme Court strikes down the National Industrial Recovery Act. — [New Deal](../articles/depression-and-world-war/new-deal.md) |
 | 1935-05-29 | The last concrete is placed. — [Hoover Dam](../articles/regions-cities-and-landmarks/hoover-dam.md) |
 | 1935-06 | Roosevelt sends Congress a list of must-pass bills, opening the Second New Deal; that summer Congress passes the Wagner Act and the Social Security Act. — [New Deal](../articles/depression-and-world-war/new-deal.md) |
+| 1935-06-10 | Parrish and her husband sue the hotel company in Chelan County for back pay owed under the state minimum wage. — [West Coast Hotel Co. v. Parrish](../articles/rights-and-law/west-coast-hotel-co-v-parrish.md) |
 | 1935-06-19 | The Senate passes the bill, 77 to 6. — [Social Security Act](../articles/depression-and-world-war/social-security-act.md) |
 | 1935-07-05 | President Franklin D. Roosevelt signs the National Labor Relations (Wagner) Act. — [Labor movement](../articles/economy-and-work/labor-movement.md) |
 | 1935-08-14 | **[Social Security Act](../articles/depression-and-world-war/social-security-act.md)** (Law) |
@@ -1637,14 +1640,19 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1935-08-14 | Signs the Social Security Act. — [Franklin D. Roosevelt](../articles/presidents-and-founders/franklin-d-roosevelt.md) |
 | 1935-09-30 | President Franklin D. Roosevelt dedicates the dam, then called Boulder Dam; Hansen's star map later records the sky at this moment. — [Winged Figures of the Republic](../articles/culture-and-arts/winged-figures-of-the-republic.md) |
 | 1935-09-30 | President Franklin D. Roosevelt dedicates the dam. — [Hoover Dam](../articles/regions-cities-and-landmarks/hoover-dam.md) |
+| 1935-10 | Superior Court Judge William O. Parr, relying on Adkins, rules the state minimum wage unconstitutional. — [West Coast Hotel Co. v. Parrish](../articles/rights-and-law/west-coast-hotel-co-v-parrish.md) |
 | 1935-11 | Lillian and William Gobitas are expelled from school in Minersville, Pennsylvania, for refusing the flag salute. — [Pledge of Allegiance](../articles/symbols-and-national-identity/pledge-of-allegiance.md) |
 | 1936 | In United States v. Butler the Supreme Court strikes down the Agricultural Adjustment Act's processing tax. — [New Deal](../articles/depression-and-world-war/new-deal.md) |
 | 1936 | Los Angeles police post a border patrol, the "bum blockade", to turn back poor arrivals; it is withdrawn under threat of lawsuits. — [Okies](../articles/society-and-people/okies.md) |
 | 1936 | Robert Johnson makes the first of his 1936–1937 recordings. — [Blues](../articles/culture-and-arts/blues.md) |
 | 1936-02-29 | Reclamation formally accepts the completed dam from Six Companies. — [Hoover Dam](../articles/regions-cities-and-landmarks/hoover-dam.md) |
+| 1936-04-02 | The Washington Supreme Court unanimously reverses and upholds the law. — [West Coast Hotel Co. v. Parrish](../articles/rights-and-law/west-coast-hotel-co-v-parrish.md) |
+| 1936-06 | In Morehead v. New York ex rel. Tipaldo, a 5–4 Court strikes down New York's minimum wage law for women. — [West Coast Hotel Co. v. Parrish](../articles/rights-and-law/west-coast-hotel-co-v-parrish.md) |
 | 1936-09-06 | In a fireside chat Roosevelt reports on his tour of nine drought states and outlines work relief and land-use plans. — [Dust Bowl](../articles/depression-and-world-war/dust-bowl.md) |
 | 1936-10-26 | The first generating unit, N-2, goes into full operation. — [Hoover Dam](../articles/regions-cities-and-landmarks/hoover-dam.md) |
 | 1936-12-03 | The Buenos Aires peace conference opens with Roosevelt in attendance; the United States accepts its non-intervention protocol without reservation. — [Good Neighbor Policy](../articles/foreign-relations-and-military/good-neighbor-policy.md) |
+| 1936-12-16 | The U.S. Supreme Court hears two days of argument in West Coast Hotel Co. v. Parrish. — [West Coast Hotel Co. v. Parrish](../articles/rights-and-law/west-coast-hotel-co-v-parrish.md) |
+| 1936-12-19 | At conference the justices split 4–4, with Justice Stone absent in the hospital; the vote is held until he returns. — [West Coast Hotel Co. v. Parrish](../articles/rights-and-law/west-coast-hotel-co-v-parrish.md) |
 | 1936-12-30 | Auto workers sit down inside General Motors' Fisher Body plant in Flint, Michigan. — [Labor movement](../articles/economy-and-work/labor-movement.md) |
 | 1937 | After federal spending cuts, a sharp recession pushes unemployment up again and cuts industrial production by about a third. — [Great Depression](../articles/depression-and-world-war/great-depression.md) |
 | 1937 | In Breedlove v. Suttles the Court holds that a Georgia poll tax charged to men but not to non-registering women does not violate the amendment. — [Nineteenth Amendment](../articles/democracy-and-elections/nineteenth-amendment.md) |
@@ -1656,10 +1664,14 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1937 | West Coast Hotel Co. v. Parrish repudiates the Lochner approach to economic regulation. — [Due process](../articles/rights-and-law/due-process.md) |
 | 1937-02-05 | Asks Congress to add justices to the Supreme Court; the plan is shelved in July. — [Franklin D. Roosevelt](../articles/presidents-and-founders/franklin-d-roosevelt.md) |
 | 1937-02-05 | President Franklin D. Roosevelt asks Congress for up to six additional justices. — [Supreme Court of the United States](../articles/constitution-and-government/supreme-court-of-the-united-states.md) |
+| 1937-02-05 | President Franklin D. Roosevelt unveils his plan to add justices to the Court. — [West Coast Hotel Co. v. Parrish](../articles/rights-and-law/west-coast-hotel-co-v-parrish.md) |
 | 1937-02-11 | After 44 days General Motors reaches an agreement with the United Automobile Workers. — [Labor movement](../articles/economy-and-work/labor-movement.md) |
+| 1937-03-29 | **[West Coast Hotel Co. v. Parrish](../articles/rights-and-law/west-coast-hotel-co-v-parrish.md)** (CourtCase) |
 | 1937-03-29 | In West Coast Hotel Co. v. Parrish the Court upholds Washington's minimum wage law and overrules Adkins. — [Minimum wage](../articles/economy-and-work/minimum-wage.md) |
+| 1937-03-29 | The Court announces its 5–4 decision upholding the Washington law and overruling Adkins. — [West Coast Hotel Co. v. Parrish](../articles/rights-and-law/west-coast-hotel-co-v-parrish.md) |
 | 1937-03-29 | The Court upholds a Washington State minimum-wage law for women in West Coast Hotel v. Parrish. — [Supreme Court of the United States](../articles/constitution-and-government/supreme-court-of-the-united-states.md) |
 | 1937-05-24 | Franklin D. Roosevelt sends a wages-and-hours bill to Congress. — [Minimum wage](../articles/economy-and-work/minimum-wage.md) |
+| 1937-07 | The Senate sets aside the court-packing bill for good. — [West Coast Hotel Co. v. Parrish](../articles/rights-and-law/west-coast-hotel-co-v-parrish.md) |
 | 1937-07-07 | Fighting at the Marco Polo Bridge near Beijing opens full-scale war between Japan and China, turning U.S. opinion toward China. — [Attack on Pearl Harbor](../articles/depression-and-world-war/attack-on-pearl-harbor.md) |
 | 1937-07-22 | Roosevelt's plan to enlarge the Court is defeated in the Senate. — [Supreme Court of the United States](../articles/constitution-and-government/supreme-court-of-the-united-states.md) |
 | 1937-08-04 | The first soil conservation district is organized, in North Carolina's Brown Creek watershed. — [Dust Bowl](../articles/depression-and-world-war/dust-bowl.md) |
