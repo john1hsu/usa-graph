@@ -1815,11 +1815,18 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1947 | Named chairman of the first Hoover Commission on executive-branch organization. — [Herbert Hoover](../articles/presidents-and-founders/herbert-hoover.md) |
 | 1947 | The Speaker becomes second in the line of presidential succession, after the vice president. — [United States House of Representatives](../articles/constitution-and-government/house-of-representatives.md) |
 | 1947 | Veterans make up 49 percent of students at American colleges. — [Servicemen's Readjustment Act of 1944](../articles/cold-war-and-civil-rights/servicemens-readjustment-act-of-1944.md) |
+| 1947-02-21 | The British Embassy tells the State Department that Britain can no longer give financial aid to Greece and Turkey, with support for Greece ending after March 31. — [Truman Doctrine](../articles/foreign-relations-and-military/truman-doctrine.md) |
 | 1947-03 | President Harry S. Truman issues Executive Order 9835, creating loyalty reviews for federal employees. — [McCarthyism](../articles/cold-war-and-civil-rights/mccarthyism.md) |
+| 1947-03-12 | **[Truman Doctrine](../articles/foreign-relations-and-military/truman-doctrine.md)** (Policy) |
 | 1947-03-12 | President Truman asks Congress for $400 million in aid to Greece and Turkey, announcing the Truman Doctrine. — [Cold War](../articles/cold-war-and-civil-rights/cold-war.md) |
+| 1947-03-12 | Truman asks a joint session of Congress for $400 million in aid to Greece and Turkey through June 30, 1948. — [Truman Doctrine](../articles/foreign-relations-and-military/truman-doctrine.md) |
 | 1947-03-21 | Executive Order 9835 creates a loyalty program for federal employees, launching the domestic Red Scare. — [Cold War](../articles/cold-war-and-civil-rights/cold-war.md) |
+| 1947-04-22 | The Senate passes the Greek-Turkish aid bill, 67 to 23. — [Truman Doctrine](../articles/foreign-relations-and-military/truman-doctrine.md) |
 | 1947-04-30 | A congressional resolution makes the name Hoover Dam official. — [Hoover Dam](../articles/regions-cities-and-landmarks/hoover-dam.md) |
+| 1947-05-09 | The House passes the bill, 287 to 107, after rejecting amendments to halve the money and to defer to the United Nations. — [Truman Doctrine](../articles/foreign-relations-and-military/truman-doctrine.md) |
+| 1947-05-22 | Truman signs the act to provide assistance to Greece and Turkey (Public Law 75, 80th Congress). — [Truman Doctrine](../articles/foreign-relations-and-military/truman-doctrine.md) |
 | 1947-06 | Congress overrides President Truman's veto to pass the Taft-Hartley (Labor Management Relations) Act. — [Labor movement](../articles/economy-and-work/labor-movement.md) |
+| 1947-07 | George F. Kennan's anonymous "X" article in Foreign Affairs, "The Sources of Soviet Conduct", sets out the idea of containment. — [Truman Doctrine](../articles/foreign-relations-and-military/truman-doctrine.md) |
 | 1947-10-30 | Screenwriter Ring Lardner Jr. is removed from the stand at a House Un-American Activities Committee hearing; he and nine others become the blacklisted Hollywood Ten. — [Hollywood](../articles/culture-and-arts/hollywood.md) |
 | 1948 | Graduates from Morehouse College, where Benjamin E. Mays and George Kelsey shape his view of Christianity as a force for social change. — [Martin Luther King Jr.](../articles/people-who-shaped-america/martin-luther-king-jr.md) |
 | 1948 | The National Park Service takes custody of the bell and Independence Hall. — [Liberty Bell](../articles/symbols-and-national-identity/liberty-bell.md) |
@@ -1845,6 +1852,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1950 | Amendments bring about 9 million more workers into coverage, including regularly employed farm and domestic workers and most self-employed people. — [Social Security Act](../articles/depression-and-world-war/social-security-act.md) |
 | 1950 | Mullane v. Central Hanover Bank sets minimum requirements of notice, a hearing and an impartial tribunal. — [Due process](../articles/rights-and-law/due-process.md) |
 | 1950 | The census records the city's peak population, 3,620,962. — [Chicago](../articles/regions-cities-and-landmarks/chicago.md) |
+| 1950 | Truman signs NSC 68, a more militarized and global statement of Cold War strategy. — [Truman Doctrine](../articles/foreign-relations-and-military/truman-doctrine.md) |
 | 1950-02-09 | Senator Joseph McCarthy tells the Women's Republican Club of Wheeling, West Virginia, that he holds a list of 205 State Department Communists. — [McCarthyism](../articles/cold-war-and-civil-rights/mccarthyism.md) |
 | 1950-06-01 | Senator Margaret Chase Smith of Maine and six other Republicans issue the Declaration of Conscience against the tactics of McCarthyism. — [McCarthyism](../articles/cold-war-and-civil-rights/mccarthyism.md) |
 | 1950-06-25 | North Korean forces cross the 38th parallel; within days Truman orders U.S. forces into South Korea. — [Cold War](../articles/cold-war-and-civil-rights/cold-war.md) |

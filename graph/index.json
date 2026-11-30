@@ -30420,6 +30420,194 @@
   ]
  },
  {
+  "id": "us:truman-doctrine",
+  "title": "Truman Doctrine",
+  "aliases": [
+   "Truman Doctrine of 1947",
+   "Special Message to the Congress on Greece and Turkey"
+  ],
+  "type": "Policy",
+  "domain": "foreign-relations-and-military",
+  "level": "introductory",
+  "evidenceStatus": "interpretive",
+  "file": "articles/foreign-relations-and-military/truman-doctrine.md",
+  "created": "2026-11-30",
+  "summary": "The foreign-policy commitment President Harry S. Truman announced to a joint session of Congress on March 12, 1947, when he asked for $400 million in aid for Greece and Turkey and declared that the United States should support free peoples resisting subjugation by armed minorities or outside pressures; Congress enacted the aid program that May.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "us:foreign-relations-of-the-united-states"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:cold-war"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:containment"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:marshall-plan"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:nato"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:monroe-doctrine"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:dean-acheson"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:george-f-kennan"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:soviet-union"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:united-nations"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:united-states-congress"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:vietnam-war"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:mccarthyism"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:nsc-68"
+   },
+   {
+    "predicate": "uso:requires",
+    "object": "us:world-war-ii-and-the-united-states"
+   },
+   {
+    "predicate": "uso:introducedBy",
+    "object": "us:harry-s-truman",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:occurredDuring",
+    "object": "us:cold-war",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:ledTo",
+    "object": "us:greek-turkish-aid-act-of-1947",
+    "source": "s6",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:affected",
+    "object": "us:greece",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:affected",
+    "object": "us:turkey",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:influencedBy",
+    "object": "us:arthur-vandenberg",
+    "source": "s10",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "uso:challengedBy",
+    "object": "us:henry-a-wallace",
+    "source": "s7",
+    "confidence": "medium"
+   }
+  ],
+  "start": "1947-03-12",
+  "end": null,
+  "review": [
+   {
+    "question": "Why did Truman ask Congress to aid Greece and Turkey in March 1947?",
+    "answer": "On February 21, 1947, Britain told the State Department it could no longer fund Greece and Turkey; Greece's government faced a Communist-led insurgency and Turkey faced Soviet pressure over the Straits, and U.S. officials feared that a Communist victory in Greece would destabilize Turkey and the Middle East."
+   },
+   {
+    "question": "How did Congress build limits into the aid program?",
+    "answer": "The 1947 act allowed military personnel only in an advisory capacity, required the President to withdraw aid if the UN Security Council or General Assembly found it unnecessary or if a majority of Greeks or Turks asked for that, and let Congress end it by concurrent resolution."
+   },
+   {
+    "question": "Why did George Kennan object to parts of the Truman Doctrine?",
+    "answer": "He disliked the speech's global, ideological tone, opposed military aid to Turkey and feared provoking the Soviet Union, although he supported the commitment to Greece."
+   },
+   {
+    "question": "How have historians disagreed about the Truman Doctrine?",
+    "answer": "Orthodox historians saw it as a necessary answer to Soviet expansion; revisionists argued Truman exaggerated the threat and tied it to domestic anticommunism; others accept it as a turning point but question whether it was meant as the first step of containment."
+   }
+  ],
+  "timeline": [
+   {
+    "date": "1947-02-21",
+    "event": "The British Embassy tells the State Department that Britain can no longer give financial aid to Greece and Turkey, with support for Greece ending after March 31."
+   },
+   {
+    "date": "1947-03-12",
+    "event": "Truman asks a joint session of Congress for $400 million in aid to Greece and Turkey through June 30, 1948."
+   },
+   {
+    "date": "1947-04-22",
+    "event": "The Senate passes the Greek-Turkish aid bill, 67 to 23."
+   },
+   {
+    "date": "1947-05-09",
+    "event": "The House passes the bill, 287 to 107, after rejecting amendments to halve the money and to defer to the United Nations."
+   },
+   {
+    "date": "1947-05-22",
+    "event": "Truman signs the act to provide assistance to Greece and Turkey (Public Law 75, 80th Congress)."
+   },
+   {
+    "date": "1947-07",
+    "event": "George F. Kennan's anonymous \"X\" article in Foreign Affairs, \"The Sources of Soviet Conduct\", sets out the idea of containment."
+   },
+   {
+    "date": "1950",
+    "event": "Truman signs NSC 68, a more militarized and global statement of Cold War strategy."
+   }
+  ],
+  "misconception": {
+   "myth": "The Truman Doctrine was simply George Kennan's containment strategy put into words, with Kennan's full backing.",
+   "fact": "Kennan's containment essay appeared four months after the speech, and Kennan objected to the speech's tone and ideological content and to military aid for Turkey, though he thought the commitment to Greece necessary. Some historians also argue that Truman and Acheson did not conceive the doctrine as a first step toward containment.",
+   "why": "Both appeared in 1947 and later administrations folded them together under the single label of containment, so the speech is often remembered as Kennan's idea."
+  },
+  "source_urls": [
+   "https://history.state.gov/milestones/1945-1952/truman-doctrine",
+   "https://www.archives.gov/milestone-documents/truman-doctrine",
+   "https://avalon.law.yale.edu/20th_century/trudoc.asp",
+   "https://history.state.gov/historicaldocuments/frus1947v05/d129",
+   "https://www.govinfo.gov/content/pkg/STATUTE-61/pdf/STATUTE-61-Pg103.pdf",
+   "https://www.trumanlibrary.gov/library/public-papers/100/statement-president-upon-signing-bill-endorsing-truman-doctrine",
+   "https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/containment",
+   "https://journals.ku.edu/amsj/article/download/2419/2378",
+   "https://blog.oup.com/2014/05/truman-doctrine-consequences/",
+   "https://www.cfr.org/articles/remembering-the-truman-doctrine",
+   "https://history.state.gov/milestones/1945-1952/kennan",
+   "https://millercenter.org/the-presidency/presidential-speeches/march-12-1947-truman-doctrine"
+  ]
+ },
+ {
   "id": "us:twenty-sixth-amendment",
   "title": "Twenty-sixth Amendment",
   "aliases": [

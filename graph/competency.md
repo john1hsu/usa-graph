@@ -57,7 +57,7 @@ _Which nodes led to, established or affected the most other things in the graph?
 | `us:attack-on-pearl-harbor` | 3 | Japanese American incarceration during World War II, day-of-infamy-speech, pearl-harbor-investigations |
 | `us:census-and-apportionment` | 3 | Native Americans, United States House of Representatives, redistricting-in-the-united-states |
 
-…and 112 more.
+…and 113 more.
 
 ## Happenings by era
 
@@ -65,6 +65,7 @@ _For each era, which events, conflicts, laws and movements took place during it?
 
 | era | node | start |
 |---|---|---|
+| `us:cold-war` | `us:truman-doctrine` | 1947-03-12 |
 | `us:cold-war` | `us:nato` | 1949-04-04 |
 | `us:cold-war` | `us:desegregation-of-little-rock-central-high-school` | 1957-09-02 |
 | `us:cold-war` | `us:apollo-11` | 1969-07-16 |
@@ -124,7 +125,7 @@ _Which nodes are myths, contested or open to competing interpretations, and what
 | `us:george-washington` | interpretive |  |
 | `us:gilded-age` | interpretive |  |
 
-…and 61 more.
+…and 62 more.
 
 ## Places with nothing tied to them (gap)
 

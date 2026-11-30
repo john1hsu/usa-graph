@@ -42909,6 +42909,174 @@
    "uso:sourceType": "museum"
   },
   {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s1",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "U.S. Department of State, Office of the Historian",
+   "dcterms:title": "The Truman Doctrine, 1947",
+   "schema:url": {
+    "@id": "https://history.state.gov/milestones/1945-1952/truman-doctrine"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s10",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Council on Foreign Relations",
+   "dcterms:title": "The Truman Doctrine (James M. Lindsay)",
+   "schema:url": {
+    "@id": "https://www.cfr.org/articles/remembering-the-truman-doctrine"
+   },
+   "uso:sourceType": "institutional"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s11",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "U.S. Department of State, Office of the Historian",
+   "dcterms:title": "Kennan and Containment, 1947",
+   "schema:url": {
+    "@id": "https://history.state.gov/milestones/1945-1952/kennan"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s12",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Miller Center, University of Virginia",
+   "dcterms:title": "March 12, 1947: Truman Doctrine",
+   "schema:url": {
+    "@id": "https://millercenter.org/the-presidency/presidential-speeches/march-12-1947-truman-doctrine"
+   },
+   "uso:sourceType": "academic"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s2",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "National Archives, Milestone Documents",
+   "dcterms:title": "Truman Doctrine (1947)",
+   "schema:url": {
+    "@id": "https://www.archives.gov/milestone-documents/truman-doctrine"
+   },
+   "uso:sourceType": "primary"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s3",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Avalon Project, Yale Law School",
+   "dcterms:title": "President Harry S. Truman's Address Before a Joint Session of Congress, March 12, 1947",
+   "schema:url": {
+    "@id": "https://avalon.law.yale.edu/20th_century/trudoc.asp"
+   },
+   "uso:sourceType": "primary"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s4",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "U.S. Department of State, Office of the Historian",
+   "dcterms:title": "Memorandum by the Acting Legislative Counsel (Sandifer) to the Secretary of State, May 9, 1947 (Foreign Relations of the United States, 1947, vol. V, doc. 129)",
+   "schema:url": {
+    "@id": "https://history.state.gov/historicaldocuments/frus1947v05/d129"
+   },
+   "uso:sourceType": "primary"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s5",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "U.S. Government Publishing Office, GovInfo",
+   "dcterms:title": "An Act To provide for assistance to Greece and Turkey (61 Stat. 103)",
+   "schema:url": {
+    "@id": "https://www.govinfo.gov/content/pkg/STATUTE-61/pdf/STATUTE-61-Pg103.pdf"
+   },
+   "uso:sourceType": "primary"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s6",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Harry S. Truman Presidential Library and Museum",
+   "dcterms:title": "Statement by the President Upon Signing Bill Endorsing the Truman Doctrine, May 22, 1947",
+   "schema:url": {
+    "@id": "https://www.trumanlibrary.gov/library/public-papers/100/statement-president-upon-signing-bill-endorsing-truman-doctrine"
+   },
+   "uso:sourceType": "museum"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s7",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Encyclopedia.com (Gale)",
+   "dcterms:title": "Containment (Barton J. Bernstein, Encyclopedia of American Foreign Policy)",
+   "schema:url": {
+    "@id": "https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/containment"
+   },
+   "uso:sourceType": "scholarly-encyclopedia"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s8",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "American Studies (journal), University of Kansas",
+   "dcterms:title": "Was the Cold War Necessary? The Revisionist Challenge to Consensus History (Norman M. Wilensky)",
+   "schema:url": {
+    "@id": "https://journals.ku.edu/amsj/article/download/2419/2378"
+   },
+   "uso:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s9",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "OUPblog, Oxford University Press",
+   "dcterms:title": "Christopher McKnight Nichols on the consequences of the Truman Doctrine, May 22, 2014",
+   "schema:url": {
+    "@id": "https://blog.oup.com/2014/05/truman-doctrine-consequences/"
+   },
+   "uso:sourceType": "institutional"
+  },
+  {
    "@id": "https://github.com/john1hsu/usa-graph/id/source/twenty-sixth-amendment/s1",
    "@type": "uso:Source",
    "dcterms:date": {
@@ -48121,6 +48289,112 @@
    "uso:date": {
     "@type": "xsd:gYear",
     "@value": "1978"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/misconception",
+   "@type": "uso:Misconception",
+   "uso:fact": "Kennan's containment essay appeared four months after the speech, and Kennan objected to the speech's tone and ideological content and to military aid for Turkey, though he thought the commitment to Greece necessary. Some historians also argue that Truman and Acheson did not conceive the doctrine as a first step toward containment.",
+   "uso:myth": "The Truman Doctrine was simply George Kennan's containment strategy put into words, with Kennan's full backing.",
+   "uso:why": "Both appeared in 1947 and later administrations folded them together under the single label of containment, so the speech is often remembered as Kennan's idea."
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/review/1",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why did Truman ask Congress to aid Greece and Turkey in March 1947?",
+   "uso:answer": "On February 21, 1947, Britain told the State Department it could no longer fund Greece and Turkey; Greece's government faced a Communist-led insurgency and Turkey faced Soviet pressure over the Straits, and U.S. officials feared that a Communist victory in Greece would destabilize Turkey and the Middle East.",
+   "uso:questionFor": {
+    "@id": "us:truman-doctrine"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/review/2",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "How did Congress build limits into the aid program?",
+   "uso:answer": "The 1947 act allowed military personnel only in an advisory capacity, required the President to withdraw aid if the UN Security Council or General Assembly found it unnecessary or if a majority of Greeks or Turks asked for that, and let Congress end it by concurrent resolution.",
+   "uso:questionFor": {
+    "@id": "us:truman-doctrine"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/review/3",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why did George Kennan object to parts of the Truman Doctrine?",
+   "uso:answer": "He disliked the speech's global, ideological tone, opposed military aid to Turkey and feared provoking the Soviet Union, although he supported the commitment to Greece.",
+   "uso:questionFor": {
+    "@id": "us:truman-doctrine"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/review/4",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "How have historians disagreed about the Truman Doctrine?",
+   "uso:answer": "Orthodox historians saw it as a necessary answer to Soviet expansion; revisionists argued Truman exaggerated the threat and tied it to domestic anticommunism; others accept it as a turning point but question whether it was meant as the first step of containment.",
+   "uso:questionFor": {
+    "@id": "us:truman-doctrine"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/timeline/1",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The British Embassy tells the State Department that Britain can no longer give financial aid to Greece and Turkey, with support for Greece ending after March 31.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1947-02-21"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/timeline/2",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Truman asks a joint session of Congress for $400 million in aid to Greece and Turkey through June 30, 1948.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1947-03-12"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/timeline/3",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Senate passes the Greek-Turkish aid bill, 67 to 23.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1947-04-22"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/timeline/4",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The House passes the bill, 287 to 107, after rejecting amendments to halve the money and to defer to the United Nations.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1947-05-09"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/timeline/5",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Truman signs the act to provide assistance to Greece and Turkey (Public Law 75, 80th Congress).",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1947-05-22"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/timeline/6",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "George F. Kennan's anonymous \"X\" article in Foreign Affairs, \"The Sources of Soviet Conduct\", sets out the idea of containment.",
+   "uso:date": {
+    "@type": "xsd:gYearMonth",
+    "@value": "1947-07"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/timeline/7",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Truman signs NSC 68, a more militarized and global statement of Cold War strategy.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1950"
    }
   },
   {
@@ -77130,6 +77404,166 @@
     },
     {
      "@id": "https://github.com/john1hsu/usa-graph/id/tribal-sovereignty/timeline/9"
+    }
+   ]
+  },
+  {
+   "@id": "us:truman-doctrine",
+   "@type": "uso:Policy",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s12"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/truman-doctrine/s9"
+    }
+   ],
+   "rdfs:label": "Truman Doctrine",
+   "schema:startDate": {
+    "@type": "xsd:date",
+    "@value": "1947-03-12"
+   },
+   "skos:altLabel": [
+    "Special Message to the Congress on Greece and Turkey",
+    "Truman Doctrine of 1947"
+   ],
+   "skos:broader": {
+    "@id": "us:foreign-relations-of-the-united-states"
+   },
+   "skos:definition": "The foreign-policy commitment President Harry S. Truman announced to a joint session of Congress on March 12, 1947, when he asked for $400 million in aid for Greece and Turkey and declared that the United States should support free peoples resisting subjugation by armed minorities or outside pressures; Congress enacted the aid program that May.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/scheme/foreign-relations-and-military"
+   },
+   "skos:prefLabel": "Truman Doctrine",
+   "skos:related": [
+    {
+     "@id": "us:cold-war"
+    },
+    {
+     "@id": "us:containment"
+    },
+    {
+     "@id": "us:dean-acheson"
+    },
+    {
+     "@id": "us:george-f-kennan"
+    },
+    {
+     "@id": "us:marshall-plan"
+    },
+    {
+     "@id": "us:mccarthyism"
+    },
+    {
+     "@id": "us:monroe-doctrine"
+    },
+    {
+     "@id": "us:nato"
+    },
+    {
+     "@id": "us:nsc-68"
+    },
+    {
+     "@id": "us:soviet-union"
+    },
+    {
+     "@id": "us:united-nations"
+    },
+    {
+     "@id": "us:united-states-congress"
+    },
+    {
+     "@id": "us:vietnam-war"
+    }
+   ],
+   "uso:affected": [
+    {
+     "@id": "us:greece"
+    },
+    {
+     "@id": "us:turkey"
+    }
+   ],
+   "uso:challengedBy": {
+    "@id": "us:henry-a-wallace"
+   },
+   "uso:domain": "foreign-relations-and-military",
+   "uso:evidenceStatus": "interpretive",
+   "uso:file": "articles/foreign-relations-and-military/truman-doctrine.md",
+   "uso:influencedBy": {
+    "@id": "us:arthur-vandenberg"
+   },
+   "uso:introducedBy": {
+    "@id": "us:harry-s-truman"
+   },
+   "uso:ledTo": {
+    "@id": "us:greek-turkish-aid-act-of-1947"
+   },
+   "uso:level": "introductory",
+   "uso:misconception": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/misconception"
+   },
+   "uso:occurredDuring": {
+    "@id": "us:cold-war"
+   },
+   "uso:requires": {
+    "@id": "us:world-war-ii-and-the-united-states"
+   },
+   "uso:timelineEntry": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/timeline/1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/timeline/2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/timeline/3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/timeline/4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/timeline/5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/timeline/6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/truman-doctrine/timeline/7"
     }
    ]
   },

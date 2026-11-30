@@ -1442,6 +1442,23 @@ Every review question (with its answer) and every myth-versus-fact in the graph,
 - **Q:** How did the abandoned 1940s work affect the canal's 21st-century expansion?
   **A:** On the Atlantic side, Panama built its new, larger lock chambers on the original third-locks excavation, which sped construction; on the Pacific side the locks were placed elsewhere and the old cut was filled in.
 
+### [Truman Doctrine](../articles/foreign-relations-and-military/truman-doctrine.md) — Policy
+
+| Myth | Fact |
+|---|---|
+| The Truman Doctrine was simply George Kennan's containment strategy put into words, with Kennan's full backing. | Kennan's containment essay appeared four months after the speech, and Kennan objected to the speech's tone and ideological content and to military aid for Turkey, though he thought the commitment to Greece necessary. Some historians also argue that Truman and Acheson did not conceive the doctrine as a first step toward containment. |
+
+**Why it matters:** Both appeared in 1947 and later administrations folded them together under the single label of containment, so the speech is often remembered as Kennan's idea.
+
+- **Q:** Why did Truman ask Congress to aid Greece and Turkey in March 1947?
+  **A:** On February 21, 1947, Britain told the State Department it could no longer fund Greece and Turkey; Greece's government faced a Communist-led insurgency and Turkey faced Soviet pressure over the Straits, and U.S. officials feared that a Communist victory in Greece would destabilize Turkey and the Middle East.
+- **Q:** How did Congress build limits into the aid program?
+  **A:** The 1947 act allowed military personnel only in an advisory capacity, required the President to withdraw aid if the UN Security Council or General Assembly found it unnecessary or if a majority of Greeks or Turks asked for that, and let Congress end it by concurrent resolution.
+- **Q:** Why did George Kennan object to parts of the Truman Doctrine?
+  **A:** He disliked the speech's global, ideological tone, opposed military aid to Turkey and feared provoking the Soviet Union, although he supported the commitment to Greece.
+- **Q:** How have historians disagreed about the Truman Doctrine?
+  **A:** Orthodox historians saw it as a necessary answer to Soviet expansion; revisionists argued Truman exaggerated the threat and tied it to domestic anticommunism; others accept it as a turning point but question whether it was meant as the first step of containment.
+
 ### [War in Afghanistan (2001–2021)](../articles/foreign-relations-and-military/war-in-afghanistan.md) — Conflict
 
 | Myth | Fact |
