@@ -1557,6 +1557,21 @@ Every review question (with its answer) and every myth-versus-fact in the graph,
 - **Q:** How were Native nations' water rights treated in the Compact and later recognized?
   **A:** No tribe took part in the 1922 negotiations, and the Compact only said it did not affect U.S. obligations to tribes; in Arizona v. California (1963) the Supreme Court applied the 1908 Winters doctrine and held that five lower-river reservations had reserved enough water to irrigate their practicably irrigable land.
 
+### [Great Plains](../articles/geography-and-environment/great-plains.md) — NaturalFeature
+
+| Myth | Fact |
+|---|---|
+| Plowing the Plains would permanently increase rainfall — "rain follows the plow." | The idea, promoted by Samuel Aughey and Charles Dana Wilber around 1880–1881 during an unusually wet spell, collapsed when severe droughts returned in the 1890s; breaking the sod did not change the region's climate. |
+
+**Why it matters:** Railroads and land boosters used the slogan to sell farms, and it offered settlers a comforting answer to drought fears, so a few wet years were mistaken for a permanent change.
+
+- **Q:** Why do scholars describe the Great Plains' eastern edge as a transition zone rather than a sharp line, and what marks it?
+  **A:** The land changes gradually from humid to semiarid and from woodland to grassland; the National Park Service uses the 20-inch rainfall line, with shifts in vegetation and soils, while the Encyclopedia of the Great Plains follows the eastern borders of the Dakotas, Nebraska and Kansas.
+- **Q:** How did the destruction of the bison herds affect Plains Native nations?
+  **A:** Bison supplied food, clothing, shelter, tools and ceremony; the commercial slaughter driven by railroads, rifles, the hide trade and a military aim of controlling Native people cut the herds from tens of millions to under 1,000, devastating Native societies as their lands were being taken.
+- **Q:** Why did the "rain follows the plow" theory fail, and how have Plains farmers since coped with dry years?
+  **A:** A wet period around 1880 was mistaken for a lasting change, and the droughts of the 1890s (and later the 1930s) proved the climate unchanged; since about 1950 farmers have relied heavily on pumping the High Plains aquifer, whose stored water has fallen by about 10 percent.
+
 ### [Hayden Geological Survey of 1871](../articles/geography-and-environment/hayden-geological-survey-of-1871.md) — Event
 
 | Myth | Fact |

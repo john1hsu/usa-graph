@@ -20,6 +20,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1215 | Magna Carta promises that free men will be judged by their peers or by the law of the land. — [Due process](../articles/rights-and-law/due-process.md) |
 | 1354 | An English statute restating Magna Carta first uses the phrase "due process of law." — [Due process](../articles/rights-and-law/due-process.md) |
 | 1400 | The city has been abandoned; its people have dispersed and joined other Native communities. — [Cahokia](../articles/native-nations/cahokia.md) |
+| 1439 | A dry, warm period lasting until 1468 leads Upper Republican peoples to abandon farming villages in the central Plains. — [Great Plains](../articles/geography-and-environment/great-plains.md) |
 | 1507 | The mapmaker Martin Waldseemüller labels the Western Hemisphere's landmasses "America" after Amerigo Vespucci. — [United States](../articles/states-and-territories/united-states.md) |
 | 1533 | Spanish explorers reach the tip of present-day Baja California and give the name California. — [California](../articles/states-and-territories/california.md) |
 | 1540 | Hopi guides lead a party under García López de Cárdenas, part of Coronado's expedition, to the rim of the Grand Canyon. — [Colorado River](../articles/geography-and-environment/colorado-river.md) |
@@ -500,6 +501,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1805-09 | After a starving crossing of the Bitterroots on the Lolo Trail, the Corps is fed by the Nez Perce at Weippe Prairie. — [Lewis and Clark Expedition](../articles/early-republic-and-expansion/lewis-and-clark-expedition.md) |
 | 1805-11 | The expedition reaches the Pacific Ocean; members including York and Sacagawea vote on where to spend the winter. — [Lewis and Clark Expedition](../articles/early-republic-and-expansion/lewis-and-clark-expedition.md) |
 | 1805-12 | The Corps builds Fort Clatsop near present-day Astoria, Oregon. — [Lewis and Clark Expedition](../articles/early-republic-and-expansion/lewis-and-clark-expedition.md) |
+| 1806 | Zebulon Pike explores the Plains; with Stephen Long's in 1820, it feeds the image of a 'Great American Desert'. — [Great Plains](../articles/geography-and-environment/great-plains.md) |
 | 1806-03-23 | The return journey begins. — [Lewis and Clark Expedition](../articles/early-republic-and-expansion/lewis-and-clark-expedition.md) |
 | 1806-07 | Lewis's detachment fights Piegan Blackfeet on the Marias River, killing two men — the journey's only deadly clash. — [Lewis and Clark Expedition](../articles/early-republic-and-expansion/lewis-and-clark-expedition.md) |
 | 1806-09-23 | The expedition returns to St. Louis. — [Lewis and Clark Expedition](../articles/early-republic-and-expansion/lewis-and-clark-expedition.md) |
@@ -578,6 +580,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1819-06-26 | Abner Doubleday is born in Ballston Spa, New York. — [Abner Doubleday baseball myth](../articles/culture-and-arts/abner-doubleday-baseball-myth.md) |
 | 1819-09-02 | James Madison writes to Roane objecting to the breadth of the Court's rule of construction. — [McCulloch v. Maryland](../articles/rights-and-law/mcculloch-v-maryland.md) |
 | 1819-12 | The Sixteenth Congress convenes; Senate leaders go on to tie Maine's statehood to Missouri's. — [Missouri Compromise](../articles/early-republic-and-expansion/missouri-compromise.md) |
+| 1820 | Stephen Long's expedition follows the Platte River west; its report and map brand the Plains a desert unfit for farming. — [Great Plains](../articles/geography-and-environment/great-plains.md) |
 | 1820-02-15 – 1906-03-13 | **[Susan B. Anthony](../articles/people-who-shaped-america/susan-b-anthony.md)** (Person) |
 | 1820-02-15 | Born in Adams, Massachusetts, to Daniel and Lucy Anthony. — [Susan B. Anthony](../articles/people-who-shaped-america/susan-b-anthony.md) |
 | 1820-03-02 | The House accepts the compromise, admitting Missouri without restriction and closing the territory north of 36°30′ to slavery. — [Missouri Compromise](../articles/early-republic-and-expansion/missouri-compromise.md) |
@@ -650,6 +653,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1832 | In Worcester v. Georgia the Court holds that Georgia's laws have no force within the Cherokee Nation. — [Cherokee Nation v. Georgia](../articles/native-nations/cherokee-nation-v-georgia.md) |
 | 1832 | In Worcester v. Georgia the Court rules that Georgia's laws have no force in Cherokee territory; Georgia and the president do not enforce the ruling. — [Indian Removal Act](../articles/native-nations/indian-removal-act.md) |
 | 1832 | Samuel F. B. Morse reportedly conceives of electric signaling on a voyage home from Europe. — [Electric telegraph](../articles/science-and-innovation/telegraph.md) |
+| 1832 | Shallow-draft steamboats begin reaching the mouth of the Yellowstone on the Missouri River. — [Great Plains](../articles/geography-and-environment/great-plains.md) |
 | 1832 | South Carolina passes an Ordinance of Nullification against the federal tariffs of 1828 and 1832. — [Federalism](../articles/constitution-and-government/federalism.md) |
 | 1832-07-10 | President Andrew Jackson vetoes a bill to recharter the bank, arguing the Court's view does not bind Congress or the President. — [McCulloch v. Maryland](../articles/rights-and-law/mcculloch-v-maryland.md) |
 | 1832-07-10 | Vetoes the bill to recharter the Second Bank of the United States. — [Andrew Jackson](../articles/presidents-and-founders/andrew-jackson.md) |
@@ -1132,8 +1136,10 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1880 | Ferdinand de Lesseps's French company begins excavating a canal in Panama, then part of Colombia. — [Panama Canal](../articles/foreign-relations-and-military/panama-canal.md) |
 | 1880 | The Angell Treaty allows the United States to regulate or limit, but not wholly prohibit, Chinese immigration. — [Chinese Exclusion Act](../articles/gilded-age-and-progressive-era/chinese-exclusion-act.md) |
 | 1880 | The bay's oyster harvest peaks at about 6.3 million bushels of market oysters. — [Chesapeake Bay](../articles/geography-and-environment/chesapeake-bay.md) |
+| 1880 | The commercial 'Great Slaughter' of bison, under way since about 1820, has nearly ended; fewer than 1,000 survive by the 1890s. — [Great Plains](../articles/geography-and-environment/great-plains.md) |
 | 1880-06 | Graduates from Harvard College. — [Theodore Roosevelt](../articles/presidents-and-founders/theodore-roosevelt.md) |
 | 1880-10-18 | After Auk Tlingit chief Kowee brings in gold ore, prospectors stake the Silver Bow Basin townsite that becomes Juneau. — [Alaska](../articles/states-and-territories/alaska.md) |
+| 1881 | Charles Dana Wilber's booster book popularizes the slogan 'rain follows the plow'. — [Great Plains](../articles/geography-and-environment/great-plains.md) |
 | 1881 | Tennessee orders segregated railroad cars, a law often called the first Jim Crow law. — [Jim Crow laws](../articles/gilded-age-and-progressive-era/jim-crow-laws.md) |
 | 1881 | The first volume of the History of Woman Suffrage, by Stanton, Anthony and Matilda Joslyn Gage, is published. — [Susan B. Anthony](../articles/people-who-shaped-america/susan-b-anthony.md) |
 | 1882 | Congress passes the Chinese Exclusion Act, barring Chinese laborers and making Chinese immigrants ineligible for citizenship. — [Angel Island Immigration Station](../articles/society-and-people/angel-island-immigration-station.md) |
@@ -1195,6 +1201,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1890 | Louisiana passes the Separate Car Act, one of nine state laws of 1887–1892 separating passengers by race. — [Jim Crow laws](../articles/gilded-age-and-progressive-era/jim-crow-laws.md) |
 | 1890 | Louisiana's legislature passes the Separate Car Act (Act No. 111), requiring separate railroad cars for Black and white passengers. — [Plessy v. Ferguson](../articles/gilded-age-and-progressive-era/plessy-v-ferguson.md) |
 | 1890 | New York State takes the Onondaga Nation's wampum belts. — [Haudenosaunee](../articles/native-nations/haudenosaunee.md) |
+| 1890 | Severe droughts of the 1890s bring crop failures and depopulation and discredit the rain-follows-the-plow theory. — [Great Plains](../articles/geography-and-environment/great-plains.md) |
 | 1890 | The census counts 1,099,850 residents, making Chicago the second-largest U.S. city. — [Chicago](../articles/regions-cities-and-landmarks/chicago.md) |
 | 1890 | The foreign-born share of the population peaks at 14.8 percent. — [Immigration to the United States](../articles/society-and-people/immigration-to-the-united-states.md) |
 | 1890 | The rival associations merge as the National American Woman Suffrage Association; Wyoming enters the Union with women's suffrage. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
@@ -1373,6 +1380,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1910 – 1970 | **[Great Migration](../articles/gilded-age-and-progressive-era/great-migration.md)** (Event) |
 | 1910 | Almost nine in ten Black Americans live in the South; the First Great Migration begins. — [Great Migration](../articles/gilded-age-and-progressive-era/great-migration.md) |
 | 1910 | Elected to the New York State Senate. — [Franklin D. Roosevelt](../articles/presidents-and-founders/franklin-d-roosevelt.md) |
+| 1910 | Seventy-one percent of North Dakotans are foreign-born or the children of immigrants. — [Great Plains](../articles/geography-and-environment/great-plains.md) |
 | 1910 | Southwesterners begin moving west to California in significant numbers. — [Okies](../articles/society-and-people/okies.md) |
 | 1910 | The Angel Island Immigration Station opens in San Francisco Bay; it operates until 1940. — [Chinese Americans](../articles/society-and-people/chinese-americans.md) |
 | 1910 | The Great Migration out of the South begins; about six million people move north and west by 1970. — [African Americans](../articles/society-and-people/african-americans.md) |
@@ -1561,6 +1569,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1931 – 1940 | **[Dust Bowl](../articles/depression-and-world-war/dust-bowl.md)** (Event) |
 | 1931 | Detainee Smiley Jann (Jann Mon Fong) copies 99 poems from the walls. — [Chinese detention-barracks poetry](../articles/culture-and-arts/chinese-detention-barracks-poetry.md) |
 | 1931 | Drought ruins the Southern Plains wheat crop in the autumn, leaving fields bare. — [Dust Bowl](../articles/depression-and-world-war/dust-bowl.md) |
+| 1931 | Walter Prescott Webb's The Great Plains and Nevin Fenneman's physiography help fix the region's name and image. — [Great Plains](../articles/geography-and-environment/great-plains.md) |
 | 1931-03-03 | Congress makes The Star-Spangled Banner the national anthem. — [National symbols of the United States](../articles/symbols-and-national-identity/national-symbols-of-the-united-states.md) |
 | 1931-03-03 | The Senate passes the bill and President Herbert Hoover signs it into law. — [The Star-Spangled Banner](../articles/symbols-and-national-identity/star-spangled-banner.md) |
 | 1931-03-11 | The construction contract is awarded to Six Companies on a bid of about $48.9 million. — [Hoover Dam](../articles/regions-cities-and-landmarks/hoover-dam.md) |
@@ -1650,6 +1659,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1936-06 | In Morehead v. New York ex rel. Tipaldo, a 5–4 Court strikes down New York's minimum wage law for women. — [West Coast Hotel Co. v. Parrish](../articles/rights-and-law/west-coast-hotel-co-v-parrish.md) |
 | 1936-09-06 | In a fireside chat Roosevelt reports on his tour of nine drought states and outlines work relief and land-use plans. — [Dust Bowl](../articles/depression-and-world-war/dust-bowl.md) |
 | 1936-10-26 | The first generating unit, N-2, goes into full operation. — [Hoover Dam](../articles/regions-cities-and-landmarks/hoover-dam.md) |
+| 1936-12 | The report The Future of the Great Plains goes to President Franklin D. Roosevelt during the Dust Bowl. — [Great Plains](../articles/geography-and-environment/great-plains.md) |
 | 1936-12-03 | The Buenos Aires peace conference opens with Roosevelt in attendance; the United States accepts its non-intervention protocol without reservation. — [Good Neighbor Policy](../articles/foreign-relations-and-military/good-neighbor-policy.md) |
 | 1936-12-16 | The U.S. Supreme Court hears two days of argument in West Coast Hotel Co. v. Parrish. — [West Coast Hotel Co. v. Parrish](../articles/rights-and-law/west-coast-hotel-co-v-parrish.md) |
 | 1936-12-19 | At conference the justices split 4–4, with Justice Stone absent in the hospital; the vote is held until he returns. — [West Coast Hotel Co. v. Parrish](../articles/rights-and-law/west-coast-hotel-co-v-parrish.md) |
@@ -1851,6 +1861,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1950 | About 1.2 million Black southerners leave per decade through the 1950s and 1960s. — [Great Migration](../articles/gilded-age-and-progressive-era/great-migration.md) |
 | 1950 | Amendments bring about 9 million more workers into coverage, including regularly employed farm and domestic workers and most self-employed people. — [Social Security Act](../articles/depression-and-world-war/social-security-act.md) |
 | 1950 | Mullane v. Central Hanover Bank sets minimum requirements of notice, a hearing and an impartial tribunal. — [Due process](../articles/rights-and-law/due-process.md) |
+| 1950 | Substantial groundwater irrigation from the High Plains aquifer begins in earnest. — [Great Plains](../articles/geography-and-environment/great-plains.md) |
 | 1950 | The census records the city's peak population, 3,620,962. — [Chicago](../articles/regions-cities-and-landmarks/chicago.md) |
 | 1950 | Truman signs NSC 68, a more militarized and global statement of Cold War strategy. — [Truman Doctrine](../articles/foreign-relations-and-military/truman-doctrine.md) |
 | 1950-02-09 | Senator Joseph McCarthy tells the Women's Republican Club of Wheeling, West Virginia, that he holds a list of 205 State Department Communists. — [McCarthyism](../articles/cold-war-and-civil-rights/mccarthyism.md) |
@@ -2379,6 +2390,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 2018-09-12 | The U.S. Commission on Civil Rights unanimously recommends that Congress restore preclearance. — [Shelby County v. Holder](../articles/democracy-and-elections/shelby-county-v-holder.md) |
 | 2018-11-16 | The Cybersecurity and Infrastructure Security Agency Act creates CISA within the department. — [Department of Homeland Security](../articles/contemporary-america/department-of-homeland-security.md) |
 | 2018-12-20 | Congress awards a collective Congressional Gold Medal to Chinese American veterans of World War II. — [Chinese Americans](../articles/society-and-people/chinese-americans.md) |
+| 2019 | The USGS reports the aquifer's water level down 16.5 feet on average, and its stored water down about 10 percent, since predevelopment. — [Great Plains](../articles/geography-and-environment/great-plains.md) |
 | 2019 | The penalty for going without coverage falls to $0 under the 2017 tax law. — [Affordable Care Act](../articles/contemporary-america/affordable-care-act.md) |
 | 2019-06-18 | Governor Gavin Newsom formally apologizes on behalf of the State of California to California Native peoples. — [California Gold Rush](../articles/early-republic-and-expansion/california-gold-rush.md) |
 | 2019-08-01 | IEEE dedicates a milestone plaque at Lick Observatory for the 1969 experiment. — [Lunar Laser Ranging Experiment](../articles/science-and-innovation/lunar-laser-ranging-experiment.md) |

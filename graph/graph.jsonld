@@ -10072,6 +10072,148 @@
    }
   },
   {
+   "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/misconception",
+   "@type": "uso:Misconception",
+   "uso:fact": "The idea, promoted by Samuel Aughey and Charles Dana Wilber around 1880–1881 during an unusually wet spell, collapsed when severe droughts returned in the 1890s; breaking the sod did not change the region's climate.",
+   "uso:myth": "Plowing the Plains would permanently increase rainfall — \"rain follows the plow.\"",
+   "uso:why": "Railroads and land boosters used the slogan to sell farms, and it offered settlers a comforting answer to drought fears, so a few wet years were mistaken for a permanent change."
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/review/1",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why do scholars describe the Great Plains' eastern edge as a transition zone rather than a sharp line, and what marks it?",
+   "uso:answer": "The land changes gradually from humid to semiarid and from woodland to grassland; the National Park Service uses the 20-inch rainfall line, with shifts in vegetation and soils, while the Encyclopedia of the Great Plains follows the eastern borders of the Dakotas, Nebraska and Kansas.",
+   "uso:questionFor": {
+    "@id": "us:great-plains"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/review/2",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "How did the destruction of the bison herds affect Plains Native nations?",
+   "uso:answer": "Bison supplied food, clothing, shelter, tools and ceremony; the commercial slaughter driven by railroads, rifles, the hide trade and a military aim of controlling Native people cut the herds from tens of millions to under 1,000, devastating Native societies as their lands were being taken.",
+   "uso:questionFor": {
+    "@id": "us:great-plains"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/review/3",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why did the \"rain follows the plow\" theory fail, and how have Plains farmers since coped with dry years?",
+   "uso:answer": "A wet period around 1880 was mistaken for a lasting change, and the droughts of the 1890s (and later the 1930s) proved the climate unchanged; since about 1950 farmers have relied heavily on pumping the High Plains aquifer, whose stored water has fallen by about 10 percent.",
+   "uso:questionFor": {
+    "@id": "us:great-plains"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/1",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "A dry, warm period lasting until 1468 leads Upper Republican peoples to abandon farming villages in the central Plains.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1439"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/10",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The report The Future of the Great Plains goes to President Franklin D. Roosevelt during the Dust Bowl.",
+   "uso:date": {
+    "@type": "xsd:gYearMonth",
+    "@value": "1936-12"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/11",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Substantial groundwater irrigation from the High Plains aquifer begins in earnest.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1950"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/12",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The USGS reports the aquifer's water level down 16.5 feet on average, and its stored water down about 10 percent, since predevelopment.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "2019"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/2",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Zebulon Pike explores the Plains; with Stephen Long's in 1820, it feeds the image of a 'Great American Desert'.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1806"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/3",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Stephen Long's expedition follows the Platte River west; its report and map brand the Plains a desert unfit for farming.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1820"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/4",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Shallow-draft steamboats begin reaching the mouth of the Yellowstone on the Missouri River.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1832"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/5",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The commercial 'Great Slaughter' of bison, under way since about 1820, has nearly ended; fewer than 1,000 survive by the 1890s.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1880"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/6",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Charles Dana Wilber's booster book popularizes the slogan 'rain follows the plow'.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1881"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/7",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Severe droughts of the 1890s bring crop failures and depopulation and discredit the rain-follows-the-plow theory.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1890"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/8",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Seventy-one percent of North Dakotans are foreign-born or the children of immigrants.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1910"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/9",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Walter Prescott Webb's The Great Plains and Nevin Fenneman's physiography help fix the region's name and image.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1931"
+   }
+  },
+  {
    "@id": "https://github.com/john1hsu/usa-graph/id/great-railroad-strike-of-1877/misconception",
    "@type": "uso:Misconception",
    "uso:fact": "The walkout began on the Baltimore and Ohio Railroad and spread largely on its own along the rail lines; almost none of the strikers belonged to a union and no leaders or organization controlled the strike as a whole, although local groups such as a railroad firemen's organization in West Virginia and socialists in Chicago and St. Louis played real roles in particular places.",
@@ -30979,6 +31121,118 @@
     "@id": "https://depts.washington.edu/moving1/second_great_migration.shtml"
    },
    "uso:sourceType": "academic"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/great-plains/s1",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Encyclopedia of the Great Plains (University of Nebraska–Lincoln), by David J. Wishart, editor",
+   "dcterms:title": "The Great Plains Region",
+   "schema:url": {
+    "@id": "https://plainshumanities.unl.edu/encyclopedia/intro.html"
+   },
+   "uso:sourceType": "scholarly-encyclopedia"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/great-plains/s2",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "National Park Service",
+   "dcterms:title": "Great Plains Province",
+   "schema:url": {
+    "@id": "https://www.nps.gov/articles/greatplainsprovince.htm"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/great-plains/s3",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Encyclopedia of the Great Plains (University of Nebraska–Lincoln), by Martyn J. Bowden",
+   "dcterms:title": "Great American Desert",
+   "schema:url": {
+    "@id": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.ii.032.html"
+   },
+   "uso:sourceType": "scholarly-encyclopedia"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/great-plains/s4",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "History Nebraska (Nebraska State Historical Society), by David Bristow",
+   "dcterms:title": "Is Nebraska a \"Desert\"? No… and Yes!",
+   "schema:url": {
+    "@id": "https://history.nebraska.gov/is-nebraska-a-desert-no-and-yes/"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/great-plains/s5",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Encyclopedia of the Great Plains (University of Nebraska–Lincoln), by M. Jean Ferrill",
+   "dcterms:title": "Rainfall Follows the Plow",
+   "schema:url": {
+    "@id": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.ii.049.html"
+   },
+   "uso:sourceType": "scholarly-encyclopedia"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/great-plains/s6",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "National Park Service, James A. Garfield National Historic Site, by Todd Arrington",
+   "dcterms:title": "James A. Garfield and \"Rain Follows the Plow\"",
+   "schema:url": {
+    "@id": "https://www.nps.gov/articles/000/james-a-garfield-and-rain-follows-the-plow.htm"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/great-plains/s7",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "National Park Service",
+   "dcterms:title": "People and Bison",
+   "schema:url": {
+    "@id": "https://www.nps.gov/subjects/bison/people.htm"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/great-plains/s8",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "U.S. Geological Survey",
+   "dcterms:title": "Water-Level and Recoverable Water in Storage Changes, High Plains Aquifer, Predevelopment to 2019 and 2017 to 2019 (Scientific Investigations Report 2023–5143)",
+   "schema:url": {
+    "@id": "https://pubs.usgs.gov/publication/sir20235143/full"
+   },
+   "uso:sourceType": "government"
   },
   {
    "@id": "https://github.com/john1hsu/usa-graph/id/source/great-railroad-strike-of-1877/s1",
@@ -62224,6 +62478,185 @@
     },
     {
      "@id": "https://github.com/john1hsu/usa-graph/id/great-migration/timeline/9"
+    }
+   ]
+  },
+  {
+   "@id": "us:great-plains",
+   "@type": "uso:NaturalFeature",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/great-plains/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/great-plains/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/great-plains/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/great-plains/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/great-plains/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/great-plains/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/great-plains/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/great-plains/s8"
+    }
+   ],
+   "rdfs:label": "Great Plains",
+   "skos:altLabel": [
+    "Great Plains Province",
+    "The Plains"
+   ],
+   "skos:broader": {
+    "@id": "us:physical-geography-of-the-united-states"
+   },
+   "skos:definition": "The vast, semiarid grassland that slopes east from the Rocky Mountain front across the middle of North America, from the Canadian Prairie Provinces to the Rio Grande; homeland of Native nations and the bison for thousands of years, it was later remade by railroads, homesteading, drought and groundwater irrigation.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/scheme/geography-and-environment"
+   },
+   "skos:prefLabel": "Great Plains",
+   "skos:related": [
+    {
+     "@id": "us:american-bison"
+    },
+    {
+     "@id": "us:dust-bowl"
+    },
+    {
+     "@id": "us:exodusters"
+    },
+    {
+     "@id": "us:great-american-desert"
+    },
+    {
+     "@id": "us:high-plains-aquifer"
+    },
+    {
+     "@id": "us:homestead-act"
+    },
+    {
+     "@id": "us:indian-territory"
+    },
+    {
+     "@id": "us:kansas"
+    },
+    {
+     "@id": "us:kiowa"
+    },
+    {
+     "@id": "us:lakota"
+    },
+    {
+     "@id": "us:manifest-destiny"
+    },
+    {
+     "@id": "us:missouri-river"
+    },
+    {
+     "@id": "us:nebraska"
+    },
+    {
+     "@id": "us:north-dakota"
+    },
+    {
+     "@id": "us:oklahoma"
+    },
+    {
+     "@id": "us:osage-nation"
+    },
+    {
+     "@id": "us:pawnee-nation"
+    },
+    {
+     "@id": "us:rain-follows-the-plow"
+    },
+    {
+     "@id": "us:south-dakota"
+    },
+    {
+     "@id": "us:texas"
+    },
+    {
+     "@id": "us:the-west"
+    },
+    {
+     "@id": "us:wounded-knee-massacre"
+    },
+    {
+     "@id": "us:wyoming"
+    }
+   ],
+   "uso:borders": [
+    {
+     "@id": "us:central-lowlands"
+    },
+    {
+     "@id": "us:rocky-mountains"
+    }
+   ],
+   "uso:domain": "geography-and-environment",
+   "uso:evidenceStatus": "established",
+   "uso:file": "articles/geography-and-environment/great-plains.md",
+   "uso:level": "introductory",
+   "uso:locatedIn": [
+    {
+     "@id": "us:canada"
+    },
+    {
+     "@id": "us:united-states"
+    }
+   ],
+   "uso:misconception": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/misconception"
+   },
+   "uso:timelineEntry": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/12"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/great-plains/timeline/9"
     }
    ]
   },

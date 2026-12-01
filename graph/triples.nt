@@ -7445,6 +7445,119 @@
 <https://github.com/john1hsu/usa-graph/id/great-migration> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/great-migration/timeline/9> .
 <https://github.com/john1hsu/usa-graph/id/great-migration> <https://schema.org/endDate> "1970"^^<http://www.w3.org/2001/XMLSchema#gYear> .
 <https://github.com/john1hsu/usa-graph/id/great-migration> <https://schema.org/startDate> "1910"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Misconception> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/misconception> <https://github.com/john1hsu/usa-graph/ontology#fact> "The idea, promoted by Samuel Aughey and Charles Dana Wilber around 1880–1881 during an unusually wet spell, collapsed when severe droughts returned in the 1890s; breaking the sod did not change the region's climate." .
+<https://github.com/john1hsu/usa-graph/id/great-plains/misconception> <https://github.com/john1hsu/usa-graph/ontology#myth> "Plowing the Plains would permanently increase rainfall — \"rain follows the plow.\"" .
+<https://github.com/john1hsu/usa-graph/id/great-plains/misconception> <https://github.com/john1hsu/usa-graph/ontology#why> "Railroads and land boosters used the slogan to sell farms, and it offered settlers a comforting answer to drought fears, so a few wet years were mistaken for a permanent change." .
+<https://github.com/john1hsu/usa-graph/id/great-plains/review/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/review/1> <http://www.w3.org/2000/01/rdf-schema#label> "Why do scholars describe the Great Plains' eastern edge as a transition zone rather than a sharp line, and what marks it?" .
+<https://github.com/john1hsu/usa-graph/id/great-plains/review/1> <https://github.com/john1hsu/usa-graph/ontology#answer> "The land changes gradually from humid to semiarid and from woodland to grassland; the National Park Service uses the 20-inch rainfall line, with shifts in vegetation and soils, while the Encyclopedia of the Great Plains follows the eastern borders of the Dakotas, Nebraska and Kansas." .
+<https://github.com/john1hsu/usa-graph/id/great-plains/review/1> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/great-plains> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/review/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/review/2> <http://www.w3.org/2000/01/rdf-schema#label> "How did the destruction of the bison herds affect Plains Native nations?" .
+<https://github.com/john1hsu/usa-graph/id/great-plains/review/2> <https://github.com/john1hsu/usa-graph/ontology#answer> "Bison supplied food, clothing, shelter, tools and ceremony; the commercial slaughter driven by railroads, rifles, the hide trade and a military aim of controlling Native people cut the herds from tens of millions to under 1,000, devastating Native societies as their lands were being taken." .
+<https://github.com/john1hsu/usa-graph/id/great-plains/review/2> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/great-plains> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/review/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/review/3> <http://www.w3.org/2000/01/rdf-schema#label> "Why did the \"rain follows the plow\" theory fail, and how have Plains farmers since coped with dry years?" .
+<https://github.com/john1hsu/usa-graph/id/great-plains/review/3> <https://github.com/john1hsu/usa-graph/ontology#answer> "A wet period around 1880 was mistaken for a lasting change, and the droughts of the 1890s (and later the 1930s) proved the climate unchanged; since about 1950 farmers have relied heavily on pumping the High Plains aquifer, whose stored water has fallen by about 10 percent." .
+<https://github.com/john1hsu/usa-graph/id/great-plains/review/3> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/great-plains> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/10> <http://www.w3.org/2000/01/rdf-schema#label> "The report The Future of the Great Plains goes to President Franklin D. Roosevelt during the Dust Bowl." .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/10> <https://github.com/john1hsu/usa-graph/ontology#date> "1936-12"^^<http://www.w3.org/2001/XMLSchema#gYearMonth> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/11> <http://www.w3.org/2000/01/rdf-schema#label> "Substantial groundwater irrigation from the High Plains aquifer begins in earnest." .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/11> <https://github.com/john1hsu/usa-graph/ontology#date> "1950"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/12> <http://www.w3.org/2000/01/rdf-schema#label> "The USGS reports the aquifer's water level down 16.5 feet on average, and its stored water down about 10 percent, since predevelopment." .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/12> <https://github.com/john1hsu/usa-graph/ontology#date> "2019"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/1> <http://www.w3.org/2000/01/rdf-schema#label> "A dry, warm period lasting until 1468 leads Upper Republican peoples to abandon farming villages in the central Plains." .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/1> <https://github.com/john1hsu/usa-graph/ontology#date> "1439"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/2> <http://www.w3.org/2000/01/rdf-schema#label> "Zebulon Pike explores the Plains; with Stephen Long's in 1820, it feeds the image of a 'Great American Desert'." .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/2> <https://github.com/john1hsu/usa-graph/ontology#date> "1806"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/3> <http://www.w3.org/2000/01/rdf-schema#label> "Stephen Long's expedition follows the Platte River west; its report and map brand the Plains a desert unfit for farming." .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/3> <https://github.com/john1hsu/usa-graph/ontology#date> "1820"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/4> <http://www.w3.org/2000/01/rdf-schema#label> "Shallow-draft steamboats begin reaching the mouth of the Yellowstone on the Missouri River." .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/4> <https://github.com/john1hsu/usa-graph/ontology#date> "1832"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/5> <http://www.w3.org/2000/01/rdf-schema#label> "The commercial 'Great Slaughter' of bison, under way since about 1820, has nearly ended; fewer than 1,000 survive by the 1890s." .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/5> <https://github.com/john1hsu/usa-graph/ontology#date> "1880"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/6> <http://www.w3.org/2000/01/rdf-schema#label> "Charles Dana Wilber's booster book popularizes the slogan 'rain follows the plow'." .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/6> <https://github.com/john1hsu/usa-graph/ontology#date> "1881"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/7> <http://www.w3.org/2000/01/rdf-schema#label> "Severe droughts of the 1890s bring crop failures and depopulation and discredit the rain-follows-the-plow theory." .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/7> <https://github.com/john1hsu/usa-graph/ontology#date> "1890"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/8> <http://www.w3.org/2000/01/rdf-schema#label> "Seventy-one percent of North Dakotans are foreign-born or the children of immigrants." .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/8> <https://github.com/john1hsu/usa-graph/ontology#date> "1910"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/9> <http://www.w3.org/2000/01/rdf-schema#label> "Walter Prescott Webb's The Great Plains and Nevin Fenneman's physiography help fix the region's name and image." .
+<https://github.com/john1hsu/usa-graph/id/great-plains/timeline/9> <https://github.com/john1hsu/usa-graph/ontology#date> "1931"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://purl.org/dc/terms/created> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#NaturalFeature> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2000/01/rdf-schema#label> "Great Plains" .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#altLabel> "Great Plains Province" .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#altLabel> "The Plains" .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/usa-graph/id/physical-geography-of-the-united-states> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#definition> "The vast, semiarid grassland that slopes east from the Rocky Mountain front across the middle of North America, from the Canadian Prairie Provinces to the Rio Grande; homeland of Native nations and the bison for thousands of years, it was later remade by railroads, homesteading, drought and groundwater irrigation." .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/usa-graph/id/scheme/geography-and-environment> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#prefLabel> "Great Plains" .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/american-bison> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/dust-bowl> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/exodusters> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/great-american-desert> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/high-plains-aquifer> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/homestead-act> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/indian-territory> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/kansas> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/kiowa> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/lakota> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/manifest-destiny> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/missouri-river> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/nebraska> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/north-dakota> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/oklahoma> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/osage-nation> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/pawnee-nation> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rain-follows-the-plow> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/south-dakota> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/texas> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/the-west> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/wounded-knee-massacre> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/wyoming> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/great-plains/s1> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/great-plains/s2> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/great-plains/s3> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/great-plains/s4> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/great-plains/s5> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/great-plains/s6> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/great-plains/s7> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/great-plains/s8> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#borders> <https://github.com/john1hsu/usa-graph/id/central-lowlands> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#borders> <https://github.com/john1hsu/usa-graph/id/rocky-mountains> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#domain> "geography-and-environment" .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#evidenceStatus> "established" .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#file> "articles/geography-and-environment/great-plains.md" .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#level> "introductory" .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#locatedIn> <https://github.com/john1hsu/usa-graph/id/canada> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#locatedIn> <https://github.com/john1hsu/usa-graph/id/united-states> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#misconception> <https://github.com/john1hsu/usa-graph/id/great-plains/misconception> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/great-plains/timeline/10> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/great-plains/timeline/11> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/great-plains/timeline/12> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/great-plains/timeline/1> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/great-plains/timeline/2> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/great-plains/timeline/3> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/great-plains/timeline/4> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/great-plains/timeline/5> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/great-plains/timeline/6> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/great-plains/timeline/7> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/great-plains/timeline/8> .
+<https://github.com/john1hsu/usa-graph/id/great-plains> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/great-plains/timeline/9> .
 <https://github.com/john1hsu/usa-graph/id/great-railroad-strike-of-1877/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Misconception> .
 <https://github.com/john1hsu/usa-graph/id/great-railroad-strike-of-1877/misconception> <https://github.com/john1hsu/usa-graph/ontology#fact> "The walkout began on the Baltimore and Ohio Railroad and spread largely on its own along the rail lines; almost none of the strikers belonged to a union and no leaders or organization controlled the strike as a whole, although local groups such as a railroad firemen's organization in West Virginia and socialists in Chicago and St. Louis played real roles in particular places." .
 <https://github.com/john1hsu/usa-graph/id/great-railroad-strike-of-1877/misconception> <https://github.com/john1hsu/usa-graph/ontology#myth> "The 1877 strike was a planned national uprising, organized and directed by labor unions or radical leaders." .
@@ -20036,6 +20149,54 @@
 <https://github.com/john1hsu/usa-graph/id/source/great-migration/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
 <https://github.com/john1hsu/usa-graph/id/source/great-migration/s7> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "academic" .
 <https://github.com/john1hsu/usa-graph/id/source/great-migration/s7> <https://schema.org/url> <https://depts.washington.edu/moving1/second_great_migration.shtml> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s1> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s1> <http://purl.org/dc/terms/publisher> "Encyclopedia of the Great Plains (University of Nebraska–Lincoln), by David J. Wishart, editor" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s1> <http://purl.org/dc/terms/title> "The Great Plains Region" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s1> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s1> <https://schema.org/url> <https://plainshumanities.unl.edu/encyclopedia/intro.html> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s2> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s2> <http://purl.org/dc/terms/publisher> "National Park Service" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s2> <http://purl.org/dc/terms/title> "Great Plains Province" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s2> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s2> <https://schema.org/url> <https://www.nps.gov/articles/greatplainsprovince.htm> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s3> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s3> <http://purl.org/dc/terms/publisher> "Encyclopedia of the Great Plains (University of Nebraska–Lincoln), by Martyn J. Bowden" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s3> <http://purl.org/dc/terms/title> "Great American Desert" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s3> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s3> <https://schema.org/url> <https://plainshumanities.unl.edu/encyclopedia/doc/egp.ii.032.html> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s4> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s4> <http://purl.org/dc/terms/publisher> "History Nebraska (Nebraska State Historical Society), by David Bristow" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s4> <http://purl.org/dc/terms/title> "Is Nebraska a \"Desert\"? No… and Yes!" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s4> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s4> <https://schema.org/url> <https://history.nebraska.gov/is-nebraska-a-desert-no-and-yes/> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s5> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s5> <http://purl.org/dc/terms/publisher> "Encyclopedia of the Great Plains (University of Nebraska–Lincoln), by M. Jean Ferrill" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s5> <http://purl.org/dc/terms/title> "Rainfall Follows the Plow" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s5> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s5> <https://schema.org/url> <https://plainshumanities.unl.edu/encyclopedia/doc/egp.ii.049.html> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s6> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s6> <http://purl.org/dc/terms/publisher> "National Park Service, James A. Garfield National Historic Site, by Todd Arrington" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s6> <http://purl.org/dc/terms/title> "James A. Garfield and \"Rain Follows the Plow\"" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s6> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s6> <https://schema.org/url> <https://www.nps.gov/articles/000/james-a-garfield-and-rain-follows-the-plow.htm> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s7> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s7> <http://purl.org/dc/terms/publisher> "National Park Service" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s7> <http://purl.org/dc/terms/title> "People and Bison" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s7> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s7> <https://schema.org/url> <https://www.nps.gov/subjects/bison/people.htm> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s8> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s8> <http://purl.org/dc/terms/publisher> "U.S. Geological Survey" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s8> <http://purl.org/dc/terms/title> "Water-Level and Recoverable Water in Storage Changes, High Plains Aquifer, Predevelopment to 2019 and 2017 to 2019 (Scientific Investigations Report 2023–5143)" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s8> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/usa-graph/id/source/great-plains/s8> <https://schema.org/url> <https://pubs.usgs.gov/publication/sir20235143/full> .
 <https://github.com/john1hsu/usa-graph/id/source/great-railroad-strike-of-1877/s1> <http://purl.org/dc/terms/date> "2026-11-13"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/usa-graph/id/source/great-railroad-strike-of-1877/s1> <http://purl.org/dc/terms/publisher> "Robert D. Johnston, Miller Center of Public Affairs, University of Virginia" .
 <https://github.com/john1hsu/usa-graph/id/source/great-railroad-strike-of-1877/s1> <http://purl.org/dc/terms/title> "Rutherford B. Hayes: Domestic Affairs" .

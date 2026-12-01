@@ -12591,6 +12591,224 @@
   ]
  },
  {
+  "id": "us:great-plains",
+  "title": "Great Plains",
+  "aliases": [
+   "The Plains",
+   "Great Plains Province"
+  ],
+  "type": "NaturalFeature",
+  "domain": "geography-and-environment",
+  "level": "introductory",
+  "evidenceStatus": "established",
+  "file": "articles/geography-and-environment/great-plains.md",
+  "created": "2026-12-01",
+  "summary": "The vast, semiarid grassland that slopes east from the Rocky Mountain front across the middle of North America, from the Canadian Prairie Provinces to the Rio Grande; homeland of Native nations and the bison for thousands of years, it was later remade by railroads, homesteading, drought and groundwater irrigation.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "us:physical-geography-of-the-united-states"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:dust-bowl"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:the-west"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:wyoming"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:texas"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:kansas"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:nebraska"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:north-dakota"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:south-dakota"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:oklahoma"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:american-bison"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:lakota"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:pawnee-nation"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:kiowa"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:osage-nation"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:indian-territory"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:wounded-knee-massacre"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:exodusters"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:homestead-act"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:manifest-destiny"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:great-american-desert"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:rain-follows-the-plow"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:high-plains-aquifer"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:missouri-river"
+   },
+   {
+    "predicate": "uso:locatedIn",
+    "object": "us:united-states",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:locatedIn",
+    "object": "us:canada",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:borders",
+    "object": "us:rocky-mountains",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:borders",
+    "object": "us:central-lowlands",
+    "source": "s2",
+    "confidence": "high"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "review": [
+   {
+    "question": "Why do scholars describe the Great Plains' eastern edge as a transition zone rather than a sharp line, and what marks it?",
+    "answer": "The land changes gradually from humid to semiarid and from woodland to grassland; the National Park Service uses the 20-inch rainfall line, with shifts in vegetation and soils, while the Encyclopedia of the Great Plains follows the eastern borders of the Dakotas, Nebraska and Kansas."
+   },
+   {
+    "question": "How did the destruction of the bison herds affect Plains Native nations?",
+    "answer": "Bison supplied food, clothing, shelter, tools and ceremony; the commercial slaughter driven by railroads, rifles, the hide trade and a military aim of controlling Native people cut the herds from tens of millions to under 1,000, devastating Native societies as their lands were being taken."
+   },
+   {
+    "question": "Why did the \"rain follows the plow\" theory fail, and how have Plains farmers since coped with dry years?",
+    "answer": "A wet period around 1880 was mistaken for a lasting change, and the droughts of the 1890s (and later the 1930s) proved the climate unchanged; since about 1950 farmers have relied heavily on pumping the High Plains aquifer, whose stored water has fallen by about 10 percent."
+   }
+  ],
+  "timeline": [
+   {
+    "date": "1439",
+    "event": "A dry, warm period lasting until 1468 leads Upper Republican peoples to abandon farming villages in the central Plains."
+   },
+   {
+    "date": "1806",
+    "event": "Zebulon Pike explores the Plains; with Stephen Long's in 1820, it feeds the image of a 'Great American Desert'."
+   },
+   {
+    "date": "1820",
+    "event": "Stephen Long's expedition follows the Platte River west; its report and map brand the Plains a desert unfit for farming."
+   },
+   {
+    "date": "1832",
+    "event": "Shallow-draft steamboats begin reaching the mouth of the Yellowstone on the Missouri River."
+   },
+   {
+    "date": "1880",
+    "event": "The commercial 'Great Slaughter' of bison, under way since about 1820, has nearly ended; fewer than 1,000 survive by the 1890s."
+   },
+   {
+    "date": "1881",
+    "event": "Charles Dana Wilber's booster book popularizes the slogan 'rain follows the plow'."
+   },
+   {
+    "date": "1890",
+    "event": "Severe droughts of the 1890s bring crop failures and depopulation and discredit the rain-follows-the-plow theory."
+   },
+   {
+    "date": "1910",
+    "event": "Seventy-one percent of North Dakotans are foreign-born or the children of immigrants."
+   },
+   {
+    "date": "1931",
+    "event": "Walter Prescott Webb's The Great Plains and Nevin Fenneman's physiography help fix the region's name and image."
+   },
+   {
+    "date": "1936-12",
+    "event": "The report The Future of the Great Plains goes to President Franklin D. Roosevelt during the Dust Bowl."
+   },
+   {
+    "date": "1950",
+    "event": "Substantial groundwater irrigation from the High Plains aquifer begins in earnest."
+   },
+   {
+    "date": "2019",
+    "event": "The USGS reports the aquifer's water level down 16.5 feet on average, and its stored water down about 10 percent, since predevelopment."
+   }
+  ],
+  "misconception": {
+   "myth": "Plowing the Plains would permanently increase rainfall — \"rain follows the plow.\"",
+   "fact": "The idea, promoted by Samuel Aughey and Charles Dana Wilber around 1880–1881 during an unusually wet spell, collapsed when severe droughts returned in the 1890s; breaking the sod did not change the region's climate.",
+   "why": "Railroads and land boosters used the slogan to sell farms, and it offered settlers a comforting answer to drought fears, so a few wet years were mistaken for a permanent change."
+  },
+  "source_urls": [
+   "https://plainshumanities.unl.edu/encyclopedia/intro.html",
+   "https://www.nps.gov/articles/greatplainsprovince.htm",
+   "https://plainshumanities.unl.edu/encyclopedia/doc/egp.ii.032.html",
+   "https://history.nebraska.gov/is-nebraska-a-desert-no-and-yes/",
+   "https://plainshumanities.unl.edu/encyclopedia/doc/egp.ii.049.html",
+   "https://www.nps.gov/articles/000/james-a-garfield-and-rain-follows-the-plow.htm",
+   "https://www.nps.gov/subjects/bison/people.htm",
+   "https://pubs.usgs.gov/publication/sir20235143/full"
+  ]
+ },
+ {
   "id": "us:great-railroad-strike-of-1877",
   "title": "Great Railroad Strike of 1877",
   "aliases": [
