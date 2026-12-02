@@ -4839,6 +4839,240 @@
   ]
  },
  {
+  "id": "us:canada",
+  "title": "Canada",
+  "aliases": [
+   "Dominion of Canada",
+   "Canada–United States relations"
+  ],
+  "type": "Country",
+  "domain": "foreign-relations-and-military",
+  "level": "introductory",
+  "evidenceStatus": "established",
+  "file": "articles/foreign-relations-and-military/canada.md",
+  "created": "2026-12-02",
+  "summary": "The country that shares the United States' entire northern border, a 5,525-mile line along the lower states and Alaska, much of it settled by treaties between 1783 and 1846 and now kept by joint commissions; a British dominion from 1867, it opened direct diplomatic relations with Washington in 1927 and is now one of the largest U.S. trading partners and a partner in continental air defense.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "us:north-america"
+   },
+   {
+    "predicate": "skos:broader",
+    "object": "us:foreign-relations-of-the-united-states"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:united-states"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:mexico"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:alaska"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:great-plains"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:treaty-of-paris-1783"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:war-of-1812"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:underground-railroad"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:fugitive-slave-act-of-1850"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:rush-bagot-agreement"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:convention-of-1818"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:webster-ashburton-treaty"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:oregon-treaty"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:boundary-waters-treaty"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:international-joint-commission"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:great-lakes"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:usmca"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:nafta"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:slavery-in-the-united-states"
+   },
+   {
+    "predicate": "uso:borders",
+    "object": "us:alaska",
+    "source": "s5",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:borders",
+    "object": "us:michigan",
+    "source": "s5",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:memberOf",
+    "object": "us:norad",
+    "source": "s9",
+    "confidence": "medium"
+   }
+  ],
+  "start": "1867",
+  "end": null,
+  "review": [
+   {
+    "question": "How did a series of treaties between 1818 and 1846 settle the line between the United States and British North America?",
+    "answer": "The Convention of 1818 set the 49th parallel from the Lake of the Woods region west to the Rockies; the 1842 Webster–Ashburton Treaty divided the disputed Maine–New Brunswick land and fixed the line through the Great Lakes; and the 1846 Oregon Treaty extended the 49th parallel to the Pacific, leaving Vancouver Island to Britain."
+   },
+   {
+    "question": "Why did the United States not open an embassy-level relationship with Canada until the twentieth century?",
+    "answer": "After Confederation in 1867, Canada's foreign relations were still controlled from London; only after the 1926 Imperial Conference recognized its autonomy did the two countries exchange ministers in 1927, and the U.S. legation in Ottawa became an embassy in 1943."
+   },
+   {
+    "question": "How did the Rush–Bagot agreement change the Great Lakes after the War of 1812?",
+    "answer": "The Treaty of Ghent had no disarmament terms, so the two countries agreed by exchange of letters, approved by the Senate in 1818, to limit warships to one or two vessels per country on each lake."
+   },
+   {
+    "question": "Why is the belief that Canada never had slavery wrong?",
+    "answer": "Slavery was legal there from about 1629 to 1834, more than 4,000 people of African descent were enslaved, and the 1793 Upper Canada act only barred new imports without freeing anyone."
+   }
+  ],
+  "timeline": [
+   {
+    "date": "1629",
+    "event": "The earliest recorded enslaved African in New France, a boy later baptized Olivier Le Jeune, is brought to the colony."
+   },
+   {
+    "date": "1793-07-09",
+    "event": "Upper Canada's Act to Limit Slavery receives royal assent; it bans importing enslaved people but frees no one."
+   },
+   {
+    "date": "1816-01-25",
+    "event": "John Quincy Adams, U.S. minister in London, proposes disarmament on the Great Lakes."
+   },
+   {
+    "date": "1818",
+    "event": "The Convention of 1818 sets the border at the 49th parallel west to the Rocky Mountains and leaves the Oregon Country open to both nations."
+   },
+   {
+    "date": "1818-04-28",
+    "event": "The U.S. Senate approves the Rush–Bagot agreement limiting each country to one or two naval vessels per lake."
+   },
+   {
+    "date": "1834-08-01",
+    "event": "Britain's Slavery Abolition Act takes effect, ending slavery throughout British North America."
+   },
+   {
+    "date": "1842-08-09",
+    "event": "The Webster–Ashburton Treaty divides the disputed Maine–New Brunswick territory and fixes the line through the Great Lakes to the Lake of the Woods."
+   },
+   {
+    "date": "1846-06-18",
+    "event": "The Senate approves the Oregon Treaty, 41 to 14, extending the 49th-parallel line to the Pacific and leaving Vancouver Island to Britain."
+   },
+   {
+    "date": "1861",
+    "event": "Some 30,000 freedom seekers who escaped slavery in the United States are living in what is now Ontario."
+   },
+   {
+    "date": "1867",
+    "event": "Confederation creates the Dominion of Canada; its foreign relations remain under London's control."
+   },
+   {
+    "date": "1908",
+    "event": "A treaty founds the International Boundary Commission to re-survey and map the boundary from the Atlantic to the Pacific."
+   },
+   {
+    "date": "1909-01-11",
+    "event": "The Boundary Waters Treaty is signed at Washington, creating the International Joint Commission."
+   },
+   {
+    "date": "1925",
+    "event": "A further treaty makes the International Boundary Commission the boundary's permanent caretaker."
+   },
+   {
+    "date": "1927-02-18",
+    "event": "Vincent Massey presents his credentials in Washington as Canada's first minister, establishing direct diplomatic relations."
+   },
+   {
+    "date": "1943-11-19",
+    "event": "The U.S. legation in Ottawa is raised to an embassy."
+   },
+   {
+    "date": "1958-05-12",
+    "event": "Canada and the United States formally establish NORAD, the binational air defense command."
+   },
+   {
+    "date": "1972",
+    "event": "The two countries adopt the Great Lakes Water Quality Agreement, informed by an International Joint Commission study."
+   },
+   {
+    "date": "1989",
+    "event": "The Canada–United States Free Trade Agreement takes effect; NAFTA, adding Mexico, follows in 1994."
+   },
+   {
+    "date": "2020-07-01",
+    "event": "The United States–Mexico–Canada Agreement (USMCA) enters into force, replacing NAFTA."
+   }
+  ],
+  "misconception": {
+   "myth": "Canada was always free soil, a land without slavery whose only role in that history was as the safe end of the Underground Railroad.",
+   "fact": "Slavery was legal in New France and British North America from about 1629 until August 1, 1834. More than 4,000 people of African descent and about 2,700 Indigenous people were enslaved there, Upper Canada's 1793 law freed no one, and some enslaved people fled south to free U.S. states. Black settlers continued to face segregation and discrimination after abolition.",
+   "why": "Canada's later role as a refuge for about 30,000 freedom seekers before the Civil War is far better remembered than the two centuries of slavery that came before it."
+  },
+  "source_urls": [
+   "https://history.state.gov/countries/canada",
+   "https://history.state.gov/milestones/1801-1829/rush-bagot",
+   "https://history.state.gov/milestones/1830-1860/webster-treaty",
+   "https://history.state.gov/milestones/1830-1860/oregon-territory",
+   "https://internationalboundarycommission.org/en/the-boundary-and-you/interesting-facts.php",
+   "https://internationalboundarycommission.org/en/about/the-boundary.php",
+   "https://ijc.org/en/who/mission/bwt",
+   "https://ijc.org/en/who/history",
+   "https://www.norad.mil/Newsroom/Fact-Sheets/Article-View/Article/578772/norad-agreement",
+   "https://www.census.gov/foreign-trade/statistics/highlights/top/top2412yr.html",
+   "https://ustr.gov/countries-regions/americas/canada",
+   "https://www.thecanadianencyclopedia.ca/en/article/black-enslavement",
+   "https://www.parks.canada.ca/culture/designation/evenement-event/esclavage-enslavement",
+   "https://parks.canada.ca/culture/designation/evenement-event/chemin-de-fer-clandestin-underground-railroad"
+  ]
+ },
+ {
   "id": "us:census-and-apportionment",
   "title": "Census and apportionment",
   "aliases": [

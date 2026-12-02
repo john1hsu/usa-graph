@@ -3926,6 +3926,220 @@
    }
   },
   {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/misconception",
+   "@type": "uso:Misconception",
+   "uso:fact": "Slavery was legal in New France and British North America from about 1629 until August 1, 1834. More than 4,000 people of African descent and about 2,700 Indigenous people were enslaved there, Upper Canada's 1793 law freed no one, and some enslaved people fled south to free U.S. states. Black settlers continued to face segregation and discrimination after abolition.",
+   "uso:myth": "Canada was always free soil, a land without slavery whose only role in that history was as the safe end of the Underground Railroad.",
+   "uso:why": "Canada's later role as a refuge for about 30,000 freedom seekers before the Civil War is far better remembered than the two centuries of slavery that came before it."
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/review/1",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "How did a series of treaties between 1818 and 1846 settle the line between the United States and British North America?",
+   "uso:answer": "The Convention of 1818 set the 49th parallel from the Lake of the Woods region west to the Rockies; the 1842 Webster–Ashburton Treaty divided the disputed Maine–New Brunswick land and fixed the line through the Great Lakes; and the 1846 Oregon Treaty extended the 49th parallel to the Pacific, leaving Vancouver Island to Britain.",
+   "uso:questionFor": {
+    "@id": "us:canada"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/review/2",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why did the United States not open an embassy-level relationship with Canada until the twentieth century?",
+   "uso:answer": "After Confederation in 1867, Canada's foreign relations were still controlled from London; only after the 1926 Imperial Conference recognized its autonomy did the two countries exchange ministers in 1927, and the U.S. legation in Ottawa became an embassy in 1943.",
+   "uso:questionFor": {
+    "@id": "us:canada"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/review/3",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "How did the Rush–Bagot agreement change the Great Lakes after the War of 1812?",
+   "uso:answer": "The Treaty of Ghent had no disarmament terms, so the two countries agreed by exchange of letters, approved by the Senate in 1818, to limit warships to one or two vessels per country on each lake.",
+   "uso:questionFor": {
+    "@id": "us:canada"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/review/4",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why is the belief that Canada never had slavery wrong?",
+   "uso:answer": "Slavery was legal there from about 1629 to 1834, more than 4,000 people of African descent were enslaved, and the 1793 Upper Canada act only barred new imports without freeing anyone.",
+   "uso:questionFor": {
+    "@id": "us:canada"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/1",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The earliest recorded enslaved African in New France, a boy later baptized Olivier Le Jeune, is brought to the colony.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1629"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/10",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Confederation creates the Dominion of Canada; its foreign relations remain under London's control.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1867"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/11",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "A treaty founds the International Boundary Commission to re-survey and map the boundary from the Atlantic to the Pacific.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1908"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/12",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Boundary Waters Treaty is signed at Washington, creating the International Joint Commission.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1909-01-11"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/13",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "A further treaty makes the International Boundary Commission the boundary's permanent caretaker.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1925"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/14",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Vincent Massey presents his credentials in Washington as Canada's first minister, establishing direct diplomatic relations.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1927-02-18"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/15",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The U.S. legation in Ottawa is raised to an embassy.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1943-11-19"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/16",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Canada and the United States formally establish NORAD, the binational air defense command.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1958-05-12"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/17",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The two countries adopt the Great Lakes Water Quality Agreement, informed by an International Joint Commission study.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1972"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/18",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Canada–United States Free Trade Agreement takes effect; NAFTA, adding Mexico, follows in 1994.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1989"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/19",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The United States–Mexico–Canada Agreement (USMCA) enters into force, replacing NAFTA.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "2020-07-01"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/2",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Upper Canada's Act to Limit Slavery receives royal assent; it bans importing enslaved people but frees no one.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1793-07-09"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/3",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "John Quincy Adams, U.S. minister in London, proposes disarmament on the Great Lakes.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1816-01-25"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/4",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Convention of 1818 sets the border at the 49th parallel west to the Rocky Mountains and leaves the Oregon Country open to both nations.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1818"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/5",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The U.S. Senate approves the Rush–Bagot agreement limiting each country to one or two naval vessels per lake.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1818-04-28"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/6",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Britain's Slavery Abolition Act takes effect, ending slavery throughout British North America.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1834-08-01"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/7",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Webster–Ashburton Treaty divides the disputed Maine–New Brunswick territory and fixes the line through the Great Lakes to the Lake of the Woods.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1842-08-09"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/8",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Senate approves the Oregon Treaty, 41 to 14, extending the 49th-parallel line to the Pacific and leaving Vancouver Island to Britain.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1846-06-18"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/9",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Some 30,000 freedom seekers who escaped slavery in the United States are living in what is now Ontario.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1861"
+   }
+  },
+  {
    "@id": "https://github.com/john1hsu/usa-graph/id/census-and-apportionment/misconception",
    "@type": "uso:Misconception",
    "uso:fact": "The Bureau counts the population and applies a formula that Congress wrote into law (equal proportions, adopted in 1941); the states then redraw their own district lines using census redistricting data.",
@@ -25547,6 +25761,202 @@
    "dcterms:title": "California Indian History (Edward D. Castillo)",
    "schema:url": {
     "@id": "https://nahc.ca.gov/native-americans/california-indian-history"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s1",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "U.S. Department of State, Office of the Historian",
+   "dcterms:title": "A Guide to the United States' History of Recognition, Diplomatic, and Consular Relations, by Country, since 1776: Canada",
+   "schema:url": {
+    "@id": "https://history.state.gov/countries/canada"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s10",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "U.S. Census Bureau, Foreign Trade Division",
+   "dcterms:title": "Top Trading Partners - December 2024",
+   "schema:url": {
+    "@id": "https://www.census.gov/foreign-trade/statistics/highlights/top/top2412yr.html"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s11",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "Office of the United States Trade Representative",
+   "dcterms:title": "Canada",
+   "schema:url": {
+    "@id": "https://ustr.gov/countries-regions/americas/canada"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s12",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "The Canadian Encyclopedia (Historica Canada), by Natasha Henry-Dixon",
+   "dcterms:title": "Black Enslavement in Canada",
+   "schema:url": {
+    "@id": "https://www.thecanadianencyclopedia.ca/en/article/black-enslavement"
+   },
+   "uso:sourceType": "scholarly-encyclopedia"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s13",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "Parks Canada",
+   "dcterms:title": "The Enslavement of African People in Canada (c. 1629–1834) National Historic Event",
+   "schema:url": {
+    "@id": "https://www.parks.canada.ca/culture/designation/evenement-event/esclavage-enslavement"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s14",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "Parks Canada",
+   "dcterms:title": "Underground Railroad National Historic Event",
+   "schema:url": {
+    "@id": "https://parks.canada.ca/culture/designation/evenement-event/chemin-de-fer-clandestin-underground-railroad"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s2",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "U.S. Department of State, Office of the Historian",
+   "dcterms:title": "Rush-Bagot Pact, 1817 and Convention of 1818",
+   "schema:url": {
+    "@id": "https://history.state.gov/milestones/1801-1829/rush-bagot"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s3",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "U.S. Department of State, Office of the Historian",
+   "dcterms:title": "Webster-Ashburton Treaty, 1842",
+   "schema:url": {
+    "@id": "https://history.state.gov/milestones/1830-1860/webster-treaty"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s4",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "U.S. Department of State, Office of the Historian",
+   "dcterms:title": "The Oregon Territory, 1846",
+   "schema:url": {
+    "@id": "https://history.state.gov/milestones/1830-1860/oregon-territory"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s5",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "International Boundary Commission (Canada–United States)",
+   "dcterms:title": "Boundary Facts",
+   "schema:url": {
+    "@id": "https://internationalboundarycommission.org/en/the-boundary-and-you/interesting-facts.php"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s6",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "International Boundary Commission (Canada–United States)",
+   "dcterms:title": "The Boundary",
+   "schema:url": {
+    "@id": "https://internationalboundarycommission.org/en/about/the-boundary.php"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s7",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "International Joint Commission",
+   "dcterms:title": "Boundary Waters Treaty",
+   "schema:url": {
+    "@id": "https://ijc.org/en/who/mission/bwt"
+   },
+   "uso:sourceType": "primary"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s8",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "International Joint Commission",
+   "dcterms:title": "History of the IJC",
+   "schema:url": {
+    "@id": "https://ijc.org/en/who/history"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s9",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "North American Aerospace Defense Command",
+   "dcterms:title": "NORAD Agreement",
+   "schema:url": {
+    "@id": "https://www.norad.mil/Newsroom/Fact-Sheets/Article-View/Article/578772/norad-agreement"
    },
    "uso:sourceType": "government"
   },
@@ -55799,6 +56209,213 @@
     },
     {
      "@id": "https://github.com/john1hsu/usa-graph/id/california-gold-rush/timeline/9"
+    }
+   ]
+  },
+  {
+   "@id": "us:canada",
+   "@type": "uso:Country",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s12"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s13"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s14"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/canada/s9"
+    }
+   ],
+   "rdfs:label": "Canada",
+   "schema:startDate": {
+    "@type": "xsd:gYear",
+    "@value": "1867"
+   },
+   "skos:altLabel": [
+    "Canada–United States relations",
+    "Dominion of Canada"
+   ],
+   "skos:broader": [
+    {
+     "@id": "us:foreign-relations-of-the-united-states"
+    },
+    {
+     "@id": "us:north-america"
+    }
+   ],
+   "skos:definition": "The country that shares the United States' entire northern border, a 5,525-mile line along the lower states and Alaska, much of it settled by treaties between 1783 and 1846 and now kept by joint commissions; a British dominion from 1867, it opened direct diplomatic relations with Washington in 1927 and is now one of the largest U.S. trading partners and a partner in continental air defense.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/scheme/foreign-relations-and-military"
+   },
+   "skos:prefLabel": "Canada",
+   "skos:related": [
+    {
+     "@id": "us:alaska"
+    },
+    {
+     "@id": "us:boundary-waters-treaty"
+    },
+    {
+     "@id": "us:convention-of-1818"
+    },
+    {
+     "@id": "us:fugitive-slave-act-of-1850"
+    },
+    {
+     "@id": "us:great-lakes"
+    },
+    {
+     "@id": "us:great-plains"
+    },
+    {
+     "@id": "us:international-joint-commission"
+    },
+    {
+     "@id": "us:mexico"
+    },
+    {
+     "@id": "us:nafta"
+    },
+    {
+     "@id": "us:oregon-treaty"
+    },
+    {
+     "@id": "us:rush-bagot-agreement"
+    },
+    {
+     "@id": "us:slavery-in-the-united-states"
+    },
+    {
+     "@id": "us:treaty-of-paris-1783"
+    },
+    {
+     "@id": "us:underground-railroad"
+    },
+    {
+     "@id": "us:united-states"
+    },
+    {
+     "@id": "us:usmca"
+    },
+    {
+     "@id": "us:war-of-1812"
+    },
+    {
+     "@id": "us:webster-ashburton-treaty"
+    }
+   ],
+   "uso:borders": [
+    {
+     "@id": "us:alaska"
+    },
+    {
+     "@id": "us:michigan"
+    }
+   ],
+   "uso:domain": "foreign-relations-and-military",
+   "uso:evidenceStatus": "established",
+   "uso:file": "articles/foreign-relations-and-military/canada.md",
+   "uso:level": "introductory",
+   "uso:memberOf": {
+    "@id": "us:norad"
+   },
+   "uso:misconception": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/canada/misconception"
+   },
+   "uso:timelineEntry": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/12"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/13"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/14"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/15"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/16"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/17"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/18"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/19"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/canada/timeline/9"
     }
    ]
   },

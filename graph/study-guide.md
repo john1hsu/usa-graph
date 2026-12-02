@@ -1357,6 +1357,23 @@ Every review question (with its answer) and every myth-versus-fact in the graph,
 
 ## foreign-relations-and-military
 
+### [Canada](../articles/foreign-relations-and-military/canada.md) — Country
+
+| Myth | Fact |
+|---|---|
+| Canada was always free soil, a land without slavery whose only role in that history was as the safe end of the Underground Railroad. | Slavery was legal in New France and British North America from about 1629 until August 1, 1834. More than 4,000 people of African descent and about 2,700 Indigenous people were enslaved there, Upper Canada's 1793 law freed no one, and some enslaved people fled south to free U.S. states. Black settlers continued to face segregation and discrimination after abolition. |
+
+**Why it matters:** Canada's later role as a refuge for about 30,000 freedom seekers before the Civil War is far better remembered than the two centuries of slavery that came before it.
+
+- **Q:** How did a series of treaties between 1818 and 1846 settle the line between the United States and British North America?
+  **A:** The Convention of 1818 set the 49th parallel from the Lake of the Woods region west to the Rockies; the 1842 Webster–Ashburton Treaty divided the disputed Maine–New Brunswick land and fixed the line through the Great Lakes; and the 1846 Oregon Treaty extended the 49th parallel to the Pacific, leaving Vancouver Island to Britain.
+- **Q:** Why did the United States not open an embassy-level relationship with Canada until the twentieth century?
+  **A:** After Confederation in 1867, Canada's foreign relations were still controlled from London; only after the 1926 Imperial Conference recognized its autonomy did the two countries exchange ministers in 1927, and the U.S. legation in Ottawa became an embassy in 1943.
+- **Q:** How did the Rush–Bagot agreement change the Great Lakes after the War of 1812?
+  **A:** The Treaty of Ghent had no disarmament terms, so the two countries agreed by exchange of letters, approved by the Senate in 1818, to limit warships to one or two vessels per country on each lake.
+- **Q:** Why is the belief that Canada never had slavery wrong?
+  **A:** Slavery was legal there from about 1629 to 1834, more than 4,000 people of African descent were enslaved, and the 1793 Upper Canada act only barred new imports without freeing anyone.
+
 ### [Good Neighbor Policy](../articles/foreign-relations-and-military/good-neighbor-policy.md) — Policy
 
 | Myth | Fact |

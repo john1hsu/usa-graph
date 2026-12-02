@@ -68,6 +68,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1624-05-24 | The Crown revokes the Virginia Company's charter and Virginia becomes a royal colony. — [Jamestown Colony](../articles/colonial-and-revolutionary/jamestown.md) |
 | 1625 | The first enslaved Africans arrive in New Amsterdam to labor for the Dutch West India Company. — [New York City](../articles/regions-cities-and-landmarks/new-york-city.md) |
 | 1626-11-05 | Pieter Schaghen reports from Amsterdam that colonists have acquired Manhattan from its Native inhabitants for goods worth 60 guilders. — [New York City](../articles/regions-cities-and-landmarks/new-york-city.md) |
+| 1629 | The earliest recorded enslaved African in New France, a boy later baptized Olivier Le Jeune, is brought to the colony. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1630 | Aboard the Arbella, Puritan leader John Winthrop preaches that the colonists will be watched as a city upon a hill — an idea later read into Manifest Destiny. — [Manifest Destiny](../articles/early-republic-and-expansion/manifest-destiny.md) |
 | 1634 | English colonists on the Ark and Dove, including at least two men of African descent, land at St. Clement's Island, Maryland. — [Chesapeake Bay](../articles/geography-and-environment/chesapeake-bay.md) |
 | 1638 | Swedes and Finns found New Sweden on the Delaware River, among Lenape communities already living on both banks. — [Pennsylvania](../articles/states-and-territories/pennsylvania.md) |
@@ -409,6 +410,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1793 | Yellow fever kills an estimated 5,000 people; federal and state officials leave the city. — [Philadelphia](../articles/regions-cities-and-landmarks/philadelphia.md) |
 | 1793-02-12 | The first federal fugitive slave act is signed, letting enslavers reclaim people who escaped to other states. — [Fugitive Slave Act of 1850](../articles/civil-war-and-reconstruction/fugitive-slave-act-of-1850.md) |
 | 1793-04 | Issues a proclamation of neutrality in the war between France and Britain. — [George Washington](../articles/presidents-and-founders/george-washington.md) |
+| 1793-07-09 | Upper Canada's Act to Limit Slavery receives royal assent; it bans importing enslaved people but frees no one. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1794 | President Washington leads an army to suppress the Whiskey Rebellion in western Pennsylvania. — [Pennsylvania](../articles/states-and-territories/pennsylvania.md) |
 | 1794-01-01 | Delegates from abolition societies in six states meet in Philadelphia and agree to petition Congress against the slave trade. — [Abolitionism](../articles/civil-war-and-reconstruction/abolitionism.md) |
 | 1794-09-15 | Marries Dolley Payne Todd. — [James Madison](../articles/presidents-and-founders/james-madison.md) |
@@ -558,16 +560,19 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1816 | Signs the charter of the Second Bank of the United States. — [James Madison](../articles/presidents-and-founders/james-madison.md) |
 | 1816 | The African Methodist Episcopal Church is organized as an independent denomination, with Allen elected its bishop. — [African Americans](../articles/society-and-people/african-americans.md) |
 | 1816 | The American Colonization Society is founded to resettle free Black Americans in Africa. — [Abolitionism](../articles/civil-war-and-reconstruction/abolitionism.md) |
+| 1816-01-25 | John Quincy Adams, U.S. minister in London, proposes disarmament on the Great Lakes. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1816-04 | President James Madison signs the act chartering the Second Bank of the United States for twenty years. — [McCulloch v. Maryland](../articles/rights-and-law/mcculloch-v-maryland.md) |
 | 1817 | New Orleans begins sanctioning Sunday ring shouts by enslaved and free Black people at Place Congo (Congo Square), a practice allowed until 1856. — [Jazz](../articles/culture-and-arts/jazz.md) |
 | 1817 | Vetoes an internal-improvements bill and retires to Montpelier. — [James Madison](../articles/presidents-and-founders/james-madison.md) |
 | 1817-01 | The Second Bank opens in Philadelphia; it later sets up branches, including one in Baltimore. — [McCulloch v. Maryland](../articles/rights-and-law/mcculloch-v-maryland.md) |
 | 1818 | Invades Spanish Florida during the First Seminole War; Spain cedes Florida in an 1819 treaty. — [Andrew Jackson](../articles/presidents-and-founders/andrew-jackson.md) |
+| 1818 | The Convention of 1818 sets the border at the 49th parallel west to the Rocky Mountains and leaves the Oregon Country open to both nations. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1818 | The Gideon edition prints the essays with Madison's own attributions of authorship. — [The Federalist Papers](../articles/constitution-and-government/federalist-papers.md) |
 | 1818 | The United States and Britain agree to joint occupation of the Oregon Country, without settling sovereignty. — [Manifest Destiny](../articles/early-republic-and-expansion/manifest-destiny.md) |
 | 1818-02 – 1895-02-20 | **[Frederick Douglass](../articles/people-who-shaped-america/frederick-douglass.md)** (Person) |
 | 1818-02 | Born Frederick Augustus Washington Bailey in Talbot County, Maryland, according to a later ledger notation; he himself believed he was born about 1817. — [Frederick Douglass](../articles/people-who-shaped-america/frederick-douglass.md) |
 | 1818-02-11 | Maryland's legislature passes a stamp tax on banks operating in the state without a state charter, effective May 1, 1818. — [McCulloch v. Maryland](../articles/rights-and-law/mcculloch-v-maryland.md) |
+| 1818-04-28 | The U.S. Senate approves the Rush–Bagot agreement limiting each country to one or two naval vessels per lake. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1818-05-01 | The Maryland tax takes effect; James W. McCulloch, cashier of the Baltimore branch, later issues notes without the required stamps. — [McCulloch v. Maryland](../articles/rights-and-law/mcculloch-v-maryland.md) |
 | 1819 | Kamehameha I dies; his son Liholiho (Kamehameha II) soon ends the kapu system. — [Hawaii](../articles/states-and-territories/hawaii.md) |
 | 1819 | McCulloch v. Maryland upholds Congress's implied power to charter a national bank and affirms national supremacy. — [Federalism](../articles/constitution-and-government/federalism.md) |
@@ -671,6 +676,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1834-02 | **[Labor movement](../articles/economy-and-work/labor-movement.md)** (Movement) |
 | 1834-02 | About 800 women mill workers in Lowell, Massachusetts, walk out against a 12.5 percent wage cut. — [Labor movement](../articles/economy-and-work/labor-movement.md) |
 | 1834-03-28 | The Senate censures him, 26 to 20, over the removal of federal deposits from the Bank. — [Andrew Jackson](../articles/presidents-and-founders/andrew-jackson.md) |
+| 1834-08-01 | Britain's Slavery Abolition Act takes effect, ending slavery throughout British North America. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1835 | A small Cherokee faction without authority under Cherokee law signs the Treaty of New Echota. — [Cherokee Nation v. Georgia](../articles/native-nations/cherokee-nation-v-georgia.md) |
 | 1835-02 | The American Anti-Slavery Society's Anti-Slavery Record calls it 'The Liberty Bell', the earliest known use of the name. — [Liberty Bell](../articles/symbols-and-national-identity/liberty-bell.md) |
 | 1835-07-06 | Dies after 34 years as Chief Justice. — [John Marshall](../articles/people-who-shaped-america/john-marshall.md) |
@@ -717,6 +723,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1841-04 | John Tyler becomes the first vice president to succeed a president who died in office and claims the office's full powers. — [Presidency of the United States](../articles/constitution-and-government/presidency-of-the-united-states.md) |
 | 1842 | In Commonwealth v. Hunt the Massachusetts Supreme Court holds that a union is not in itself a criminal conspiracy. — [Labor movement](../articles/economy-and-work/labor-movement.md) |
 | 1842 | Prigg v. Pennsylvania upholds the 1793 law but frees state officials from enforcing it; the phrase underground railroad appears in the New York Spectator. — [Underground Railroad](../articles/civil-war-and-reconstruction/underground-railroad.md) |
+| 1842-08-09 | The Webster–Ashburton Treaty divides the disputed Maine–New Brunswick territory and fixes the line through the Great Lakes to the Lake of the Woods. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1843 | Congress appropriates $30,000 for an experimental line of about 40 miles from Washington to Baltimore. — [Electric telegraph](../articles/science-and-innovation/telegraph.md) |
 | 1843 | Large-scale wagon migration west begins; emigrants cross the Continental Divide at South Pass. — [Wyoming](../articles/states-and-territories/wyoming.md) |
 | 1843-06-01 | Takes the name Sojourner Truth and begins travelling to preach and speak against slavery. — [Sojourner Truth](../articles/people-who-shaped-america/sojourner-truth.md) |
@@ -748,6 +755,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1846-05-13 | The United States declares war on Mexico after clashes in the disputed land between the Nueces and the Rio Grande. — [Texas](../articles/states-and-territories/texas.md) |
 | 1846-05-13 | War is formally declared after the House (174 to 14) and the Senate (40 to 2) approve it. — [Mexican–American War](../articles/early-republic-and-expansion/mexican-american-war.md) |
 | 1846-06-15 | The Oregon Treaty is signed, dividing the Oregon Country at the 49th parallel; the Senate approves it on June 18. — [Manifest Destiny](../articles/early-republic-and-expansion/manifest-destiny.md) |
+| 1846-06-18 | The Senate approves the Oregon Treaty, 41 to 14, extending the 49th-parallel line to the Pacific and leaving Vancouver Island to Britain. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1846-06-19 | The first recorded game under the Knickerbocker rules is played at the Elysian Fields in Hoboken, New Jersey. — [Abner Doubleday baseball myth](../articles/culture-and-arts/abner-doubleday-baseball-myth.md) |
 | 1846-07 | The U.S. Navy's Pacific squadron occupies Monterey and San Francisco in Mexican California. — [Mexican–American War](../articles/early-republic-and-expansion/mexican-american-war.md) |
 | 1846-09 | Taylor captures Monterrey in northern Mexico; Polk repudiates the armistice Taylor grants. — [Mexican–American War](../articles/early-republic-and-expansion/mexican-american-war.md) |
@@ -870,6 +878,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1861 | Congress passes the Corwin Amendment, which would have shielded slavery in the states; it is never ratified. — [Thirteenth Amendment](../articles/civil-war-and-reconstruction/thirteenth-amendment.md) |
 | 1861 | Kansas enters the Union as a state. — [Kansas–Nebraska Act of 1854](../articles/civil-war-and-reconstruction/kansas-nebraska-act.md) |
 | 1861 | Morrill reintroduces the bill after Southern states secede. — [Morrill Land-Grant College Act](../articles/science-and-innovation/morrill-land-grant-college-act.md) |
+| 1861 | Some 30,000 freedom seekers who escaped slavery in the United States are living in what is now Ontario. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1861-02-01 | The Secession Convention in Austin adopts the Ordinance of Secession. — [Texas](../articles/states-and-territories/texas.md) |
 | 1861-02-04 | Delegates from seven seceded states meet in Montgomery, Alabama, and choose Jefferson Davis as Confederate president. — [American Civil War](../articles/civil-war-and-reconstruction/american-civil-war.md) |
 | 1861-03-01 | The Provisional Confederate Government accepts Texas as a Confederate state. — [Texas](../articles/states-and-territories/texas.md) |
@@ -978,6 +987,8 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1866-07-16 | A second Freedmen's Bureau Act becomes law over Johnson's veto, extending the agency for two years. — [Freedmen's Bureau](../articles/civil-war-and-reconstruction/freedmens-bureau.md) |
 | 1866-07-23 | Congress reduces the authorized seats to seven, to be reached as vacancies occur. — [Supreme Court of the United States](../articles/constitution-and-government/supreme-court-of-the-united-states.md) |
 | 1866-07-30 | White mobs, joined by police, kill nearly fifty people at the Mechanics' Institute during a convention seeking Black men's voting rights. — [New Orleans](../articles/regions-cities-and-landmarks/new-orleans.md) |
+| 1867 | **[Canada](../articles/foreign-relations-and-military/canada.md)** (Country) |
+| 1867 | Confederation creates the Dominion of Canada; its foreign relations remain under London's control. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1867 | Congress enfranchises Black men in the District of Columbia and the territories and requires seceded states to guarantee Black male suffrage as a condition of readmission. — [Fifteenth Amendment](../articles/democracy-and-elections/fifteenth-amendment.md) |
 | 1867 | Nebraska enters the Union as a state. — [Kansas–Nebraska Act of 1854](../articles/civil-war-and-reconstruction/kansas-nebraska-act.md) |
 | 1867 | The Military Reconstruction Act places the bureau under the commanders of five military districts. — [Freedmen's Bureau](../articles/civil-war-and-reconstruction/freedmens-bureau.md) |
@@ -1365,6 +1376,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1907-04-01 | Chief engineer John F. Stevens resigns and George Washington Goethals succeeds him. — [Panama Canal](../articles/foreign-relations-and-military/panama-canal.md) |
 | 1907-07-25 | Roosevelt proclaims the convention in force. — [Roosevelt Corollary](../articles/foreign-relations-and-military/roosevelt-corollary.md) |
 | 1907-12-30 | Abraham G. Mills dates the commission's report crediting Doubleday with the first diagram of the field in 1839. — [Abner Doubleday baseball myth](../articles/culture-and-arts/abner-doubleday-baseball-myth.md) |
+| 1908 | A treaty founds the International Boundary Commission to re-survey and map the boundary from the Atlantic to the Pacific. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1908 | Ray Stannard Baker publishes Following the Color Line, on the oppression of Black Americans. — [Muckrakers](../articles/gilded-age-and-progressive-era/muckrakers.md) |
 | 1908 | The AME Zion Church opens the Harriet Tubman Home for aged and poor African Americans on land she had transferred to it in 1903. — [Harriet Tubman](../articles/people-who-shaped-america/harriet-tubman.md) |
 | 1908-12 | Edison, Biograph and other licensed producers form the Motion Picture Patents Company, a patent pool that tries to control American film production. — [Hollywood](../articles/culture-and-arts/hollywood.md) |
@@ -1373,6 +1385,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1909 | Over the next two decades farmers break about 32 million acres of Great Plains sod, much of it for wheat. — [Dust Bowl](../articles/depression-and-world-war/dust-bowl.md) |
 | 1909 | The NAACP is founded in the aftermath of the 1908 Springfield, Illinois, race riot. — [Progressive Era](../articles/gilded-age-and-progressive-era/progressive-era.md) |
 | 1909 | Triangle workers join the garment strike known as the Uprising of the 20,000, which lasts about three months. — [Triangle Shirtwaist Factory fire](../articles/economy-and-work/triangle-shirtwaist-factory-fire.md) |
+| 1909-01-11 | The Boundary Waters Treaty is signed at Washington, creating the International Joint Commission. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1909-05-31 | Speaks at the National Negro Conference in New York, which leads to the NAACP. — [W. E. B. Du Bois](../articles/people-who-shaped-america/w-e-b-du-bois.md) |
 | 1909-08-24 | Workers pour the first concrete at the Gatun lock site. — [Gatun Locks](../articles/regions-cities-and-landmarks/gatun-locks.md) |
 | 1909-11 | The independent New York Motion Picture Company arrives in Los Angeles and stays; many more companies follow in 1910. — [Hollywood](../articles/culture-and-arts/hollywood.md) |
@@ -1523,6 +1536,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1924 | The conference adds 'of America'. — [Pledge of Allegiance](../articles/symbols-and-national-identity/pledge-of-allegiance.md) |
 | 1924-06-02 | The Indian Citizenship Act makes Native Americans born in the United States citizens; about 40 percent had not been citizens before. — [Native Americans](../articles/native-nations/native-americans.md) |
 | 1924-06-24 | The Indian Citizenship Act makes Native Americans U.S. citizens. — [Fourteenth Amendment](../articles/rights-and-law/fourteenth-amendment.md) |
+| 1925 | A further treaty makes the International Boundary Commission the boundary's permanent caretaker. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1925 | A. Philip Randolph and Pullman porters found the Brotherhood of Sleeping Car Porters in New York City. — [Labor movement](../articles/economy-and-work/labor-movement.md) |
 | 1925 | Armstrong's Hot Five and Hot Seven recordings (1925–1928) begin shifting jazz toward the improvising soloist. — [Jazz](../articles/culture-and-arts/jazz.md) |
 | 1925 | Gitlow v. New York treats freedom of speech and of the press as protected against the states, beginning selective incorporation in earnest. — [Bill of Rights](../articles/rights-and-law/bill-of-rights.md) |
@@ -1530,6 +1544,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1925-01-05 | Nellie Tayloe Ross takes office as the first elected woman governor in the United States. — [Wyoming](../articles/states-and-territories/wyoming.md) |
 | 1926 | U.S. Marines return to Nicaragua amid renewed fighting, a year after an earlier deployment ended. — [Good Neighbor Policy](../articles/foreign-relations-and-military/good-neighbor-policy.md) |
 | 1927 | Duke Ellington's band begins its engagement at Harlem's whites-only Cotton Club, with nightly radio broadcasts. — [Jazz](../articles/culture-and-arts/jazz.md) |
+| 1927-02-18 | Vincent Massey presents his credentials in Washington as Canada's first minister, establishing direct diplomatic relations. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1927-03-02 | President Calvin Coolidge signs the act creating the Kill Devil Hill National Memorial. — [Wright brothers' first flight](../articles/science-and-innovation/wright-brothers-first-flight.md) |
 | 1927-04-21 | The Mound Landing levee breaks during the Mississippi River flood; Hoover chairs the relief effort. — [Herbert Hoover](../articles/presidents-and-founders/herbert-hoover.md) |
 | 1927-04-29 | During the Great Flood of 1927, engineers begin dynamiting the levee at Caernarvon, Louisiana, below New Orleans. — [Mississippi River](../articles/geography-and-environment/mississippi-river.md) |
@@ -1789,6 +1804,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1943-07-31 | Tule Lake is designated a segregation center for people the government labeled disloyal. — [Japanese American incarceration during World War II](../articles/depression-and-world-war/japanese-american-incarceration.md) |
 | 1943-08 | Governor Kelly's fact-finding committee issues its report, which critics call a whitewash of local authorities. — [1943 Detroit race riot](../articles/depression-and-world-war/detroit-race-riot-of-1943.md) |
 | 1943-11 | The American Legion drafts its own "GI Bill of Rights"; former national commander Harry Colmery sketches its ideas at the Mayflower Hotel in Washington. — [Servicemen's Readjustment Act of 1944](../articles/cold-war-and-civil-rights/servicemens-readjustment-act-of-1944.md) |
+| 1943-11-19 | The U.S. legation in Ottawa is raised to an embassy. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1944 | A water treaty with Mexico commits 1.5 million acre-feet a year of the river's flow to Mexico. — [Colorado River](../articles/geography-and-environment/colorado-river.md) |
 | 1944 | Returns to the NAACP as director of special research; forced out again in 1948. — [W. E. B. Du Bois](../articles/people-who-shaped-america/w-e-b-du-bois.md) |
 | 1944 | The G.I. Bill offers veterans low-interest home loans, college stipends and business loans. — [Economic history of the United States](../articles/economy-and-work/economic-history-of-the-united-states.md) |
@@ -1959,6 +1975,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1958 | Hansen supervises a rebuilding of the terrazzo floor. — [Winged Figures of the Republic](../articles/culture-and-arts/winged-figures-of-the-republic.md) |
 | 1958-02 | Minnijean Brown is expelled after retaliating against harassment. — [Desegregation of Little Rock Central High School](../articles/cold-war-and-civil-rights/desegregation-of-little-rock-central-high-school.md) |
 | 1958-05 | Ernest Green becomes the first Black student to graduate from Central High. — [Desegregation of Little Rock Central High School](../articles/cold-war-and-civil-rights/desegregation-of-little-rock-central-high-school.md) |
+| 1958-05-12 | Canada and the United States formally establish NORAD, the binational air defense command. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1958-07-07 | President Eisenhower signs the Alaska Statehood Act after House passage on May 28 and Senate passage on June 30. — [Alaska](../articles/states-and-territories/alaska.md) |
 | 1958-09-29 | In Cooper v. Aaron all nine justices declare the federal judiciary supreme in expounding the Constitution and reject Arkansas's resistance to desegregation. — [Judicial review](../articles/constitution-and-government/judicial-review.md) |
 | 1959 | Alaska and Hawaii join the Union with voting ages of 19 and 20. — [Twenty-sixth Amendment](../articles/democracy-and-elections/twenty-sixth-amendment.md) |
@@ -2129,6 +2146,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1971-12-18 | President Nixon signs the Alaska Native Claims Settlement Act. — [Alaska](../articles/states-and-territories/alaska.md) |
 | 1972 | Congress creates Supplemental Security Income and replaces ad hoc benefit increases with automatic cost-of-living adjustments. — [Social Security Act](../articles/depression-and-world-war/social-security-act.md) |
 | 1972 | The first Strategic Arms Limitation Talks produce the Anti-Ballistic Missile Treaty and an interim cap on ICBMs, a high point of détente. — [Cold War](../articles/cold-war-and-civil-rights/cold-war.md) |
+| 1972 | The two countries adopt the Great Lakes Water Quality Agreement, informed by an International Joint Commission study. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1972-09-10 | A memorial boulder and state marker are dedicated at Lattimer; Cesar Chavez speaks. — [Lattimer massacre](../articles/economy-and-work/lattimer-massacre.md) |
 | 1973 | A second Soviet reflector reaches the Moon aboard Lunokhod 2. — [Lunar Laser Ranging Experiment](../articles/science-and-innovation/lunar-laser-ranging-experiment.md) |
 | 1973 | Coleman A. Young is elected Detroit's first African American mayor. — [Detroit](../articles/regions-cities-and-landmarks/detroit.md) |
@@ -2196,6 +2214,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1988 | World War II merchant mariners are finally recognized as veterans, decades after Roosevelt asked Congress to extend them similar benefits. — [Servicemen's Readjustment Act of 1944](../articles/cold-war-and-civil-rights/servicemens-readjustment-act-of-1944.md) |
 | 1988-08-10 | President Ronald Reagan signs the Civil Liberties Act of 1988, with an apology and $20,000 for each surviving incarcerated person. — [Japanese American incarceration during World War II](../articles/depression-and-world-war/japanese-american-incarceration.md) |
 | 1988-10-21 | Congress agrees to H. Con. Res. 331, acknowledging the contributions of the Iroquois Confederacy and other Indian nations to the formation of the United States. — [Haudenosaunee](../articles/native-nations/haudenosaunee.md) |
+| 1989 | The Canada–United States Free Trade Agreement takes effect; NAFTA, adding Mexico, follows in 1994. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1989 | The wampum belts taken in 1890 are returned to the Onondaga Nation. — [Haudenosaunee](../articles/native-nations/haudenosaunee.md) |
 | 1989-06-21 | In Texas v. Johnson the Supreme Court holds that burning a flag in political protest is protected expression. — [National symbols of the United States](../articles/symbols-and-national-identity/national-symbols-of-the-united-states.md) |
 | 1989-11 | The Berlin Wall falls, and Communist rule collapses across Eastern Europe. — [Cold War](../articles/cold-war-and-civil-rights/cold-war.md) |
@@ -2423,6 +2442,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 2020-04-30 | The administration launches Operation Warp Speed to speed development of a vaccine. — [COVID-19 pandemic in the United States](../articles/contemporary-america/covid-19-pandemic-in-the-united-states.md) |
 | 2020-05-08 | BLS reports April unemployment of 14.7 percent and a loss of 20.5 million payroll jobs. — [COVID-19 pandemic in the United States](../articles/contemporary-america/covid-19-pandemic-in-the-united-states.md) |
 | 2020-05-28 | Recorded U.S. COVID-19 deaths pass 100,000. — [COVID-19 pandemic in the United States](../articles/contemporary-america/covid-19-pandemic-in-the-united-states.md) |
+| 2020-07-01 | The United States–Mexico–Canada Agreement (USMCA) enters into force, replacing NAFTA. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 2020-07-06 | In Chiafalo v. Washington, the Supreme Court rules that states may enforce electors' pledges to vote for their party's nominee. — [Electoral College](../articles/democracy-and-elections/electoral-college.md) |
 | 2020-08-07 | A federal court in New York terminates the Paramount consent decrees after more than seventy years. — [Hollywood](../articles/culture-and-arts/hollywood.md) |
 | 2020-12-11 | FDA issues the first COVID-19 vaccine emergency use authorization, for the Pfizer-BioNTech vaccine. — [COVID-19 pandemic in the United States](../articles/contemporary-america/covid-19-pandemic-in-the-united-states.md) |
