@@ -1952,6 +1952,21 @@ Every review question (with its answer) and every myth-versus-fact in the graph,
 - **Q:** Why did the Justice Department in 2000 reject the conspiracy finding of the 1999 King v. Jowers civil verdict?
   **A:** It found the allegations of Loyd Jowers and Donald Wilson not credible because both men contradicted themselves and nothing reliable corroborated them, and it judged that the civil trial rested heavily on hearsay, so it saw no reason to disturb the 1969 finding that James Earl Ray killed King.
 
+### [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) — Person
+
+| Myth | Fact |
+|---|---|
+| Rosa Parks was a quiet seamstress who happened to be too tired to move, and she was arrested for sitting in the whites-only section of the bus. | Parks had been secretary of the Montgomery NAACP since 1943, had investigated racist violence across Alabama, had defied bus rules before and had trained at the Highlander Folk School months earlier. She was sitting in the first row behind the ten seats reserved for white riders, and she refused to move when the driver extended the white section. |
+
+**Why it matters:** The image of a tired, accidental heroine is simpler to tell than the story of a seasoned organizer, and it hides both her political commitment and how arbitrarily drivers enforced segregation.
+
+- **Q:** Why did Parks argue that she had broken no rule when the driver ordered her to move?
+  **A:** She was not in one of the ten front seats permanently reserved for white riders but in the first row behind them; the driver, James Blake, claimed discretion to move the color line back as the bus filled, a point the law left murky.
+- **Q:** How did her work before December 1955 prepare her for the moment on the bus?
+  **A:** She had been secretary of the Montgomery NAACP since 1943, investigated cases such as Recy Taylor's assault in 1944, advised the youth council, defied bus rules before, and attended a desegregation workshop at Highlander in August 1955, so her refusal grew out of more than a decade of organized activism.
+- **Q:** Why did Parks and her family leave Montgomery for Detroit in 1957?
+  **A:** After the boycott she lost her job, Raymond Parks quit his barbering job at Maxwell Air Force Base after base authorities banned any mention of her there, and the family received death threats, so they moved to Detroit, where her brother Sylvester lived.
+
 ### [Sojourner Truth](../articles/people-who-shaped-america/sojourner-truth.md) — Person
 
 | Myth | Fact |

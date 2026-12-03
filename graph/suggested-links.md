@@ -25,7 +25,7 @@ Pairs of written nodes that share many neighbours but are not yet connected (Ada
 | 2.95 | `us:house-of-representatives` | `us:slavery-in-the-united-states` | `us:abraham-lincoln`, `us:census-and-apportionment`, `us:electoral-college`, `us:james-madison`, `us:john-marshall` |
 | 2.95 | `us:great-migration` | `us:servicemens-readjustment-act-of-1944` | `us:fair-housing-act-of-1968`, `us:jim-crow-laws`, `us:redlining`, `us:world-war-ii-and-the-united-states` |
 | 2.94 | `us:united-states` | `us:war-of-1812` | `us:canada`, `us:chesapeake-bay`, `us:indian-removal-act`, `us:louisiana-purchase`, `us:national-symbols-of-the-united-states` |
+| 2.87 | `us:greensboro-sit-ins` | `us:rosa-parks` | `us:civil-rights-act-of-1964`, `us:civil-rights-movement`, `us:jim-crow-laws`, `us:martin-luther-king-jr`, `us:montgomery-bus-boycott` |
 | 2.83 | `us:george-washington` | `us:james-madison` | `us:alexander-hamilton`, `us:articles-of-confederation`, `us:bill-of-rights`, `us:constitutional-convention`, `us:presidency-of-the-united-states` |
 | 2.77 | `us:native-americans` | `us:united-states-congress` | `us:census-and-apportionment`, `us:covid-19-pandemic-in-the-united-states`, `us:dawes-act`, `us:hayden-geological-survey-of-1871`, `us:indian-removal-act` |
 | 2.73 | `us:james-madison` | `us:united-states-congress` | `us:articles-of-confederation`, `us:bill-of-rights`, `us:constitutional-convention`, `us:electoral-college`, `us:house-of-representatives` |
-| 2.73 | `us:george-washington` | `us:pennsylvania` | `us:benjamin-franklin`, `us:betsy-ross-flag-myth`, `us:constitutional-convention`, `us:philadelphia`, `us:whiskey-rebellion` |

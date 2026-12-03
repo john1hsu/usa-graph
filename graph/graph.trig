@@ -1472,6 +1472,19 @@
 <https://github.com/john1hsu/usa-graph/id/martin-luther-king-jr#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/martin-luther-king-jr/s5> .
 <https://github.com/john1hsu/usa-graph/id/martin-luther-king-jr#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/martin-luther-king-jr/s6> .
 <https://github.com/john1hsu/usa-graph/id/martin-luther-king-jr#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/martin-luther-king-jr/s7> .
+<https://github.com/john1hsu/usa-graph/id/rosa-parks#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<https://github.com/john1hsu/usa-graph/id/rosa-parks#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
+<https://github.com/john1hsu/usa-graph/id/rosa-parks#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/usa-graph/blob/main/articles/people-who-shaped-america/rosa-parks.md" .
+<https://github.com/john1hsu/usa-graph/id/rosa-parks#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s1> .
+<https://github.com/john1hsu/usa-graph/id/rosa-parks#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s2> .
+<https://github.com/john1hsu/usa-graph/id/rosa-parks#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s3> .
+<https://github.com/john1hsu/usa-graph/id/rosa-parks#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s4> .
+<https://github.com/john1hsu/usa-graph/id/rosa-parks#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s5> .
+<https://github.com/john1hsu/usa-graph/id/rosa-parks#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s6> .
+<https://github.com/john1hsu/usa-graph/id/rosa-parks#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s7> .
+<https://github.com/john1hsu/usa-graph/id/rosa-parks#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s8> .
+<https://github.com/john1hsu/usa-graph/id/rosa-parks#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s9> .
+<https://github.com/john1hsu/usa-graph/id/rosa-parks#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s10> .
 <https://github.com/john1hsu/usa-graph/id/sojourner-truth#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://github.com/john1hsu/usa-graph/id/sojourner-truth#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/usa-graph/id/sojourner-truth> .
 <https://github.com/john1hsu/usa-graph/id/sojourner-truth#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/usa-graph/blob/main/articles/people-who-shaped-america/sojourner-truth.md" .
@@ -22704,6 +22717,212 @@
   <https://github.com/john1hsu/usa-graph/id/source/martin-luther-king-jr/s7> <https://schema.org/url> <https://www.nobelprize.org/prizes/peace/1964/king/facts/> .
 }
 
+<https://github.com/john1hsu/usa-graph/id/rosa-parks#graph> {
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Misconception> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/misconception> <https://github.com/john1hsu/usa-graph/ontology#fact> "Parks had been secretary of the Montgomery NAACP since 1943, had investigated racist violence across Alabama, had defied bus rules before and had trained at the Highlander Folk School months earlier. She was sitting in the first row behind the ten seats reserved for white riders, and she refused to move when the driver extended the white section." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/misconception> <https://github.com/john1hsu/usa-graph/ontology#myth> "Rosa Parks was a quiet seamstress who happened to be too tired to move, and she was arrested for sitting in the whites-only section of the bus." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/misconception> <https://github.com/john1hsu/usa-graph/ontology#why> "The image of a tired, accidental heroine is simpler to tell than the story of a seasoned organizer, and it hides both her political commitment and how arbitrarily drivers enforced segregation." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/review/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/review/1> <http://www.w3.org/2000/01/rdf-schema#label> "Why did Parks argue that she had broken no rule when the driver ordered her to move?" .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/review/1> <https://github.com/john1hsu/usa-graph/ontology#answer> "She was not in one of the ten front seats permanently reserved for white riders but in the first row behind them; the driver, James Blake, claimed discretion to move the color line back as the bus filled, a point the law left murky." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/review/1> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/review/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/review/2> <http://www.w3.org/2000/01/rdf-schema#label> "How did her work before December 1955 prepare her for the moment on the bus?" .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/review/2> <https://github.com/john1hsu/usa-graph/ontology#answer> "She had been secretary of the Montgomery NAACP since 1943, investigated cases such as Recy Taylor's assault in 1944, advised the youth council, defied bus rules before, and attended a desegregation workshop at Highlander in August 1955, so her refusal grew out of more than a decade of organized activism." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/review/2> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/review/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/review/3> <http://www.w3.org/2000/01/rdf-schema#label> "Why did Parks and her family leave Montgomery for Detroit in 1957?" .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/review/3> <https://github.com/john1hsu/usa-graph/ontology#answer> "After the boycott she lost her job, Raymond Parks quit his barbering job at Maxwell Air Force Base after base authorities banned any mention of her there, and the family received death threats, so they moved to Detroit, where her brother Sylvester lived." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/review/3> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/10> <http://www.w3.org/2000/01/rdf-schema#label> "Black residents of Montgomery begin boycotting the city's buses; Parks is convicted under city law and fined $10, and appeals." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/10> <https://github.com/john1hsu/usa-graph/ontology#date> "1955-12-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/11> <http://www.w3.org/2000/01/rdf-schema#label> "Arrested and fingerprinted again during the boycott." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/11> <https://github.com/john1hsu/usa-graph/ontology#date> "1956-02-22"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/12> <http://www.w3.org/2000/01/rdf-schema#label> "Moves to Detroit with her husband and mother after losing her job and receiving death threats." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/12> <https://github.com/john1hsu/usa-graph/ontology#date> "1957"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/13> <http://www.w3.org/2000/01/rdf-schema#label> "Joins the staff of U.S. Representative John Conyers, where she works until 1988." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/13> <https://github.com/john1hsu/usa-graph/ontology#date> "1965"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/14> <http://www.w3.org/2000/01/rdf-schema#label> "Receives the NAACP's Spingarn Medal." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/14> <https://github.com/john1hsu/usa-graph/ontology#date> "1979"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/15> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/15> <http://www.w3.org/2000/01/rdf-schema#label> "Co-founds the Rosa and Raymond Parks Institute for Self-Development in Detroit." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/15> <https://github.com/john1hsu/usa-graph/ontology#date> "1987"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/16> <http://www.w3.org/2000/01/rdf-schema#label> "Receives the Presidential Medal of Freedom." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/16> <https://github.com/john1hsu/usa-graph/ontology#date> "1996"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/17> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/17> <http://www.w3.org/2000/01/rdf-schema#label> "Public Law 106-26 authorizes a Congressional Gold Medal in her honor." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/17> <https://github.com/john1hsu/usa-graph/ontology#date> "1999-05-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/18> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/18> <http://www.w3.org/2000/01/rdf-schema#label> "Dies in Detroit at age 92." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/18> <https://github.com/john1hsu/usa-graph/ontology#date> "2005-10-24"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/1> <http://www.w3.org/2000/01/rdf-schema#label> "Born Rosa Louise McCauley in Tuskegee, Alabama, to James McCauley, a carpenter and stonemason, and Leona Edwards, a teacher." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/1> <https://github.com/john1hsu/usa-graph/ontology#date> "1913-02-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/2> <http://www.w3.org/2000/01/rdf-schema#label> "At 11 enrolls in the Montgomery Industrial School for Girls after early schooling in a one-teacher school in Pine Level." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/2> <https://github.com/john1hsu/usa-graph/ontology#date> "1924"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/3> <http://www.w3.org/2000/01/rdf-schema#label> "Marries Raymond Parks, a barber and charter member of the Montgomery NAACP branch." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/3> <https://github.com/john1hsu/usa-graph/ontology#date> "1932"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/4> <http://www.w3.org/2000/01/rdf-schema#label> "Becomes secretary of the Montgomery NAACP, a post she holds until 1956." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/4> <https://github.com/john1hsu/usa-graph/ontology#date> "1943"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/5> <http://www.w3.org/2000/01/rdf-schema#label> "The Montgomery NAACP sends her to investigate the abduction and sexual assault of Recy Taylor." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/5> <https://github.com/john1hsu/usa-graph/ontology#date> "1944"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/6> <http://www.w3.org/2000/01/rdf-schema#label> "Becomes adviser to the Montgomery NAACP's youth council." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/6> <https://github.com/john1hsu/usa-graph/ontology#date> "1949"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/7> <http://www.w3.org/2000/01/rdf-schema#label> "Attends a two-week desegregation workshop at the Highlander Folk School in Monteagle, Tennessee." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/7> <https://github.com/john1hsu/usa-graph/ontology#date> "1955-08"^^<http://www.w3.org/2001/XMLSchema#gYearMonth> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/8> <http://www.w3.org/2000/01/rdf-schema#label> "Attends a rally at Dexter Avenue Baptist Church where Dr. T. R. M. Howard speaks about Emmett Till's murder." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/8> <https://github.com/john1hsu/usa-graph/ontology#date> "1955-11-27"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/9> <http://www.w3.org/2000/01/rdf-schema#label> "Arrested in Montgomery after refusing a driver's order to give up her seat for a white passenger." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/9> <https://github.com/john1hsu/usa-graph/ontology#date> "1955-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://purl.org/dc/terms/created> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Person> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2000/01/rdf-schema#label> "Rosa Parks" .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#altLabel> "Mrs. Rosa Parks" .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#altLabel> "Rosa L. Parks" .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#altLabel> "Rosa Louise McCauley Parks" .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#altLabel> "Rosa Louise McCauley" .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/usa-graph/id/african-american-history> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#definition> "A civil rights activist (1913–2005), longtime secretary of the Montgomery NAACP, whose arrest on December 1, 1955, for refusing to give up her bus seat to a white passenger set off the Montgomery bus boycott, and who continued working for civil and human rights in Detroit for the rest of her life." .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/usa-graph/id/scheme/people-who-shaped-america> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#prefLabel> "Rosa Parks" .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/alabama> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/black-power-movement> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/browder-v-gayle> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/claudette-colvin> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/congressional-gold-medal> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/detroit> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/e-d-nixon> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/emmett-till> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/fred-gray> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/highlander-folk-school> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/john-conyers> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/martin-luther-king-jr> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/montgomery> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/poor-peoples-campaign> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/recy-taylor> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks-tired-seamstress-myth> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s10> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s1> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s2> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s3> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s4> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s5> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s6> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s7> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s8> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s9> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#domain> "people-who-shaped-america" .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#evidenceStatus> "established" .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#file> "articles/people-who-shaped-america/rosa-parks.md" .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#level> "introductory" .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#memberOf> <https://github.com/john1hsu/usa-graph/id/naacp> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#misconception> <https://github.com/john1hsu/usa-graph/id/rosa-parks/misconception> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#participatedIn> <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#participatedIn> <https://github.com/john1hsu/usa-graph/id/march-on-washington-for-jobs-and-freedom> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#participatedIn> <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#participatedIn> <https://github.com/john1hsu/usa-graph/id/selma-to-montgomery-marches> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/10> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/11> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/12> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/13> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/14> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/15> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/16> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/17> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/18> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/1> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/2> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/3> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/4> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/5> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/6> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/7> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/8> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/9> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://schema.org/birthDate> "1913-02-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://schema.org/deathDate> "2005-10-24"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://schema.org/endDate> "2005-10-24"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://schema.org/startDate> "1913-02-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s10> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s10> <http://purl.org/dc/terms/publisher> "National Park Service, Selma to Montgomery National Historic Trail" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s10> <http://purl.org/dc/terms/title> "Rosa Parks" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s10> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s10> <https://schema.org/url> <https://www.nps.gov/semo/learn/historyculture/rosa-parks.htm> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s1> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s1> <http://purl.org/dc/terms/publisher> "National Park Service" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s1> <http://purl.org/dc/terms/title> "Rosa Parks" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s1> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s1> <https://schema.org/url> <https://www.nps.gov/people/rosa-parks.htm> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s2> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s2> <http://purl.org/dc/terms/publisher> "National Park Service, Cultural Resources Office of Interpretation and Education" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s2> <http://purl.org/dc/terms/title> "Places of Rosa Parks" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s2> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s2> <https://schema.org/url> <https://www.nps.gov/articles/000/places-of-rosa-parks.htm> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s3> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s3> <http://purl.org/dc/terms/publisher> "U.S. National Archives and Records Administration, Educator Resources" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s3> <http://purl.org/dc/terms/title> "An Act of Courage, The Arrest Records of Rosa Parks" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s3> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s3> <https://schema.org/url> <https://www.archives.gov/education/lessons/rosa-parks> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s4> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s4> <http://purl.org/dc/terms/publisher> "U.S. Congress (Government Printing Office, via Congress.gov)" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s4> <http://purl.org/dc/terms/title> "Public Law 106-26: To authorize the President to award a gold medal on behalf of the Congress to Rosa Parks" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s4> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "primary" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s4> <https://schema.org/url> <https://www.congress.gov/106/plaws/publ26/PLAW-106publ26.htm> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s5> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s5> <http://purl.org/dc/terms/publisher> "Frye Gaillard, Encyclopedia of Alabama (Alabama Humanities Alliance)" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s5> <http://purl.org/dc/terms/title> "Rosa Parks" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s5> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "scholarly-encyclopedia" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s5> <https://schema.org/url> <https://encyclopediaofalabama.org/article/h-1111> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s6> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s6> <http://purl.org/dc/terms/publisher> "Library of Congress (exhibition)" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s6> <http://purl.org/dc/terms/title> "Early Life and Activism (Rosa Parks: In Her Own Words)" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s6> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "museum" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s6> <https://schema.org/url> <https://www.loc.gov/exhibitions/rosa-parks-in-her-own-words/about-this-exhibition/early-life-and-activism/> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s7> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s7> <http://purl.org/dc/terms/publisher> "Library of Congress" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s7> <http://purl.org/dc/terms/title> "\"Rosa Parks: In Her Own Words,\" a New Exhibition, Offers Intimate View of Seminal Figure's Life (PR 19-107)" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s7> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s7> <https://schema.org/url> <https://www.loc.gov/item/prn-19-107/rosa-parks-in-her-own-words-a-new-exhibition-offers-intimate-view-of-seminal-figures-life/2019-11-05/> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s8> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s8> <http://purl.org/dc/terms/publisher> "Donna R. Braden, The Henry Ford" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s8> <http://purl.org/dc/terms/title> "Segregated Travel and the Uncommon Courage of Rosa Parks" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s8> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "museum" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s8> <https://schema.org/url> <https://www.thehenryford.org/explore/blog/segregated-travel-and-the-uncommon-courage-of-rosa-parks> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s9> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s9> <http://purl.org/dc/terms/publisher> "The Henry Ford" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s9> <http://purl.org/dc/terms/title> "History Icons: The Rosa Parks Bus" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s9> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "museum" .
+  <https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s9> <https://schema.org/url> <https://www.thehenryford.org/collections/explore/articles/history-icons-the-rosa-parks-bus> .
+}
+
 <https://github.com/john1hsu/usa-graph/id/sojourner-truth#graph> {
   <https://github.com/john1hsu/usa-graph/id/sojourner-truth/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Misconception> .
   <https://github.com/john1hsu/usa-graph/id/sojourner-truth/misconception> <https://github.com/john1hsu/usa-graph/ontology#fact> "The refrain, the dialect and the thirteen children come from Frances Dana Gage's version published in 1863, twelve years later. Marius Robinson's account, printed within weeks of the convention, has no such refrain; Truth, raised in New York speaking Dutch, never lived in the South, and she had five children." .
@@ -33769,6 +33988,7 @@
   <https://github.com/john1hsu/usa-graph/id/african-american-history> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/harriet-tubman> .
   <https://github.com/john1hsu/usa-graph/id/african-american-history> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> .
   <https://github.com/john1hsu/usa-graph/id/african-american-history> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/martin-luther-king-jr> .
+  <https://github.com/john1hsu/usa-graph/id/african-american-history> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/african-american-history> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/african-american-history> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/sojourner-truth> .
   <https://github.com/john1hsu/usa-graph/id/african-american-history> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/underground-railroad> .
@@ -33784,6 +34004,7 @@
   <https://github.com/john1hsu/usa-graph/id/african-american-history> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> .
   <https://github.com/john1hsu/usa-graph/id/african-american-history> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/martin-luther-king-jr> .
   <https://github.com/john1hsu/usa-graph/id/african-american-history> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> .
+  <https://github.com/john1hsu/usa-graph/id/african-american-history> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/african-american-history> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/african-american-history> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/sojourner-truth> .
   <https://github.com/john1hsu/usa-graph/id/african-american-history> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/underground-railroad> .
@@ -33854,6 +34075,7 @@
   <https://github.com/john1hsu/usa-graph/id/alabama-constitution-of-1901> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/alabama-constitution-of-1901> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/reynolds-v-sims> .
   <https://github.com/john1hsu/usa-graph/id/alabama-constitution-of-1901> <https://github.com/john1hsu/usa-graph/ontology#establishes> <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> .
+  <https://github.com/john1hsu/usa-graph/id/alabama> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/alabama> <https://github.com/john1hsu/usa-graph/ontology#affectedBy> <https://github.com/john1hsu/usa-graph/id/reynolds-v-sims> .
   <https://github.com/john1hsu/usa-graph/id/alabama> <https://github.com/john1hsu/usa-graph/ontology#affectedBy> <https://github.com/john1hsu/usa-graph/id/shelby-county-v-holder> .
   <https://github.com/john1hsu/usa-graph/id/alaska-anti-discrimination-act-of-1945> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/alaska> .
@@ -33988,6 +34210,7 @@
   <https://github.com/john1hsu/usa-graph/id/american-civil-war> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/progressive-era> .
   <https://github.com/john1hsu/usa-graph/id/american-civil-war> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/reconstruction-era> .
   <https://github.com/john1hsu/usa-graph/id/american-civil-war> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/reynolds-v-sims> .
+  <https://github.com/john1hsu/usa-graph/id/american-civil-war> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/american-civil-war> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/shelby-county-v-holder> .
   <https://github.com/john1hsu/usa-graph/id/american-civil-war> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/siege-of-vicksburg> .
   <https://github.com/john1hsu/usa-graph/id/american-civil-war> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/susan-b-anthony> .
@@ -34497,6 +34720,7 @@
   <https://github.com/john1hsu/usa-graph/id/black-immigrants-in-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#contrastsWith> <https://github.com/john1hsu/usa-graph/id/african-americans> .
   <https://github.com/john1hsu/usa-graph/id/black-loyalists> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/new-york-city> .
   <https://github.com/john1hsu/usa-graph/id/black-power-movement> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/hip-hop> .
+  <https://github.com/john1hsu/usa-graph/id/black-power-movement> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/black-power-movement> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> .
   <https://github.com/john1hsu/usa-graph/id/black-sunday-dust-storm> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/dust-bowl> .
   <https://github.com/john1hsu/usa-graph/id/bleeding-kansas> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/kansas-nebraska-act> .
@@ -34543,6 +34767,7 @@
   <https://github.com/john1hsu/usa-graph/id/bracero-program> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/world-war-ii-and-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/breedlove-v-suttles> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/nineteenth-amendment> .
   <https://github.com/john1hsu/usa-graph/id/brotherhood-of-sleeping-car-porters> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/labor-movement> .
+  <https://github.com/john1hsu/usa-graph/id/browder-v-gayle> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/browder-v-gayle> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> .
   <https://github.com/john1hsu/usa-graph/id/brown-building> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/brown-building> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Place> .
@@ -35035,6 +35260,7 @@
   <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/immigration-and-nationality-act-of-1965> .
   <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> .
   <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/martin-luther-king-jr> .
+  <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> .
   <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/greensboro-sit-ins> .
   <https://github.com/john1hsu/usa-graph/id/civil-rights-cases> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> .
@@ -35079,6 +35305,7 @@
   <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> <https://github.com/john1hsu/usa-graph/ontology#influenced> <https://github.com/john1hsu/usa-graph/id/immigration-and-nationality-act-of-1965> .
   <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> <https://github.com/john1hsu/usa-graph/ontology#influenced> <https://github.com/john1hsu/usa-graph/id/voting-rights-act-of-1965> .
   <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> <https://github.com/john1hsu/usa-graph/ontology#participant> <https://github.com/john1hsu/usa-graph/id/martin-luther-king-jr> .
+  <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> <https://github.com/john1hsu/usa-graph/ontology#participant> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> <https://github.com/john1hsu/usa-graph/ontology#participant> <https://github.com/john1hsu/usa-graph/id/w-e-b-du-bois> .
   <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/american-civil-war> .
   <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> .
@@ -35087,6 +35314,7 @@
   <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> .
   <https://github.com/john1hsu/usa-graph/id/civilian-conservation-corps> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/new-deal> .
   <https://github.com/john1hsu/usa-graph/id/claudette-colvin> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> .
+  <https://github.com/john1hsu/usa-graph/id/claudette-colvin> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/clayton-bulwer-treaty> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/panama-canal> .
   <https://github.com/john1hsu/usa-graph/id/coal-and-iron-police> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/lattimer-massacre> .
   <https://github.com/john1hsu/usa-graph/id/coinage-act-of-1873> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/panic-of-1873> .
@@ -35212,6 +35440,7 @@
   <https://github.com/john1hsu/usa-graph/id/congo-square> <https://github.com/john1hsu/usa-graph/ontology#influenced> <https://github.com/john1hsu/usa-graph/id/jazz> .
   <https://github.com/john1hsu/usa-graph/id/congress-of-industrial-organizations> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/labor-movement> .
   <https://github.com/john1hsu/usa-graph/id/congress-of-racial-equality> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> .
+  <https://github.com/john1hsu/usa-graph/id/congressional-gold-medal> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/constitutional-convention/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/constitutional-convention/review/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/constitutional-convention/review/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
@@ -35568,6 +35797,7 @@
   <https://github.com/john1hsu/usa-graph/id/detroit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Place> .
   <https://github.com/john1hsu/usa-graph/id/detroit> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/the-midwest> .
   <https://github.com/john1hsu/usa-graph/id/detroit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/philadelphia> .
+  <https://github.com/john1hsu/usa-graph/id/detroit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/detroit> <https://github.com/john1hsu/usa-graph/ontology#siteOf> <https://github.com/john1hsu/usa-graph/id/detroit-race-riot-of-1943> .
   <https://github.com/john1hsu/usa-graph/id/detroit> <https://github.com/john1hsu/usa-graph/ontology#siteOf> <https://github.com/john1hsu/usa-graph/id/great-migration> .
   <https://github.com/john1hsu/usa-graph/id/dodd-frank-act> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/great-recession> .
@@ -35692,6 +35922,7 @@
   <https://github.com/john1hsu/usa-graph/id/dwight-d-eisenhower> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/twenty-sixth-amendment> .
   <https://github.com/john1hsu/usa-graph/id/dwight-d-eisenhower> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/world-war-ii-and-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/e-d-nixon> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> .
+  <https://github.com/john1hsu/usa-graph/id/e-d-nixon> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/e-pluribus-unum-former-motto-myth> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/e-pluribus-unum> .
   <https://github.com/john1hsu/usa-graph/id/e-pluribus-unum/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/e-pluribus-unum/review/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
@@ -35831,6 +36062,7 @@
   <https://github.com/john1hsu/usa-graph/id/emancipation-proclamation> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/american-civil-war> .
   <https://github.com/john1hsu/usa-graph/id/embargo-act-of-1807> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/thomas-jefferson> .
   <https://github.com/john1hsu/usa-graph/id/emergency-economic-stabilization-act-of-2008> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/great-recession> .
+  <https://github.com/john1hsu/usa-graph/id/emmett-till> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/enforcement-acts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/fifteenth-amendment> .
   <https://github.com/john1hsu/usa-graph/id/enforcement-acts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/reconstruction-era> .
   <https://github.com/john1hsu/usa-graph/id/enforcement-acts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/susan-b-anthony> .
@@ -36170,6 +36402,7 @@
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/obergefell-v-hodges> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/plessy-v-ferguson> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/reynolds-v-sims> .
+  <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/shelby-county-v-holder> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/susan-b-anthony> .
   <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/voting-rights-act-of-1965> .
@@ -36248,6 +36481,7 @@
   <https://github.com/john1hsu/usa-graph/id/franklin-turkey-national-bird-myth> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/benjamin-franklin> .
   <https://github.com/john1hsu/usa-graph/id/franklin-turkey-national-bird-myth> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/fred-gray> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> .
+  <https://github.com/john1hsu/usa-graph/id/fred-gray> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/frederick-douglass/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/frederick-douglass/review/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/frederick-douglass/review/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
@@ -36913,6 +37147,7 @@
   <https://github.com/john1hsu/usa-graph/id/higher-education-in-the-united-states> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/morrill-land-grant-college-act> .
   <https://github.com/john1hsu/usa-graph/id/higher-education-in-the-united-states> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/morrill-land-grant-college-act> .
   <https://github.com/john1hsu/usa-graph/id/higher-education-in-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#affectedBy> <https://github.com/john1hsu/usa-graph/id/servicemens-readjustment-act-of-1944> .
+  <https://github.com/john1hsu/usa-graph/id/highlander-folk-school> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/hip-hop/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/hip-hop/review/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/hip-hop/review/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
@@ -37463,6 +37698,7 @@
   <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/jazz> .
   <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/martin-luther-king-jr> .
   <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/progressive-era> .
+  <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/servicemens-readjustment-act-of-1944> .
   <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/w-e-b-du-bois> .
   <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> <https://github.com/john1hsu/usa-graph/ontology#affectedBy> <https://github.com/john1hsu/usa-graph/id/plessy-v-ferguson> .
@@ -37472,6 +37708,7 @@
   <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/greensboro-sit-ins> .
   <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/martin-luther-king-jr> .
   <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> .
+  <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/w-e-b-du-bois> .
   <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/american-civil-war> .
   <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> .
@@ -37498,6 +37735,7 @@
   <https://github.com/john1hsu/usa-graph/id/john-c-pemberton> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/john-c-pemberton> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Person> .
   <https://github.com/john1hsu/usa-graph/id/john-c-pemberton> <https://github.com/john1hsu/usa-graph/ontology#led> <https://github.com/john1hsu/usa-graph/id/siege-of-vicksburg> .
+  <https://github.com/john1hsu/usa-graph/id/john-conyers> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/john-dickinson> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/john-dickinson> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Person> .
   <https://github.com/john1hsu/usa-graph/id/john-dickinson> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/second-continental-congress> .
@@ -38017,6 +38255,7 @@
   <https://github.com/john1hsu/usa-graph/id/march-on-washington-for-jobs-and-freedom> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> .
   <https://github.com/john1hsu/usa-graph/id/march-on-washington-for-jobs-and-freedom> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/w-e-b-du-bois> .
   <https://github.com/john1hsu/usa-graph/id/march-on-washington-for-jobs-and-freedom> <https://github.com/john1hsu/usa-graph/ontology#participant> <https://github.com/john1hsu/usa-graph/id/martin-luther-king-jr> .
+  <https://github.com/john1hsu/usa-graph/id/march-on-washington-for-jobs-and-freedom> <https://github.com/john1hsu/usa-graph/ontology#participant> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/margaret-chase-smith> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/mccarthyism> .
   <https://github.com/john1hsu/usa-graph/id/marine-minerals-administration> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/bureau-of-ocean-energy-management> .
   <https://github.com/john1hsu/usa-graph/id/mark-twain> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
@@ -38404,6 +38643,7 @@
   <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/desegregation-of-little-rock-central-high-school> .
   <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/greensboro-sit-ins> .
   <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> <https://github.com/john1hsu/usa-graph/ontology#participant> <https://github.com/john1hsu/usa-graph/id/martin-luther-king-jr> .
+  <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> <https://github.com/john1hsu/usa-graph/ontology#participant> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/american-civil-war> .
   <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> .
   <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/reconstruction-era> .
@@ -38412,6 +38652,7 @@
   <https://github.com/john1hsu/usa-graph/id/montgomery-improvement-association> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> .
   <https://github.com/john1hsu/usa-graph/id/montgomery> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/montgomery> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Place> .
+  <https://github.com/john1hsu/usa-graph/id/montgomery> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/montgomery> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/wright-company-school-of-aviation> .
   <https://github.com/john1hsu/usa-graph/id/montgomery> <https://github.com/john1hsu/usa-graph/ontology#siteOf> <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> .
   <https://github.com/john1hsu/usa-graph/id/moon-landing-hoax-myth> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/apollo-11> .
@@ -38486,6 +38727,7 @@
   <https://github.com/john1hsu/usa-graph/id/naacp> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/progressive-era> .
   <https://github.com/john1hsu/usa-graph/id/naacp> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/social-security-act> .
   <https://github.com/john1hsu/usa-graph/id/naacp> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/w-e-b-du-bois> .
+  <https://github.com/john1hsu/usa-graph/id/naacp> <https://github.com/john1hsu/usa-graph/ontology#hasMember> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/naacp> <https://github.com/john1hsu/usa-graph/ontology#hasMember> <https://github.com/john1hsu/usa-graph/id/w-e-b-du-bois> .
   <https://github.com/john1hsu/usa-graph/id/nafta> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/canada> .
   <https://github.com/john1hsu/usa-graph/id/nasa> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/apollo-11> .
@@ -39256,6 +39498,7 @@
   <https://github.com/john1hsu/usa-graph/id/pony-express> <https://github.com/john1hsu/usa-graph/ontology#affectedBy> <https://github.com/john1hsu/usa-graph/id/telegraph> .
   <https://github.com/john1hsu/usa-graph/id/poor-peoples-campaign> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/apollo-11> .
   <https://github.com/john1hsu/usa-graph/id/poor-peoples-campaign> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/martin-luther-king-jr> .
+  <https://github.com/john1hsu/usa-graph/id/poor-peoples-campaign> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/poor-richards-almanack> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/benjamin-franklin> .
   <https://github.com/john1hsu/usa-graph/id/populist-movement> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/gilded-age> .
   <https://github.com/john1hsu/usa-graph/id/populist-movement> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/gilded-age> .
@@ -39404,6 +39647,7 @@
   <https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> .
   <https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/greensboro-sit-ins> .
   <https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> .
+  <https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/servicemens-readjustment-act-of-1944> .
   <https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#affectedBy> <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> .
   <https://github.com/john1hsu/usa-graph/id/ragtime> <https://github.com/john1hsu/usa-graph/ontology#influenced> <https://github.com/john1hsu/usa-graph/id/jazz> .
@@ -39471,6 +39715,7 @@
   <https://github.com/john1hsu/usa-graph/id/reconstruction-era> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> .
   <https://github.com/john1hsu/usa-graph/id/reconstruction-era> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/muckrakers> .
   <https://github.com/john1hsu/usa-graph/id/reconstruction-era> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/progressive-era> .
+  <https://github.com/john1hsu/usa-graph/id/reconstruction-era> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/reconstruction-era> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/shelby-county-v-holder> .
   <https://github.com/john1hsu/usa-graph/id/reconstruction-era> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/theodore-roosevelt> .
   <https://github.com/john1hsu/usa-graph/id/reconstruction-era> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/voting-rights-act-of-1965> .
@@ -39478,6 +39723,7 @@
   <https://github.com/john1hsu/usa-graph/id/reconstruction-era> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/american-civil-war> .
   <https://github.com/john1hsu/usa-graph/id/reconstruction-finance-corporation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/herbert-hoover> .
   <https://github.com/john1hsu/usa-graph/id/reconstruction-finance-corporation> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/great-depression> .
+  <https://github.com/john1hsu/usa-graph/id/recy-taylor> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/red-summer> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/great-migration> .
   <https://github.com/john1hsu/usa-graph/id/redistricting-in-the-united-states> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/reynolds-v-sims> .
   <https://github.com/john1hsu/usa-graph/id/redistricting-in-the-united-states> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/reynolds-v-sims> .
@@ -39582,9 +39828,38 @@
   <https://github.com/john1hsu/usa-graph/id/roosevelt-corollary> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/good-neighbor-policy> .
   <https://github.com/john1hsu/usa-graph/id/roosevelt-corollary> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/monroe-doctrine> .
   <https://github.com/john1hsu/usa-graph/id/roosevelt-social-security-promises-myth> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/social-security-act> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks-tired-seamstress-myth> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/review/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/review/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/review/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/15> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/17> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/18> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/african-american-history> .
   <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> .
-  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/martin-luther-king-jr> .
   <https://github.com/john1hsu/usa-graph/id/rosa-parks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/american-civil-war> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/reconstruction-era> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> .
+  <https://github.com/john1hsu/usa-graph/id/rosa-parks> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> .
   <https://github.com/john1hsu/usa-graph/id/rose-schneiderman> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/triangle-shirtwaist-factory-fire> .
   <https://github.com/john1hsu/usa-graph/id/route-66> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/okies> .
   <https://github.com/john1hsu/usa-graph/id/rush-bagot-agreement> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/canada> .
@@ -39672,6 +39947,7 @@
   <https://github.com/john1hsu/usa-graph/id/selma-to-montgomery-marches> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> .
   <https://github.com/john1hsu/usa-graph/id/selma-to-montgomery-marches> <https://github.com/john1hsu/usa-graph/ontology#influenced> <https://github.com/john1hsu/usa-graph/id/voting-rights-act-of-1965> .
   <https://github.com/john1hsu/usa-graph/id/selma-to-montgomery-marches> <https://github.com/john1hsu/usa-graph/ontology#participant> <https://github.com/john1hsu/usa-graph/id/martin-luther-king-jr> .
+  <https://github.com/john1hsu/usa-graph/id/selma-to-montgomery-marches> <https://github.com/john1hsu/usa-graph/ontology#participant> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/separate-car-act> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Document> .
   <https://github.com/john1hsu/usa-graph/id/separate-car-act> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/separate-car-act> <https://github.com/john1hsu/usa-graph/ontology#establishes> <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> .
@@ -39904,6 +40180,7 @@
   <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/progressive-era> .
   <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/reconstruction-era> .
   <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/reynolds-v-sims> .
+  <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/shelby-county-v-holder> .
   <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/siege-of-vicksburg> .
   <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/sojourner-truth> .
@@ -40524,6 +40801,7 @@
   <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/obergefell-v-hodges> .
   <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/plessy-v-ferguson> .
   <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/reynolds-v-sims> .
+  <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/shelby-county-v-holder> .
   <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/susan-b-anthony> .
   <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/voting-rights-act-of-1965> .

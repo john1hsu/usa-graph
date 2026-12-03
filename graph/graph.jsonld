@@ -20957,6 +20957,202 @@
    }
   },
   {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/misconception",
+   "@type": "uso:Misconception",
+   "uso:fact": "Parks had been secretary of the Montgomery NAACP since 1943, had investigated racist violence across Alabama, had defied bus rules before and had trained at the Highlander Folk School months earlier. She was sitting in the first row behind the ten seats reserved for white riders, and she refused to move when the driver extended the white section.",
+   "uso:myth": "Rosa Parks was a quiet seamstress who happened to be too tired to move, and she was arrested for sitting in the whites-only section of the bus.",
+   "uso:why": "The image of a tired, accidental heroine is simpler to tell than the story of a seasoned organizer, and it hides both her political commitment and how arbitrarily drivers enforced segregation."
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/review/1",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why did Parks argue that she had broken no rule when the driver ordered her to move?",
+   "uso:answer": "She was not in one of the ten front seats permanently reserved for white riders but in the first row behind them; the driver, James Blake, claimed discretion to move the color line back as the bus filled, a point the law left murky.",
+   "uso:questionFor": {
+    "@id": "us:rosa-parks"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/review/2",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "How did her work before December 1955 prepare her for the moment on the bus?",
+   "uso:answer": "She had been secretary of the Montgomery NAACP since 1943, investigated cases such as Recy Taylor's assault in 1944, advised the youth council, defied bus rules before, and attended a desegregation workshop at Highlander in August 1955, so her refusal grew out of more than a decade of organized activism.",
+   "uso:questionFor": {
+    "@id": "us:rosa-parks"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/review/3",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why did Parks and her family leave Montgomery for Detroit in 1957?",
+   "uso:answer": "After the boycott she lost her job, Raymond Parks quit his barbering job at Maxwell Air Force Base after base authorities banned any mention of her there, and the family received death threats, so they moved to Detroit, where her brother Sylvester lived.",
+   "uso:questionFor": {
+    "@id": "us:rosa-parks"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/1",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Born Rosa Louise McCauley in Tuskegee, Alabama, to James McCauley, a carpenter and stonemason, and Leona Edwards, a teacher.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1913-02-04"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/10",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Black residents of Montgomery begin boycotting the city's buses; Parks is convicted under city law and fined $10, and appeals.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1955-12-05"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/11",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Arrested and fingerprinted again during the boycott.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1956-02-22"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/12",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Moves to Detroit with her husband and mother after losing her job and receiving death threats.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1957"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/13",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Joins the staff of U.S. Representative John Conyers, where she works until 1988.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1965"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/14",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Receives the NAACP's Spingarn Medal.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1979"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/15",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Co-founds the Rosa and Raymond Parks Institute for Self-Development in Detroit.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1987"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/16",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Receives the Presidential Medal of Freedom.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1996"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/17",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Public Law 106-26 authorizes a Congressional Gold Medal in her honor.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1999-05-04"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/18",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Dies in Detroit at age 92.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "2005-10-24"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/2",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "At 11 enrolls in the Montgomery Industrial School for Girls after early schooling in a one-teacher school in Pine Level.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1924"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/3",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Marries Raymond Parks, a barber and charter member of the Montgomery NAACP branch.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1932"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/4",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Becomes secretary of the Montgomery NAACP, a post she holds until 1956.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1943"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/5",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Montgomery NAACP sends her to investigate the abduction and sexual assault of Recy Taylor.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1944"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/6",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Becomes adviser to the Montgomery NAACP's youth council.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1949"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/7",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Attends a two-week desegregation workshop at the Highlander Folk School in Monteagle, Tennessee.",
+   "uso:date": {
+    "@type": "xsd:gYearMonth",
+    "@value": "1955-08"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/8",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Attends a rally at Dexter Avenue Baptist Church where Dr. T. R. M. Howard speaks about Emmett Till's murder.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1955-11-27"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/9",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Arrested in Montgomery after refusing a driver's order to give up her seat for a white passenger.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1955-12-01"
+   }
+  },
+  {
    "@id": "https://github.com/john1hsu/usa-graph/id/scheme/civil-war-and-reconstruction",
    "@type": "skos:ConceptScheme",
    "skos:prefLabel": "Civil War and Reconstruction (1850–1877)"
@@ -40491,6 +40687,146 @@
     "@id": "https://www.cambridge.org/core/journals/americas/article/clark-memorandum-myth/CA5CEA441323FB908C46329D5350CD3E"
    },
    "uso:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s1",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "National Park Service",
+   "dcterms:title": "Rosa Parks",
+   "schema:url": {
+    "@id": "https://www.nps.gov/people/rosa-parks.htm"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s10",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "National Park Service, Selma to Montgomery National Historic Trail",
+   "dcterms:title": "Rosa Parks",
+   "schema:url": {
+    "@id": "https://www.nps.gov/semo/learn/historyculture/rosa-parks.htm"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s2",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "National Park Service, Cultural Resources Office of Interpretation and Education",
+   "dcterms:title": "Places of Rosa Parks",
+   "schema:url": {
+    "@id": "https://www.nps.gov/articles/000/places-of-rosa-parks.htm"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s3",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "U.S. National Archives and Records Administration, Educator Resources",
+   "dcterms:title": "An Act of Courage, The Arrest Records of Rosa Parks",
+   "schema:url": {
+    "@id": "https://www.archives.gov/education/lessons/rosa-parks"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s4",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "U.S. Congress (Government Printing Office, via Congress.gov)",
+   "dcterms:title": "Public Law 106-26: To authorize the President to award a gold medal on behalf of the Congress to Rosa Parks",
+   "schema:url": {
+    "@id": "https://www.congress.gov/106/plaws/publ26/PLAW-106publ26.htm"
+   },
+   "uso:sourceType": "primary"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s5",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Frye Gaillard, Encyclopedia of Alabama (Alabama Humanities Alliance)",
+   "dcterms:title": "Rosa Parks",
+   "schema:url": {
+    "@id": "https://encyclopediaofalabama.org/article/h-1111"
+   },
+   "uso:sourceType": "scholarly-encyclopedia"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s6",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Library of Congress (exhibition)",
+   "dcterms:title": "Early Life and Activism (Rosa Parks: In Her Own Words)",
+   "schema:url": {
+    "@id": "https://www.loc.gov/exhibitions/rosa-parks-in-her-own-words/about-this-exhibition/early-life-and-activism/"
+   },
+   "uso:sourceType": "museum"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s7",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Library of Congress",
+   "dcterms:title": "\"Rosa Parks: In Her Own Words,\" a New Exhibition, Offers Intimate View of Seminal Figure's Life (PR 19-107)",
+   "schema:url": {
+    "@id": "https://www.loc.gov/item/prn-19-107/rosa-parks-in-her-own-words-a-new-exhibition-offers-intimate-view-of-seminal-figures-life/2019-11-05/"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s8",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Donna R. Braden, The Henry Ford",
+   "dcterms:title": "Segregated Travel and the Uncommon Courage of Rosa Parks",
+   "schema:url": {
+    "@id": "https://www.thehenryford.org/explore/blog/segregated-travel-and-the-uncommon-courage-of-rosa-parks"
+   },
+   "uso:sourceType": "museum"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s9",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "The Henry Ford",
+   "dcterms:title": "History Icons: The Rosa Parks Bus",
+   "schema:url": {
+    "@id": "https://www.thehenryford.org/collections/explore/articles/history-icons-the-rosa-parks-bus"
+   },
+   "uso:sourceType": "museum"
   },
   {
    "@id": "https://github.com/john1hsu/usa-graph/id/source/second-continental-congress/s1",
@@ -74547,6 +74883,219 @@
     },
     {
      "@id": "https://github.com/john1hsu/usa-graph/id/roosevelt-corollary/timeline/9"
+    }
+   ]
+  },
+  {
+   "@id": "us:rosa-parks",
+   "@type": "uso:Person",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/rosa-parks/s9"
+    }
+   ],
+   "rdfs:label": "Rosa Parks",
+   "schema:birthDate": {
+    "@type": "xsd:date",
+    "@value": "1913-02-04"
+   },
+   "schema:deathDate": {
+    "@type": "xsd:date",
+    "@value": "2005-10-24"
+   },
+   "schema:endDate": {
+    "@type": "xsd:date",
+    "@value": "2005-10-24"
+   },
+   "schema:startDate": {
+    "@type": "xsd:date",
+    "@value": "1913-02-04"
+   },
+   "skos:altLabel": [
+    "Mrs. Rosa Parks",
+    "Rosa L. Parks",
+    "Rosa Louise McCauley Parks",
+    "Rosa Louise McCauley"
+   ],
+   "skos:broader": {
+    "@id": "us:african-american-history"
+   },
+   "skos:definition": "A civil rights activist (1913–2005), longtime secretary of the Montgomery NAACP, whose arrest on December 1, 1955, for refusing to give up her bus seat to a white passenger set off the Montgomery bus boycott, and who continued working for civil and human rights in Detroit for the rest of her life.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/scheme/people-who-shaped-america"
+   },
+   "skos:prefLabel": "Rosa Parks",
+   "skos:related": [
+    {
+     "@id": "us:alabama"
+    },
+    {
+     "@id": "us:black-power-movement"
+    },
+    {
+     "@id": "us:browder-v-gayle"
+    },
+    {
+     "@id": "us:civil-rights-act-of-1964"
+    },
+    {
+     "@id": "us:claudette-colvin"
+    },
+    {
+     "@id": "us:congressional-gold-medal"
+    },
+    {
+     "@id": "us:detroit"
+    },
+    {
+     "@id": "us:e-d-nixon"
+    },
+    {
+     "@id": "us:emmett-till"
+    },
+    {
+     "@id": "us:fred-gray"
+    },
+    {
+     "@id": "us:highlander-folk-school"
+    },
+    {
+     "@id": "us:jim-crow-laws"
+    },
+    {
+     "@id": "us:john-conyers"
+    },
+    {
+     "@id": "us:martin-luther-king-jr"
+    },
+    {
+     "@id": "us:montgomery"
+    },
+    {
+     "@id": "us:poor-peoples-campaign"
+    },
+    {
+     "@id": "us:racial-segregation-in-the-united-states"
+    },
+    {
+     "@id": "us:recy-taylor"
+    },
+    {
+     "@id": "us:rosa-parks-tired-seamstress-myth"
+    }
+   ],
+   "uso:domain": "people-who-shaped-america",
+   "uso:evidenceStatus": "established",
+   "uso:file": "articles/people-who-shaped-america/rosa-parks.md",
+   "uso:level": "introductory",
+   "uso:memberOf": {
+    "@id": "us:naacp"
+   },
+   "uso:misconception": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/misconception"
+   },
+   "uso:participatedIn": [
+    {
+     "@id": "us:civil-rights-movement"
+    },
+    {
+     "@id": "us:march-on-washington-for-jobs-and-freedom"
+    },
+    {
+     "@id": "us:montgomery-bus-boycott"
+    },
+    {
+     "@id": "us:selma-to-montgomery-marches"
+    }
+   ],
+   "uso:requires": {
+    "@id": "us:jim-crow-laws"
+   },
+   "uso:timelineEntry": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/12"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/13"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/14"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/15"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/16"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/17"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/18"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/rosa-parks/timeline/9"
     }
    ]
   },

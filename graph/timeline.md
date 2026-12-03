@@ -1438,6 +1438,8 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1913 | Charles Beard makes Federalist No. 10 the centrepiece of his economic critique of the framers. — [The Federalist Papers](../articles/constitution-and-government/federalist-papers.md) |
 | 1913 | The Seventeenth Amendment, providing for direct election of senators, is ratified. — [Muckrakers](../articles/gilded-age-and-progressive-era/muckrakers.md) |
 | 1913 | Washington's legislature passes a minimum wage law for women and minors, creating an Industrial Welfare Commission to set wage standards. — [West Coast Hotel Co. v. Parrish](../articles/rights-and-law/west-coast-hotel-co-v-parrish.md) |
+| 1913-02-04 – 2005-10-24 | **[Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md)** (Person) |
+| 1913-02-04 | Born Rosa Louise McCauley in Tuskegee, Alabama, to James McCauley, a carpenter and stonemason, and Leona Edwards, a teacher. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1913-03-03 | Alice Paul's suffrage procession in Washington, held the day before Woodrow Wilson's inauguration, is attacked by hostile crowds. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
 | 1913-03-10 | Dies of pneumonia in Auburn and is buried at Fort Hill Cemetery. — [Harriet Tubman](../articles/people-who-shaped-america/harriet-tubman.md) |
 | 1913-03-17 | Sworn in as assistant secretary of the Navy. — [Franklin D. Roosevelt](../articles/presidents-and-founders/franklin-d-roosevelt.md) |
@@ -1530,6 +1532,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1923 | A National Flag Conference led by the American Legion and the Daughters of the American Revolution changes 'my Flag' to 'the flag of the United States'. — [Pledge of Allegiance](../articles/symbols-and-national-identity/pledge-of-allegiance.md) |
 | 1923 | Bessie Smith makes her first recordings, beginning a 14-year recording career of more than 150 songs. — [Blues](../articles/culture-and-arts/blues.md) |
 | 1923 | In Adkins v. Children's Hospital the Supreme Court voids the District of Columbia law; sixteen states then have minimum wage laws for women. — [Minimum wage](../articles/economy-and-work/minimum-wage.md) |
+| 1924 | At 11 enrolls in the Montgomery Industrial School for Girls after early schooling in a one-teacher school in Pine Level. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1924 | Ma Rainey records "See See Rider Blues" with Louis Armstrong and Fletcher Henderson. — [Blues](../articles/culture-and-arts/blues.md) |
 | 1924 | The Immigration Act of 1924 sets national-origins quotas based on the 1890 census and bars immigration from Asia. — [Immigration to the United States](../articles/society-and-people/immigration-to-the-united-states.md) |
 | 1924 | The Immigration Act of 1924 sets national-origins quotas that favor northern and western Europe and bar Asian immigrants. — [Immigration and Nationality Act of 1965](../articles/society-and-people/immigration-and-nationality-act-of-1965.md) |
@@ -1593,6 +1596,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1931-08-07 | Workers strike after a pay cut for tunnel crews; the strike collapses and the cut stands. — [Hoover Dam](../articles/regions-cities-and-landmarks/hoover-dam.md) |
 | 1931-10 | After Britain leaves the gold standard, the New York Fed raises its discount rate; 522 commercial banks close that month. — [Great Depression](../articles/depression-and-world-war/great-depression.md) |
 | 1932 | Detainee Tet Yee (Yee Tet Ming) copies 96 poems from the walls. — [Chinese detention-barracks poetry](../articles/culture-and-arts/chinese-detention-barracks-poetry.md) |
+| 1932 | Marries Raymond Parks, a barber and charter member of the Montgomery NAACP branch. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1932 | Thousands of World War I veterans march on Washington as the Bonus Army to demand early payment of promised bonuses, a precedent planners later wanted to avoid. — [Servicemen's Readjustment Act of 1944](../articles/cold-war-and-civil-rights/servicemens-readjustment-act-of-1944.md) |
 | 1932-01 | By late January winds are lifting loose soil into dust storms. — [Dust Bowl](../articles/depression-and-world-war/dust-bowl.md) |
 | 1932-01 | Creates the Reconstruction Finance Corporation to lend to banks, railroads and farm groups. — [Herbert Hoover](../articles/presidents-and-founders/herbert-hoover.md) |
@@ -1785,6 +1789,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1942-08-12 | The first Japanese Americans arrive at the Heart Mountain incarceration camp between Cody and Powell. — [Wyoming](../articles/states-and-territories/wyoming.md) |
 | 1942-11 | American combat troops land in French Morocco, opening the campaign in North Africa. — [World War II and the United States](../articles/depression-and-world-war/world-war-ii-and-the-united-states.md) |
 | 1942-11 | Congress lowers the minimum draft age to 18; Representative Jennings Randolph of West Virginia proposes a constitutional amendment to lower the voting age. — [Twenty-sixth Amendment](../articles/democracy-and-elections/twenty-sixth-amendment.md) |
+| 1943 | Becomes secretary of the Montgomery NAACP, a post she holds until 1956. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1943 | Congress repeals the Chinese exclusion laws, leaving a quota of 105 Chinese immigrants a year. — [Immigration to the United States](../articles/society-and-people/immigration-to-the-united-states.md) |
 | 1943 | During World War II Congress repeals the exclusion laws, sets a Chinese quota of about 105 a year and opens naturalization. — [Chinese Exclusion Act](../articles/gilded-age-and-progressive-era/chinese-exclusion-act.md) |
 | 1943 | Georgia becomes the first state to lower its voting age to 18. — [Twenty-sixth Amendment](../articles/democracy-and-elections/twenty-sixth-amendment.md) |
@@ -1808,6 +1813,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1944 | A water treaty with Mexico commits 1.5 million acre-feet a year of the river's flow to Mexico. — [Colorado River](../articles/geography-and-environment/colorado-river.md) |
 | 1944 | Returns to the NAACP as director of special research; forced out again in 1948. — [W. E. B. Du Bois](../articles/people-who-shaped-america/w-e-b-du-bois.md) |
 | 1944 | The G.I. Bill offers veterans low-interest home loans, college stipends and business loans. — [Economic history of the United States](../articles/economy-and-work/economic-history-of-the-united-states.md) |
+| 1944 | The Montgomery NAACP sends her to investigate the abduction and sexual assault of Recy Taylor. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1944 | The bill, S. 1767, passes both chambers of Congress unanimously in the spring. — [Servicemen's Readjustment Act of 1944](../articles/cold-war-and-civil-rights/servicemens-readjustment-act-of-1944.md) |
 | 1944-01-22 | Creates the War Refugee Board. — [Franklin D. Roosevelt](../articles/presidents-and-founders/franklin-d-roosevelt.md) |
 | 1944-06-06 | D-Day: almost 133,000 Allied troops land on five Normandy beaches under General Eisenhower's command. — [World War II and the United States](../articles/depression-and-world-war/world-war-ii-and-the-united-states.md) |
@@ -1864,6 +1870,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1948-07-26 | Executive Order 9981 directs equal treatment and opportunity in the armed forces regardless of race. — [Civil rights movement](../articles/cold-war-and-civil-rights/civil-rights-movement.md) |
 | 1948-08-03 | Whittaker Chambers testifies before HUAC, beginning the case that ends in Alger Hiss's perjury conviction. — [McCarthyism](../articles/cold-war-and-civil-rights/mccarthyism.md) |
 | 1948-12-17 | The Flyer is installed at the Smithsonian, 45 years to the day after it flew. — [Wright brothers' first flight](../articles/science-and-innovation/wright-brothers-first-flight.md) |
+| 1949 | Becomes adviser to the Montgomery NAACP's youth council. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1949 | Lorenzo Dow Turner publishes Africanisms in the Gullah Dialect, documenting thousands of African-derived words and names. — [Gullah Geechee](../articles/society-and-people/gullah-geechee.md) |
 | 1949 | President Harry Truman signs legislation designating June 14 as national Flag Day. — [National symbols of the United States](../articles/symbols-and-national-identity/national-symbols-of-the-united-states.md) |
 | 1949-04 | The United States, Canada and Western European states form NATO, pledging mutual defense. — [Cold War](../articles/cold-war-and-civil-rights/cold-war.md) |
@@ -1935,15 +1942,20 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1955-03-02 | Fifteen-year-old Claudette Colvin is removed from a Montgomery bus and arrested for defying segregation. — [Montgomery bus boycott](../articles/cold-war-and-civil-rights/montgomery-bus-boycott.md) |
 | 1955-05-24 | The Little Rock School Board adopts Superintendent Virgil Blossom's gradual plan, beginning with token desegregation of Central High in 1957. — [Desegregation of Little Rock Central High School](../articles/cold-war-and-civil-rights/desegregation-of-little-rock-central-high-school.md) |
 | 1955-05-31 | In Brown II the Court orders desegregation to proceed with all deliberate speed under federal district courts. — [Brown v. Board of Education](../articles/cold-war-and-civil-rights/brown-v-board-of-education.md) |
+| 1955-08 | Attends a two-week desegregation workshop at the Highlander Folk School in Monteagle, Tennessee. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
+| 1955-11-27 | Attends a rally at Dexter Avenue Baptist Church where Dr. T. R. M. Howard speaks about Emmett Till's murder. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1955-12 | Chosen to lead the Montgomery Improvement Association after Rosa Parks's arrest; the FBI begins monitoring him. — [Martin Luther King Jr.](../articles/people-who-shaped-america/martin-luther-king-jr.md) |
+| 1955-12-01 | Arrested in Montgomery after refusing a driver's order to give up her seat for a white passenger. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1955-12-01 | Rosa Parks is arrested for refusing to give up her seat to a white passenger. — [Montgomery bus boycott](../articles/cold-war-and-civil-rights/montgomery-bus-boycott.md) |
 | 1955-12-01 | Rosa Parks is arrested in Montgomery, Alabama, setting off the Montgomery bus boycott. — [Civil rights movement](../articles/cold-war-and-civil-rights/civil-rights-movement.md) |
 | 1955-12-05 – 1956-12-20 | **[Montgomery bus boycott](../articles/cold-war-and-civil-rights/montgomery-bus-boycott.md)** (Event) |
 | 1955-12-05 | About 90 percent of Black riders stay off the buses; the Montgomery Improvement Association forms and elects Martin Luther King Jr. president. — [Montgomery bus boycott](../articles/cold-war-and-civil-rights/montgomery-bus-boycott.md) |
+| 1955-12-05 | Black residents of Montgomery begin boycotting the city's buses; Parks is convicted under city law and fined $10, and appeals. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1955-12-08 | The MIA presents its demands: courtesy, first-come seating and Black drivers on mainly Black routes. — [Montgomery bus boycott](../articles/cold-war-and-civil-rights/montgomery-bus-boycott.md) |
 | 1956 | The education and training program for World War II veterans ends after paying out $14.5 billion. — [Servicemen's Readjustment Act of 1944](../articles/cold-war-and-civil-rights/servicemens-readjustment-act-of-1944.md) |
 | 1956-01-30 | Segregationists bomb King's house. — [Montgomery bus boycott](../articles/cold-war-and-civil-rights/montgomery-bus-boycott.md) |
 | 1956-02-01 | Fred Gray and Charles D. Langford file Browder v. Gayle in federal court. — [Montgomery bus boycott](../articles/cold-war-and-civil-rights/montgomery-bus-boycott.md) |
+| 1956-02-22 | Arrested and fingerprinted again during the boycott. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1956-03 | The State Department sends Dizzy Gillespie on the first of its Cold War jazz-ambassador tours. — [Jazz](../articles/culture-and-arts/jazz.md) |
 | 1956-03-12 | The Southern Manifesto denouncing the decision is introduced in Congress. — [Brown v. Board of Education](../articles/cold-war-and-civil-rights/brown-v-board-of-education.md) |
 | 1956-03-22 | King is convicted under a 1921 anti-boycott law and fined $500 or 386 days in jail. — [Montgomery bus boycott](../articles/cold-war-and-civil-rights/montgomery-bus-boycott.md) |
@@ -1957,6 +1969,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1956-12-21 | Montgomery's buses operate on an integrated basis. — [Montgomery bus boycott](../articles/cold-war-and-civil-rights/montgomery-bus-boycott.md) |
 | 1957 | Disabled workers first receive Social Security benefits. — [Social Security Act](../articles/depression-and-world-war/social-security-act.md) |
 | 1957 | Founds the Southern Christian Leadership Conference and becomes its president. — [Martin Luther King Jr.](../articles/people-who-shaped-america/martin-luther-king-jr.md) |
+| 1957 | Moves to Detroit with her husband and mother after losing her job and receiving death threats. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1957 | The Soviet Union launches Sputnik 1, the first artificial satellite to orbit Earth. — [Apollo 11](../articles/science-and-innovation/apollo-11.md) |
 | 1957-01 | More than sixty ministers meet at Ebenezer Baptist Church in Atlanta and form the Southern Christian Leadership Conference. — [Civil rights movement](../articles/cold-war-and-civil-rights/civil-rights-movement.md) |
 | 1957-05 | McCarthy dies at age 48. — [McCarthyism](../articles/cold-war-and-civil-rights/mccarthyism.md) |
@@ -2050,6 +2063,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1964-09-08 | Prince Edward County's public schools reopen after the Supreme Court's Griffin decision. — [Brown v. Board of Education](../articles/cold-war-and-civil-rights/brown-v-board-of-education.md) |
 | 1964-10-20 | Dies in New York City at age 90; buried at West Branch, Iowa. — [Herbert Hoover](../articles/presidents-and-founders/herbert-hoover.md) |
 | 1964-12 | Receives the Nobel Peace Prize. — [Martin Luther King Jr.](../articles/people-who-shaped-america/martin-luther-king-jr.md) |
+| 1965 | Joins the staff of U.S. Representative John Conyers, where she works until 1988. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1965 | Medicare is created through the Social Security system. — [Social Security Act](../articles/depression-and-world-war/social-security-act.md) |
 | 1965 | The Immigration and Nationality Act ends the national-origins quota system. — [Chinese Exclusion Act](../articles/gilded-age-and-progressive-era/chinese-exclusion-act.md) |
 | 1965 | The Immigration and Nationality Act makes family reunification the main basis for admission, opening the way for large-scale immigration from China, Hong Kong and Taiwan. — [Chinese Americans](../articles/society-and-people/chinese-americans.md) |
@@ -2175,6 +2189,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1978-11-07 | Voters approve a constitutional amendment making English and Hawaiian the state's official languages. — [Hawaii](../articles/states-and-territories/hawaii.md) |
 | 1979 | Attorneys ask the federal court to reopen the Topeka case to test whether segregation's effects remained (Brown III). — [Brown v. Board of Education](../articles/cold-war-and-civil-rights/brown-v-board-of-education.md) |
 | 1979 | In Symm v. United States the Supreme Court summarily affirms a ruling against a Texas registrar's residency questionnaire aimed at college students. — [Twenty-sixth Amendment](../articles/democracy-and-elections/twenty-sixth-amendment.md) |
+| 1979 | Receives the NAACP's Spingarn Medal. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1979 | The Fatback Band releases "King Tim III (Personality Jock)"; about two months later the Sugarhill Gang's "Rapper's Delight" becomes the first hip hop song on the Billboard Hot 100; Kurtis Blow signs with Mercury, the first rapper on a major label. — [Hip hop](../articles/culture-and-arts/hip-hop.md) |
 | 1979 | The Soviet invasion of Afghanistan ends détente and stalls the SALT II treaty. — [Cold War](../articles/cold-war-and-civil-rights/cold-war.md) |
 | 1979-10-01 | The Panama Canal Zone ceases to exist. — [Panama Canal](../articles/foreign-relations-and-military/panama-canal.md) |
@@ -2207,6 +2222,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1986 | The last remaining homestead entries are eliminated. — [The West](../articles/regions-cities-and-landmarks/the-west.md) |
 | 1986-10-07 | Congress designates the rose as the national floral emblem. — [National symbols of the United States](../articles/symbols-and-national-identity/national-symbols-of-the-united-states.md) |
 | 1987 | California v. Cabazon Band of Mission Indians holds that state regulation of on-reservation bingo would infringe tribal government. — [Tribal sovereignty](../articles/native-nations/tribal-sovereignty.md) |
+| 1987 | Co-founds the Rosa and Raymond Parks Institute for Self-Development in Detroit. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1987 | Patricia Nelson Limerick publishes The Legacy of Conquest. — [The West](../articles/regions-cities-and-landmarks/the-west.md) |
 | 1987-12-11 | John Philip Sousa's The Stars and Stripes Forever becomes the national march. — [National symbols of the United States](../articles/symbols-and-national-identity/national-symbols-of-the-united-states.md) |
 | 1988 | Western Union sells off its telecommunications assets to concentrate on money transfers. — [Electric telegraph](../articles/science-and-innovation/telegraph.md) |
@@ -2245,6 +2261,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1995-07 | The National Security Agency begins releasing the Venona decrypts of wartime Soviet intelligence cables. — [McCarthyism](../articles/cold-war-and-civil-rights/mccarthyism.md) |
 | 1995-08-10 | A federal grand jury indicts McVeigh and Terry Nichols on eleven counts, including eight counts of first-degree murder. — [Oklahoma City bombing](../articles/contemporary-america/oklahoma-city-bombing.md) |
 | 1996 | Congress passes the Defense of Marriage Act, defining marriage for federal purposes as between a man and a woman and letting states refuse to recognize other states' same-sex marriages. — [Obergefell v. Hodges](../articles/contemporary-america/obergefell-v-hodges.md) |
+| 1996 | Receives the Presidential Medal of Freedom. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1996-02-19 | The trial is moved to Denver after the court finds a fair trial impossible anywhere in Oklahoma. — [Oklahoma City bombing](../articles/contemporary-america/oklahoma-city-bombing.md) |
 | 1996-04-24 | President Bill Clinton signs the Antiterrorism and Effective Death Penalty Act of 1996. — [Oklahoma City bombing](../articles/contemporary-america/oklahoma-city-bombing.md) |
 | 1997 | Mary Moran meets Bendu Jabati of Sierra Leone, linked by a song Turner recorded in the 1930s. — [Gullah Geechee](../articles/society-and-people/gullah-geechee.md) |
@@ -2261,6 +2278,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1998-07-21 | The National Underground Railroad Network to Freedom Act (Public Law 105-203) creates a National Park Service commemoration program. — [Underground Railroad](../articles/civil-war-and-reconstruction/underground-railroad.md) |
 | 1998-09-08 | The Tenth Circuit Court of Appeals affirms the judgment against McVeigh. — [Oklahoma City bombing](../articles/contemporary-america/oklahoma-city-bombing.md) |
 | 1999 | Al Qaeda leader Usama Bin Ladin approves the airliner plot conceived by Khalid Sheikh Mohammed (late 1998 or early 1999). — [September 11 attacks](../articles/contemporary-america/september-11-attacks.md) |
+| 1999-05-04 | Public Law 106-26 authorizes a Congressional Gold Medal in her honor. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1999-12-31 | The United States transfers the canal to Panama. — [Panama Canal](../articles/foreign-relations-and-military/panama-canal.md) |
 | 2000 | A Save America's Treasures grant funds restoration of the station, including the poems. — [Chinese detention-barracks poetry](../articles/culture-and-arts/chinese-detention-barracks-poetry.md) |
 | 2000 | About 1.9 percent of employed Americans work in agriculture. — [Economic history of the United States](../articles/economy-and-work/economic-history-of-the-united-states.md) |
@@ -2307,6 +2325,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 2005 | The Energy Policy Act extends offshore authority to renewable energy such as wind, wave and ocean-current power. — [Bureau of Ocean Energy Management](../articles/geography-and-environment/bureau-of-ocean-energy-management.md) |
 | 2005-07 | The APOLLO project at Apache Point Observatory, New Mexico, begins ranging with millimetre-level precision. — [Lunar Laser Ranging Experiment](../articles/science-and-innovation/lunar-laser-ranging-experiment.md) |
 | 2005-08-31 | After levee breaches during Hurricane Katrina, at least 80 percent of the city lies under floodwater. — [New Orleans](../articles/regions-cities-and-landmarks/new-orleans.md) |
+| 2005-10-24 | Dies in Detroit at age 92. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 2005-10-26 | NIST issues its final report on the collapse of the Twin Towers. — [September 11 attacks](../articles/contemporary-america/september-11-attacks.md) |
 | 2006 | Congress establishes the Captain John Smith Chesapeake National Historic Trail. — [Chesapeake Bay](../articles/geography-and-environment/chesapeake-bay.md) |
 | 2006 | Congress renews preclearance for 25 years, by votes of 390 to 33 in the House and 98 to 0 in the Senate, without changing the formula. — [Shelby County v. Holder](../articles/democracy-and-elections/shelby-county-v-holder.md) |

@@ -26312,6 +26312,246 @@
   ]
  },
  {
+  "id": "us:rosa-parks",
+  "title": "Rosa Parks",
+  "aliases": [
+   "Rosa Louise McCauley Parks",
+   "Rosa Louise McCauley",
+   "Rosa L. Parks",
+   "Mrs. Rosa Parks"
+  ],
+  "type": "Person",
+  "domain": "people-who-shaped-america",
+  "level": "introductory",
+  "evidenceStatus": "established",
+  "file": "articles/people-who-shaped-america/rosa-parks.md",
+  "created": "2026-12-03",
+  "summary": "A civil rights activist (1913–2005), longtime secretary of the Montgomery NAACP, whose arrest on December 1, 1955, for refusing to give up her bus seat to a white passenger set off the Montgomery bus boycott, and who continued working for civil and human rights in Detroit for the rest of her life.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "us:african-american-history"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:martin-luther-king-jr"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:e-d-nixon"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:fred-gray"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:claudette-colvin"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:browder-v-gayle"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:recy-taylor"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:highlander-folk-school"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:emmett-till"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:john-conyers"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:detroit"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:montgomery"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:alabama"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:jim-crow-laws"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:racial-segregation-in-the-united-states"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:black-power-movement"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:poor-peoples-campaign"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:civil-rights-act-of-1964"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:congressional-gold-medal"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:rosa-parks-tired-seamstress-myth"
+   },
+   {
+    "predicate": "uso:requires",
+    "object": "us:jim-crow-laws"
+   },
+   {
+    "predicate": "uso:participatedIn",
+    "object": "us:montgomery-bus-boycott",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:participatedIn",
+    "object": "us:civil-rights-movement",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:participatedIn",
+    "object": "us:selma-to-montgomery-marches",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:participatedIn",
+    "object": "us:march-on-washington-for-jobs-and-freedom",
+    "source": "s2",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "uso:memberOf",
+    "object": "us:naacp",
+    "source": "s6",
+    "confidence": "high"
+   }
+  ],
+  "start": "1913-02-04",
+  "end": "2005-10-24",
+  "review": [
+   {
+    "question": "Why did Parks argue that she had broken no rule when the driver ordered her to move?",
+    "answer": "She was not in one of the ten front seats permanently reserved for white riders but in the first row behind them; the driver, James Blake, claimed discretion to move the color line back as the bus filled, a point the law left murky."
+   },
+   {
+    "question": "How did her work before December 1955 prepare her for the moment on the bus?",
+    "answer": "She had been secretary of the Montgomery NAACP since 1943, investigated cases such as Recy Taylor's assault in 1944, advised the youth council, defied bus rules before, and attended a desegregation workshop at Highlander in August 1955, so her refusal grew out of more than a decade of organized activism."
+   },
+   {
+    "question": "Why did Parks and her family leave Montgomery for Detroit in 1957?",
+    "answer": "After the boycott she lost her job, Raymond Parks quit his barbering job at Maxwell Air Force Base after base authorities banned any mention of her there, and the family received death threats, so they moved to Detroit, where her brother Sylvester lived."
+   }
+  ],
+  "timeline": [
+   {
+    "date": "1913-02-04",
+    "event": "Born Rosa Louise McCauley in Tuskegee, Alabama, to James McCauley, a carpenter and stonemason, and Leona Edwards, a teacher."
+   },
+   {
+    "date": "1924",
+    "event": "At 11 enrolls in the Montgomery Industrial School for Girls after early schooling in a one-teacher school in Pine Level."
+   },
+   {
+    "date": "1932",
+    "event": "Marries Raymond Parks, a barber and charter member of the Montgomery NAACP branch."
+   },
+   {
+    "date": "1943",
+    "event": "Becomes secretary of the Montgomery NAACP, a post she holds until 1956."
+   },
+   {
+    "date": "1944",
+    "event": "The Montgomery NAACP sends her to investigate the abduction and sexual assault of Recy Taylor."
+   },
+   {
+    "date": "1949",
+    "event": "Becomes adviser to the Montgomery NAACP's youth council."
+   },
+   {
+    "date": "1955-08",
+    "event": "Attends a two-week desegregation workshop at the Highlander Folk School in Monteagle, Tennessee."
+   },
+   {
+    "date": "1955-11-27",
+    "event": "Attends a rally at Dexter Avenue Baptist Church where Dr. T. R. M. Howard speaks about Emmett Till's murder."
+   },
+   {
+    "date": "1955-12-01",
+    "event": "Arrested in Montgomery after refusing a driver's order to give up her seat for a white passenger."
+   },
+   {
+    "date": "1955-12-05",
+    "event": "Black residents of Montgomery begin boycotting the city's buses; Parks is convicted under city law and fined $10, and appeals."
+   },
+   {
+    "date": "1956-02-22",
+    "event": "Arrested and fingerprinted again during the boycott."
+   },
+   {
+    "date": "1957",
+    "event": "Moves to Detroit with her husband and mother after losing her job and receiving death threats."
+   },
+   {
+    "date": "1965",
+    "event": "Joins the staff of U.S. Representative John Conyers, where she works until 1988."
+   },
+   {
+    "date": "1979",
+    "event": "Receives the NAACP's Spingarn Medal."
+   },
+   {
+    "date": "1987",
+    "event": "Co-founds the Rosa and Raymond Parks Institute for Self-Development in Detroit."
+   },
+   {
+    "date": "1996",
+    "event": "Receives the Presidential Medal of Freedom."
+   },
+   {
+    "date": "1999-05-04",
+    "event": "Public Law 106-26 authorizes a Congressional Gold Medal in her honor."
+   },
+   {
+    "date": "2005-10-24",
+    "event": "Dies in Detroit at age 92."
+   }
+  ],
+  "misconception": {
+   "myth": "Rosa Parks was a quiet seamstress who happened to be too tired to move, and she was arrested for sitting in the whites-only section of the bus.",
+   "fact": "Parks had been secretary of the Montgomery NAACP since 1943, had investigated racist violence across Alabama, had defied bus rules before and had trained at the Highlander Folk School months earlier. She was sitting in the first row behind the ten seats reserved for white riders, and she refused to move when the driver extended the white section.",
+   "why": "The image of a tired, accidental heroine is simpler to tell than the story of a seasoned organizer, and it hides both her political commitment and how arbitrarily drivers enforced segregation."
+  },
+  "source_urls": [
+   "https://www.nps.gov/people/rosa-parks.htm",
+   "https://www.nps.gov/articles/000/places-of-rosa-parks.htm",
+   "https://www.archives.gov/education/lessons/rosa-parks",
+   "https://www.congress.gov/106/plaws/publ26/PLAW-106publ26.htm",
+   "https://encyclopediaofalabama.org/article/h-1111",
+   "https://www.loc.gov/exhibitions/rosa-parks-in-her-own-words/about-this-exhibition/early-life-and-activism/",
+   "https://www.loc.gov/item/prn-19-107/rosa-parks-in-her-own-words-a-new-exhibition-offers-intimate-view-of-seminal-figures-life/2019-11-05/",
+   "https://www.thehenryford.org/explore/blog/segregated-travel-and-the-uncommon-courage-of-rosa-parks",
+   "https://www.thehenryford.org/collections/explore/articles/history-icons-the-rosa-parks-bus",
+   "https://www.nps.gov/semo/learn/historyculture/rosa-parks.htm"
+  ]
+ },
+ {
   "id": "us:second-continental-congress",
   "title": "Second Continental Congress",
   "aliases": [
