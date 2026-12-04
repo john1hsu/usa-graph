@@ -42677,6 +42677,104 @@
    "uso:sourceType": "government"
   },
   {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/telephone/s1",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "National Archives, Records of the Patent and Trademark Office (RG 241), via DocsTeach",
+   "dcterms:title": "Drawing for Improvements in Telegraphy (Alexander Graham Bell's telephone patent, March 7, 1876)",
+   "schema:url": {
+    "@id": "https://docsteach.org/document/drawing-for-improvements-in-telegraphy/"
+   },
+   "uso:sourceType": "primary"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/telephone/s2",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Library of Congress Magazine (Josh Levy, Manuscript Division), May/June 2026",
+   "dcterms:title": "Inventing Telephones at the Centennial",
+   "schema:url": {
+    "@id": "https://lcm.loc.gov/issue/may-june-2026/inventing-telephones-at-the-centennial/"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/telephone/s3",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "OpenStax, U.S. History",
+   "dcterms:title": "18.1 Inventors of the Age",
+   "schema:url": {
+    "@id": "https://openstax.org/books/us-history/pages/18-1-inventors-of-the-age"
+   },
+   "uso:sourceType": "textbook"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/telephone/s4",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "U.S. Government Publishing Office (GovInfo)",
+   "dcterms:title": "H. Res. 269, 107th Congress (Engrossed in House): Antonio Meucci",
+   "schema:url": {
+    "@id": "https://www.govinfo.gov/content/pkg/BILLS-107hres269eh/html/BILLS-107hres269eh.htm"
+   },
+   "uso:sourceType": "primary"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/telephone/s5",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Federal Judicial Center (Jake Kobrick)",
+   "dcterms:title": "The Breakup of \"Ma Bell\": United States v. AT&T",
+   "schema:url": {
+    "@id": "https://www.fjc.gov/node/11371686"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/telephone/s6",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "National Center for Health Statistics, CDC (Stephen J. Blumberg and Julian V. Luke), June 2025",
+   "dcterms:title": "Wireless Substitution: Early Release of Estimates from the National Health Interview Survey, July-December 2024",
+   "schema:url": {
+    "@id": "https://stacks.cdc.gov/view/cdc/174608"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/telephone/s7",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Smithsonian Institution",
+   "dcterms:title": "Telephones Through Time: Smithsonian's Historic Collection",
+   "schema:url": {
+    "@id": "https://www.si.edu/spotlight/phones"
+   },
+   "uso:sourceType": "museum"
+  },
+  {
    "@id": "https://github.com/john1hsu/usa-graph/id/source/texas/s1",
    "@type": "uso:Source",
    "dcterms:date": {
@@ -47788,6 +47886,220 @@
    "uso:date": {
     "@type": "xsd:gYear",
     "@value": "1853"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/misconception",
+   "@type": "uso:Misconception",
+   "uso:fact": "Several inventors, including Meucci, Elisha Gray and Thomas Edison, worked on transmitting speech; Bell was the first to patent the telephone (March 7, 1876) and the first to build a business on it. The 2002 House resolution expresses only the \"sense of the House\" that Meucci's work should be acknowledged; it changes no patent, and the government's 1887 suit against Bell's patent ended as moot without deciding who invented the telephone.",
+   "uso:myth": "Alexander Graham Bell invented the telephone alone in a single flash of genius — or, in the opposite version, Congress officially declared Antonio Meucci the telephone's true inventor.",
+   "uso:why": "The tidy story of a lone inventor was shaped in patent litigation that defended a very valuable patent, while the resolution's wording is easy to over-read as an official verdict."
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/review/1",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why did Western Union end up handing Thomas Edison's telephone improvements to the Bell company?",
+   "uso:answer": "Western Union had turned down Bell's invention and then hired Edison to improve the telephone, but fearing a costly patent fight it was likely to lose against Bell's patent, it sold Edison's work to the Bell company.",
+   "uso:questionFor": {
+    "@id": "us:telephone"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/review/2",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "How did the 1982 settlement of United States v. AT&T change the American telephone industry?",
+   "uso:answer": "AT&T agreed to divest its local operating companies in exchange for modifying the 1956 decree so it could enter computing; on January 1, 1984 the local business was split among seven regional \"Baby Bell\" companies.",
+   "uso:questionFor": {
+    "@id": "us:telephone"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/review/3",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why did no court ever decide whether Meucci or Bell was the true inventor?",
+   "uso:answer": "The federal suit to annul Bell's patent, begun in 1887, was still pending when Meucci died in 1889 and when the patent expired in 1893, so it was dropped as moot without a ruling on who invented the telephone.",
+   "uso:questionFor": {
+    "@id": "us:telephone"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/review/4",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "How did the telephone grow out of the telegraph business?",
+   "uso:answer": "Bell, Gray and Edison were all working mainly on higher-capacity telegraphs for an overloaded network when they turned to sending speech, and Bell's 1876 patent was filed as an improvement in telegraphy.",
+   "uso:questionFor": {
+    "@id": "us:telephone"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/1",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "According to a 2002 House resolution, Antonio Meucci demonstrates his voice-transmission device in New York and a description appears in the city's Italian-language press.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1860"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/10",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The federal government moves to annul Bell's patent for fraud and misrepresentation.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1887-01-13"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/11",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Bell's patent expires; the annulment case is later dropped as moot without deciding who invented the telephone.",
+   "uso:date": {
+    "@type": "xsd:gYearMonth",
+    "@value": "1893-01"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/12",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Telephones in use reach about 1.35 million.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1900"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/13",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Justice Department files an antitrust complaint against AT&T over its manufacturing arm, Western Electric.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1949"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/14",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "A consent decree settles the case without divestiture but bars AT&T from most businesses beyond common-carrier communications.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1956"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/15",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Justice Department files a new antitrust suit seeking to separate AT&T from Western Electric and its local operating companies.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1974-11-20"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/16",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "After a settlement agreed in January, the case is dismissed and AT&T commits to divest its local operating companies.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1982-08-24"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/17",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Divestiture takes effect, creating seven regional operating companies, the 'Baby Bells'.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1984-01-01"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/18",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The House of Representatives adopts H. Res. 269 recognizing Meucci's work on the telephone.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "2002-06-11"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/19",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "A federal survey for July–December 2024 finds 78.7 percent of U.S. adults living in households with no landline, only wireless phones.",
+   "uso:date": {
+    "@type": "xsd:gYearMonth",
+    "@value": "2024-12"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/2",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Meucci files his first caveat, a one-year renewable notice of an intended patent.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1871-12-28"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/3",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Living on public assistance, Meucci cannot renew his caveat, and it lapses.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1874"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/4",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Bell's attorney files his patent application for the telephone.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1876-02-14"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/5",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The U.S. Patent Office issues Bell's telephone patent.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1876-03-07"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/6",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Bell calls his assistant Thomas Watson over the experimental line.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1876-03-10"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/7",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Bell demonstrates the telephone at the Centennial Exhibition in Philadelphia, where Elisha Gray and Thomas Edison also exhibit telegraph improvements.",
+   "uso:date": {
+    "@type": "xsd:gYearMonth",
+    "@value": "1876-06"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/8",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Smithsonian installs telephones and electric bells linking workrooms and offices in its Castle building.",
+   "uso:date": {
+    "@type": "xsd:gYearMonth",
+    "@value": "1878-06"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/9",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "About 50,000 telephones are in use in the United States, including one at the White House.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1880"
    }
   },
   {
@@ -77385,6 +77697,170 @@
     },
     {
      "@id": "https://github.com/john1hsu/usa-graph/id/telegraph/timeline/9"
+    }
+   ]
+  },
+  {
+   "@id": "us:telephone",
+   "@type": "uso:Industry",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/telephone/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/telephone/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/telephone/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/telephone/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/telephone/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/telephone/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/telephone/s7"
+    }
+   ],
+   "rdfs:label": "Telephone",
+   "skos:altLabel": [
+    "Bell telephone",
+    "Invention of the telephone",
+    "Telephone industry",
+    "Telephony"
+   ],
+   "skos:broader": {
+    "@id": "us:economic-history-of-the-united-states"
+   },
+   "skos:definition": "The device for sending speech over wires as electric current, patented by Alexander Graham Bell on March 7, 1876 after work by several rival inventors, and the American industry built on it, dominated for a century by the Bell System until its court-ordered breakup took effect on January 1, 1984.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/scheme/science-and-innovation"
+   },
+   "skos:prefLabel": "Telephone",
+   "skos:related": [
+    {
+     "@id": "us:antonio-meucci"
+    },
+    {
+     "@id": "us:centennial-exhibition"
+    },
+    {
+     "@id": "us:elisha-gray"
+    },
+    {
+     "@id": "us:gilded-age"
+    },
+    {
+     "@id": "us:joseph-henry"
+    },
+    {
+     "@id": "us:smithsonian-institution"
+    },
+    {
+     "@id": "us:telegraph"
+    },
+    {
+     "@id": "us:thomas-edison"
+    },
+    {
+     "@id": "us:western-union"
+    }
+   ],
+   "uso:affected": {
+    "@id": "us:western-union"
+   },
+   "uso:domain": "science-and-innovation",
+   "uso:evidenceStatus": "interpretive",
+   "uso:file": "articles/science-and-innovation/telephone.md",
+   "uso:influencedBy": {
+    "@id": "us:telegraph"
+   },
+   "uso:introducedBy": {
+    "@id": "us:alexander-graham-bell"
+   },
+   "uso:introducedIn": {
+    "@id": "us:bell-telephone-patent"
+   },
+   "uso:ledTo": [
+    {
+     "@id": "us:american-telephone-and-telegraph-company"
+    },
+    {
+     "@id": "us:breakup-of-the-bell-system"
+    }
+   ],
+   "uso:level": "introductory",
+   "uso:misconception": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/telephone/misconception"
+   },
+   "uso:requires": {
+    "@id": "us:telegraph"
+   },
+   "uso:timelineEntry": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/12"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/13"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/14"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/15"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/16"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/17"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/18"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/19"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/9"
     }
    ]
   },

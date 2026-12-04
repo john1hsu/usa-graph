@@ -20,11 +20,11 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:compromise-of-1850` | 7.56 | Document | `us:california`, `us:california-gold-rush`, `us:fugitive-slave-act-of-1850`, `us:kansas-nebraska-act`, `us:mexican-american-war`, `us:missouri-compromise` |
 | `us:new-york` | 7.56 | Place | `us:abner-doubleday-baseball-myth`, `us:federalist-papers`, `us:haudenosaunee`, `us:new-york-city`, `us:sojourner-truth`, `us:susan-b-anthony` |
 | `us:flag-of-the-united-states` | 7.55 | - | `us:betsy-ross-flag-myth`, `us:e-pluribus-unum`, `us:great-seal-of-the-united-states`, `us:national-symbols-of-the-united-states`, `us:pledge-of-allegiance`, `us:star-spangled-banner` |
-| `us:federal-government-of-the-united-states` | 7.09 | - | `us:department-of-homeland-security`, `us:electoral-college`, `us:presidency-of-the-united-states`, `us:supreme-court-of-the-united-states`, `us:united-states-congress` |
 | `us:washington-dc` | 7.09 | Place | `us:chesapeake-bay`, `us:philadelphia`, `us:supreme-court-of-the-united-states`, `us:telegraph`, `us:united-states`, `us:united-states-congress`, `us:war-of-1812` |
+| `us:federal-government-of-the-united-states` | 7.09 | - | `us:department-of-homeland-security`, `us:electoral-college`, `us:presidency-of-the-united-states`, `us:supreme-court-of-the-united-states`, `us:united-states-congress` |
 | `us:world-war-i` | 7.08 | - | `us:great-migration`, `us:herbert-hoover`, `us:hollywood`, `us:huffman-prairie`, `us:native-americans`, `us:progressive-era` |
-| `us:tenth-amendment` | 7.07 | - | `us:articles-of-confederation`, `us:bill-of-rights`, `us:federalism`, `us:mcculloch-v-maryland`, `us:shelby-county-v-holder` |
 | `us:history-of-the-united-states` | 7.07 | - | `us:cold-war`, `us:economic-history-of-the-united-states`, `us:gilded-age`, `us:immigration-to-the-united-states`, `us:mccarthyism`, `us:progressive-era`, `us:reconstruction-era` |
+| `us:tenth-amendment` | 7.07 | - | `us:articles-of-confederation`, `us:bill-of-rights`, `us:federalism`, `us:mcculloch-v-maryland`, `us:shelby-county-v-holder` |
 | `us:worcester-v-georgia` | 7.07 | - | `us:andrew-jackson`, `us:cherokee-nation-v-georgia`, `us:indian-removal-act`, `us:john-marshall`, `us:tribal-sovereignty` |
 | `us:early-republic` | 7.06 | Era | `us:lewis-and-clark-expedition`, `us:louisiana-purchase`, `us:marbury-v-madison`, `us:monroe-doctrine`, `us:war-of-1812`, `us:xyz-affair` |
 | `us:emancipation-proclamation` | 6.60 | - | `us:abolitionism`, `us:abraham-lincoln`, `us:american-civil-war`, `us:slavery-in-the-united-states`, `us:thirteenth-amendment` |
@@ -33,6 +33,7 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:federal-reserve-system` | 6.56 | - | `us:economic-history-of-the-united-states`, `us:great-depression`, `us:great-recession`, `us:progressive-era`, `us:stock-market-crash-of-1929` |
 | `us:los-angeles` | 6.55 | Place | `us:california`, `us:great-migration`, `us:hollywood`, `us:hoover-dam` |
 | `us:dwight-d-eisenhower` | 6.55 | - | `us:alaska`, `us:desegregation-of-little-rock-central-high-school`, `us:nato`, `us:pledge-of-allegiance`, `us:twenty-sixth-amendment`, `us:world-war-ii-and-the-united-states` |
+| `us:smithsonian-institution` | 6.54 | - | `us:apollo-11`, `us:lunar-laser-ranging-experiment`, `us:star-spangled-banner`, `us:telegraph`, `us:telephone`, `us:wright-brothers-first-flight` |
 | `us:united-states-colored-troops` | 6.07 | - | `us:african-americans`, `us:american-civil-war`, `us:frederick-douglass`, `us:harriet-tubman`, `us:siege-of-vicksburg`, `us:sojourner-truth` |
 | `us:republican-party` | 6.06 | - | `us:abolitionism`, `us:abraham-lincoln`, `us:dred-scott-v-sandford`, `us:herbert-hoover`, `us:kansas-nebraska-act`, `us:theodore-roosevelt` |
 | `us:treaty-of-alliance-1778` | 6.06 | - | `us:american-revolutionary-war`, `us:battle-of-the-capes`, `us:declaration-of-independence`, `us:second-continental-congress`, `us:treaty-of-paris-1783`, `us:xyz-affair` |
@@ -41,7 +42,6 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:maryland` | 6.05 | Place | `us:chesapeake-bay`, `us:harriet-tubman`, `us:mcculloch-v-maryland`, `us:pennsylvania`, `us:star-spangled-banner` |
 | `us:indian-reorganization-act` | 5.57 | - | `us:dawes-act`, `us:great-depression`, `us:native-americans`, `us:new-deal` |
 | `us:transcontinental-railroad` | 5.55 | - | `us:california-gold-rush`, `us:chinese-americans`, `us:kansas-nebraska-act`, `us:the-west`, `us:wyoming` |
-| `us:smithsonian-institution` | 5.53 | - | `us:apollo-11`, `us:lunar-laser-ranging-experiment`, `us:star-spangled-banner`, `us:telegraph`, `us:wright-brothers-first-flight` |
 | `us:founding-documents-of-the-united-states` | 5.08 | - | `us:articles-of-confederation`, `us:declaration-of-independence`, `us:federalist-papers`, `us:treaty-of-paris-1783`, `us:united-states-constitution` |
 | `us:ratification-of-the-constitution` | 5.07 | - | `us:constitutional-convention`, `us:federalist-papers`, `us:united-states-constitution` |
 | `us:indian-citizenship-act-of-1924` | 5.07 | - | `us:census-and-apportionment`, `us:dawes-act`, `us:fourteenth-amendment`, `us:native-americans`, `us:womens-suffrage-movement` |
@@ -76,16 +76,16 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:american-equal-rights-association` | 4.04 | - | `us:fifteenth-amendment`, `us:frederick-douglass`, `us:susan-b-anthony`, `us:womens-suffrage-movement` |
 | `us:quakers` | 4.04 | - | `us:abolitionism`, `us:pennsylvania`, `us:philadelphia`, `us:underground-railroad` |
 | `us:historically-black-colleges-and-universities` | 4.04 | - | `us:african-americans`, `us:freedmens-bureau`, `us:morrill-land-grant-college-act`, `us:servicemens-readjustment-act-of-1944` |
-| `us:selma-to-montgomery-marches` | 4.04 | - | `us:civil-rights-movement`, `us:martin-luther-king-jr`, `us:rosa-parks`, `us:voting-rights-act-of-1965` |
 | `us:homestead-strike` | 4.04 | - | `us:gilded-age`, `us:labor-movement`, `us:lattimer-massacre`, `us:pennsylvania` |
+| `us:selma-to-montgomery-marches` | 4.04 | - | `us:civil-rights-movement`, `us:martin-luther-king-jr`, `us:rosa-parks`, `us:voting-rights-act-of-1965` |
 | `us:election-of-1800` | 4.04 | - | `us:electoral-college`, `us:house-of-representatives`, `us:marbury-v-madison`, `us:thomas-jefferson` |
 | `us:united-states-secretary-of-state` | 4.04 | Office | `us:great-seal-of-the-united-states`, `us:james-madison`, `us:john-marshall`, `us:thomas-jefferson` |
 | `us:fifth-amendment` | 4.04 | Document | `us:bill-of-rights`, `us:dred-scott-v-sandford`, `us:due-process`, `us:mccarthyism` |
 | `us:american-colonization-society` | 4.04 | - | `us:abolitionism`, `us:james-madison`, `us:john-marshall`, `us:star-spangled-banner` |
 | `us:lenape` | 4.04 | - | `us:new-york-city`, `us:pennsylvania`, `us:philadelphia` |
+| `us:railroads-in-the-united-states` | 4.04 | - | `us:great-railroad-strike-of-1877`, `us:panic-of-1873`, `us:telegraph` |
 | `us:sectionalism` | 4.04 | - | `us:dred-scott-v-sandford`, `us:fugitive-slave-act-of-1850`, `us:kansas-nebraska-act`, `us:missouri-compromise` |
 | `us:james-monroe` | 4.04 | Person | `us:louisiana-purchase`, `us:missouri-compromise`, `us:monroe-doctrine` |
-| `us:railroads-in-the-united-states` | 4.04 | - | `us:great-railroad-strike-of-1877`, `us:panic-of-1873`, `us:telegraph` |
 | `us:william-penn` | 4.04 | Person | `us:liberty-bell`, `us:pennsylvania`, `us:philadelphia` |
 | `us:march-on-washington-for-jobs-and-freedom` | 4.04 | - | `us:civil-rights-movement`, `us:martin-luther-king-jr`, `us:rosa-parks`, `us:w-e-b-du-bois` |
 | `us:second-bank-of-the-united-states` | 4.03 | - | `us:andrew-jackson`, `us:james-madison`, `us:mcculloch-v-maryland` |
@@ -124,8 +124,8 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:wars-of-the-united-states` | 3.04 | - | `us:american-civil-war`, `us:american-revolutionary-war`, `us:war-of-1812` |
 | `us:thurgood-marshall` | 3.04 | - | `us:brown-v-board-of-education`, `us:detroit-race-riot-of-1943`, `us:supreme-court-of-the-united-states` |
 | `us:vice-presidency-of-the-united-states` | 3.04 | Office | `us:electoral-college`, `us:presidency-of-the-united-states`, `us:thomas-jefferson` |
-| `us:enforcement-acts` | 3.03 | - | `us:fifteenth-amendment`, `us:reconstruction-era`, `us:susan-b-anthony` |
 | `us:national-labor-relations-act` | 3.03 | - | `us:labor-movement`, `us:new-deal`, `us:social-security-act` |
+| `us:enforcement-acts` | 3.03 | - | `us:fifteenth-amendment`, `us:reconstruction-era`, `us:susan-b-anthony` |
 | `us:treaty-of-fort-stanwix-1784` | 3.03 | - | `us:articles-of-confederation`, `us:haudenosaunee`, `us:treaty-of-paris-1783` |
 | `us:massive-resistance` | 3.03 | - | `us:brown-v-board-of-education`, `us:desegregation-of-little-rock-central-high-school` |
 | `us:bonus-army` | 3.03 | - | `us:great-depression`, `us:herbert-hoover`, `us:servicemens-readjustment-act-of-1944` |
@@ -135,17 +135,17 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:pennsylvania-gradual-abolition-act` | 3.03 | - | `us:abolitionism`, `us:pennsylvania`, `us:philadelphia` |
 | `us:great-mississippi-flood-of-1927` | 3.03 | - | `us:herbert-hoover`, `us:mississippi-river` |
 | `us:sharecropping` | 3.03 | - | `us:freedmens-bureau`, `us:great-migration`, `us:reconstruction-era` |
-| `us:northwest-ordinance` | 3.03 | - | `us:articles-of-confederation`, `us:detroit`, `us:morrill-land-grant-college-act` |
 | `us:rock-springs-massacre` | 3.03 | - | `us:chinese-americans`, `us:labor-movement`, `us:wyoming` |
+| `us:northwest-ordinance` | 3.03 | - | `us:articles-of-confederation`, `us:detroit`, `us:morrill-land-grant-college-act` |
 | `us:pittsburgh` | 3.03 | Place | `us:great-migration`, `us:great-railroad-strike-of-1877`, `us:pennsylvania` |
 | `us:magnuson-act` | 3.03 | - | `us:angel-island-immigration-station`, `us:chinese-americans`, `us:chinese-exclusion-act` |
 | `us:lincoln-douglas-debates` | 3.03 | - | `us:dred-scott-v-sandford`, `us:kansas-nebraska-act` |
 | `us:federal-indian-law` | 3.03 | - | `us:cherokee-nation-v-georgia`, `us:dawes-act`, `us:tribal-sovereignty` |
 | `us:nullification-crisis` | 3.03 | - | `us:andrew-jackson`, `us:federalism`, `us:james-madison` |
-| `us:ella-baker` | 3.03 | - | `us:civil-rights-movement`, `us:greensboro-sit-ins`, `us:martin-luther-king-jr` |
-| `us:indian-territory` | 3.03 | - | `us:dawes-act`, `us:great-plains`, `us:indian-removal-act` |
-| `us:black-power-movement` | 3.03 | - | `us:civil-rights-movement`, `us:hip-hop`, `us:rosa-parks` |
 | `us:roger-b-taney` | 3.03 | Person | `us:dred-scott-v-sandford`, `us:telegraph` |
+| `us:indian-territory` | 3.03 | - | `us:dawes-act`, `us:great-plains`, `us:indian-removal-act` |
+| `us:ella-baker` | 3.03 | - | `us:civil-rights-movement`, `us:greensboro-sit-ins`, `us:martin-luther-king-jr` |
+| `us:black-power-movement` | 3.03 | - | `us:civil-rights-movement`, `us:hip-hop`, `us:rosa-parks` |
 | `us:californios` | 3.03 | - | `us:california`, `us:california-gold-rush`, `us:mexican-american-war` |
 | `us:delaware-river` | 3.03 | Place | `us:pennsylvania`, `us:philadelphia` |
 | `us:lochner-v-new-york` | 3.03 | - | `us:due-process`, `us:west-coast-hotel-co-v-parrish` |
@@ -182,12 +182,13 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:miraflores-locks` | 3.02 | Place | `us:gatun-locks`, `us:third-locks-project` |
 | `us:panama-canal-expansion` | 3.02 | - | `us:gatun-locks`, `us:third-locks-project` |
 | `us:baker-v-carr` | 3.02 | - | `us:reynolds-v-sims` |
+| `us:western-union` | 3.02 | - | `us:telegraph`, `us:telephone` |
 | `us:bureau-of-indian-affairs` | 2.53 | - | `us:native-americans`, `us:tribal-sovereignty` |
 | `us:eleanor-roosevelt` | 2.53 | - | `us:franklin-d-roosevelt`, `us:new-deal` |
 | `us:gettysburg-address` | 2.53 | - | `us:abraham-lincoln`, `us:american-civil-war` |
 | `us:independence-day` | 2.52 | - | `us:declaration-of-independence`, `us:siege-of-vicksburg` |
-| `us:cesar-chavez` | 2.52 | - | `us:california`, `us:labor-movement` |
 | `us:industrial-revolution-in-the-united-states` | 2.52 | - | `us:economic-history-of-the-united-states`, `us:labor-movement` |
+| `us:cesar-chavez` | 2.52 | - | `us:california`, `us:labor-movement` |
 | `us:harlem-renaissance` | 2.52 | - | `us:great-migration`, `us:new-york-city` |
 | `us:2020-united-states-census` | 2.52 | - | `us:census-and-apportionment`, `us:chinese-americans` |
 | `us:erie-canal` | 2.52 | - | `us:chicago`, `us:new-york-city` |
@@ -205,6 +206,7 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:iraq-war` | 2.52 | - | `us:september-11-attacks`, `us:war-in-afghanistan` |
 | `us:john-f-kennedy` | 2.51 | - | `us:apollo-11` |
 | `us:nasa` | 2.51 | - | `us:apollo-11`, `us:lunar-laser-ranging-experiment` |
+| `us:thomas-edison` | 2.51 | - | `us:hollywood`, `us:telephone` |
 | `us:baseball` | 2.51 | - | `us:abner-doubleday-baseball-myth` |
 | `us:land-grant-universities` | 2.51 | - | `us:morrill-land-grant-college-act` |
 | `us:act-prohibiting-importation-of-slaves` | 2.04 | - | `us:slavery-in-the-united-states`, `us:thomas-jefferson` |
@@ -228,9 +230,9 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:john-hancock` | 2.03 | Person | `us:declaration-of-independence`, `us:second-continental-congress` |
 | `us:lee-resolution` | 2.03 | - | `us:declaration-of-independence`, `us:second-continental-congress` |
 | `us:lost-cause` | 2.03 | - | `us:american-civil-war`, `us:siege-of-vicksburg` |
+| `us:populist-movement` | 2.03 | - | `us:gilded-age` |
 | `us:confederate-states-of-america` | 2.03 | - | `us:american-civil-war`, `us:texas` |
 | `us:democratic-party` | 2.02 | - | `us:andrew-jackson`, `us:franklin-d-roosevelt` |
-| `us:populist-movement` | 2.02 | - | `us:gilded-age` |
 | `us:virginia-plan` | 2.02 | - | `us:constitutional-convention`, `us:james-madison` |
 | `us:battle-of-fort-sumter` | 2.02 | - | `us:abner-doubleday-baseball-myth`, `us:american-civil-war` |
 | `us:442nd-regimental-combat-team` | 2.02 | - | `us:japanese-american-incarceration`, `us:world-war-ii-and-the-united-states` |
@@ -280,8 +282,8 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:mid-atlantic` | 2.02 | - | `us:new-york-city`, `us:philadelphia` |
 | `us:john-ross` | 2.02 | - | `us:cherokee-nation-v-georgia`, `us:indian-removal-act` |
 | `us:treaty-of-new-echota` | 2.02 | - | `us:cherokee-nation-v-georgia`, `us:indian-removal-act` |
-| `us:chicago-race-riot-of-1919` | 2.02 | - | `us:chicago`, `us:great-migration` |
 | `us:memphis-sanitation-strike` | 2.02 | - | `us:labor-movement`, `us:martin-luther-king-jr` |
+| `us:chicago-race-riot-of-1919` | 2.02 | - | `us:chicago`, `us:great-migration` |
 | `us:underground-railroad-quilt-code-myth` | 2.02 | - | `us:harriet-tubman`, `us:underground-railroad` |
 | `us:act-for-the-government-and-protection-of-indians` | 2.02 | - | `us:california`, `us:california-gold-rush` |
 | `us:history-of-california` | 2.02 | - | `us:california`, `us:california-gold-rush` |
@@ -304,8 +306,8 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:chickasaw-nation` | 2.02 | - | `us:chunkey`, `us:indian-removal-act` |
 | `us:berlin-airlift` | 2.02 | - | `us:cold-war`, `us:nato` |
 | `us:osage-nation` | 2.02 | - | `us:cahokia`, `us:great-plains` |
-| `us:aaron-sargent` | 2.02 | Person | `us:minor-v-happersett`, `us:nineteenth-amendment` |
 | `us:freedmans-savings-and-trust-company` | 2.02 | - | `us:freedmens-bureau`, `us:panic-of-1873` |
+| `us:aaron-sargent` | 2.02 | Person | `us:minor-v-happersett`, `us:nineteenth-amendment` |
 | `us:congo-square` | 2.02 | - | `us:jazz`, `us:new-orleans` |
 | `us:storyville` | 2.02 | - | `us:jazz`, `us:new-orleans` |
 | `us:the-grapes-of-wrath` | 2.02 | - | `us:dust-bowl`, `us:okies` |
@@ -321,12 +323,12 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:american-bison` | 2.02 | - | `us:great-plains`, `us:national-symbols-of-the-united-states` |
 | `us:anthracite-coal-strike-of-1902` | 2.02 | - | `us:lattimer-massacre`, `us:theodore-roosevelt` |
 | `us:federal-trust-responsibility` | 2.02 | - | `us:cherokee-nation-v-georgia`, `us:dawes-act` |
-| `us:united-states-occupation-of-haiti` | 2.02 | - | `us:good-neighbor-policy`, `us:roosevelt-corollary` |
 | `us:necessary-and-proper-clause` | 2.02 | - | `us:mcculloch-v-maryland` |
+| `us:united-states-occupation-of-haiti` | 2.02 | - | `us:good-neighbor-policy`, `us:roosevelt-corollary` |
 | `us:meriwether-lewis` | 2.02 | Person | `us:lewis-and-clark-expedition` |
 | `us:william-clark` | 2.02 | Person | `us:lewis-and-clark-expedition` |
-| `us:marshall-trilogy` | 2.02 | - | `us:cherokee-nation-v-georgia`, `us:john-marshall` |
 | `us:jacksons-bank-veto-message` | 2.02 | - | `us:andrew-jackson`, `us:mcculloch-v-maryland` |
+| `us:marshall-trilogy` | 2.02 | - | `us:cherokee-nation-v-georgia`, `us:john-marshall` |
 | `us:transportation-security-administration` | 2.02 | - | `us:department-of-homeland-security`, `us:september-11-attacks` |
 | `us:usa-patriot-act` | 2.02 | - | `us:department-of-homeland-security`, `us:september-11-attacks` |
 | `us:tecumseh` | 2.02 | Person | `us:war-of-1812` |
@@ -343,6 +345,7 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:detroit-river` | 2.02 | Place | `us:detroit` |
 | `us:united-states-v-anthony` | 2.02 | - | `us:minor-v-happersett`, `us:susan-b-anthony` |
 | `us:republic-of-texas` | 2.02 | - | `us:manifest-destiny`, `us:texas` |
+| `us:centennial-exhibition` | 2.02 | - | `us:philadelphia`, `us:telephone` |
 | `us:labor-law-in-the-united-states` | 2.02 | - | `us:minimum-wage`, `us:triangle-shirtwaist-factory-fire` |
 | `us:great-surveys-of-the-west` | 2.02 | - | `us:hayden-geological-survey-of-1871`, `us:lewis-and-clark-expedition` |
 | `us:al-qaeda` | 2.02 | - | `us:september-11-attacks`, `us:war-in-afghanistan` |
@@ -367,8 +370,8 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:octave-chanute` | 2.01 | - | `us:huffman-prairie`, `us:wright-brothers-first-flight` |
 | `us:coleman-young` | 2.01 | - | `us:detroit`, `us:detroit-race-riot-of-1943` |
 | `us:detroit-uprising-of-1967` | 2.01 | - | `us:detroit`, `us:detroit-race-riot-of-1943` |
-| `us:national-air-and-space-museum` | 2.01 | - | `us:apollo-11`, `us:wright-brothers-first-flight` |
 | `us:higher-education-in-the-united-states` | 2.01 | - | `us:morrill-land-grant-college-act`, `us:servicemens-readjustment-act-of-1944` |
+| `us:national-air-and-space-museum` | 2.01 | - | `us:apollo-11`, `us:wright-brothers-first-flight` |
 | `us:pierre-eugene-du-simitiere` | 2.01 | Person | `us:e-pluribus-unum`, `us:great-seal-of-the-united-states` |
 | `us:federalist-party` | 2.01 | - | `us:war-of-1812`, `us:xyz-affair` |
 | `us:virginia-general-assembly` | 2.01 | - | `us:jamestown`, `us:lawes-divine-morall-and-martiall` |
@@ -395,6 +398,7 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:outer-continental-shelf-lands-act` | 2.01 | - | `us:bureau-of-ocean-energy-management` |
 | `us:gray-v-sanders` | 2.01 | - | `us:reynolds-v-sims` |
 | `us:special-field-order-no-15` | 2.01 | - | `us:freedmens-bureau`, `us:gullah-geechee` |
+| `us:joseph-henry` | 2.01 | - | `us:telegraph`, `us:telephone` |
 | `us:oregon-v-mitchell` | 2.01 | - | `us:twenty-sixth-amendment` |
 | `us:health-care-in-the-united-states` | 2.01 | - | `us:affordable-care-act`, `us:covid-19-pandemic-in-the-united-states` |
 | `us:oregon` | 2.01 | - | `us:1964-alaska-earthquake` |
@@ -410,8 +414,8 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:washington-cherry-tree-myth` | 1.51 | - | `us:george-washington` |
 | `us:d-day` | 1.51 | - | `us:world-war-ii-and-the-united-states` |
 | `us:manhattan-project` | 1.51 | - | `us:world-war-ii-and-the-united-states` |
-| `us:second-great-awakening` | 1.51 | - | `us:abolitionism` |
 | `us:mark-twain` | 1.51 | Person | `us:gilded-age` |
+| `us:second-great-awakening` | 1.51 | - | `us:abolitionism` |
 | `us:roaring-twenties` | 1.51 | - | `us:progressive-era` |
 | `us:fourth-amendment` | 1.51 | - | `us:bill-of-rights` |
 | `us:second-amendment` | 1.51 | - | `us:bill-of-rights` |
@@ -420,8 +424,8 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:uncle-sam` | 1.51 | - | `us:national-symbols-of-the-united-states` |
 | `us:grand-canyon` | 1.51 | - | `us:colorado-river` |
 | `us:native-hawaiians` | 1.51 | - | `us:hawaii` |
-| `us:treaty-of-fort-laramie-1868` | 1.51 | - | `us:wyoming` |
 | `us:suburbanization` | 1.51 | - | `us:servicemens-readjustment-act-of-1944` |
+| `us:treaty-of-fort-laramie-1868` | 1.51 | - | `us:wyoming` |
 | `us:the-south` | 1.51 | - | `us:new-orleans` |
 | `us:lakota` | 1.51 | - | `us:great-plains` |
 | `us:american-exceptionalism` | 1.51 | - | `us:manifest-destiny` |
@@ -431,8 +435,6 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:ohio` | 1.51 | Place | `us:huffman-prairie` |
 | `us:first-thanksgiving-myth` | 1.51 | - | `us:thanksgiving` |
 | `us:plymouth-colony` | 1.51 | - | `us:thanksgiving` |
-| `us:telephone` | 1.51 | - | `us:telegraph` |
-| `us:thomas-edison` | 1.51 | - | `us:hollywood` |
 | `us:indentured-servitude` | 1.03 | - | `us:slavery-in-the-united-states` |
 | `us:slavery-in-the-americas` | 1.03 | - | `us:slavery-in-the-united-states` |
 | `us:transatlantic-slave-trade` | 1.03 | - | `us:slavery-in-the-united-states` |
@@ -495,6 +497,8 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:united-states-v-reese` | 1.01 | - | `us:fifteenth-amendment` |
 | `us:mcgirt-v-oklahoma` | 1.01 | - | `us:tribal-sovereignty` |
 | `us:public-law-280` | 1.01 | - | `us:tribal-sovereignty` |
+| `us:pendleton-civil-service-reform-act` | 1.01 | - | `us:gilded-age` |
+| `us:the-gilded-age-a-tale-of-today` | 1.01 | - | `us:gilded-age` |
 | `us:american-anti-slavery-society` | 1.01 | - | `us:abolitionism` |
 | `us:antebellum-reform-movements` | 1.01 | - | `us:abolitionism` |
 | `us:david-walker` | 1.01 | - | `us:abolitionism` |
@@ -503,8 +507,6 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:assassination-of-abraham-lincoln` | 1.01 | - | `us:abraham-lincoln` |
 | `us:black-hawk-war` | 1.01 | - | `us:abraham-lincoln` |
 | `us:us-dakota-war-of-1862` | 1.01 | - | `us:abraham-lincoln` |
-| `us:pendleton-civil-service-reform-act` | 1.01 | - | `us:gilded-age` |
-| `us:the-gilded-age-a-tale-of-today` | 1.01 | - | `us:gilded-age` |
 | `us:battle-of-saratoga` | 1.01 | - | `us:american-revolutionary-war` |
 | `us:battles-of-lexington-and-concord` | 1.01 | - | `us:american-revolutionary-war` |
 | `us:henry-billings-brown` | 1.01 | Person | `us:plessy-v-ferguson` |
@@ -555,14 +557,14 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:dred-scott` | 1.01 | - | `us:dred-scott-v-sandford` |
 | `us:freedom-suits` | 1.01 | - | `us:dred-scott-v-sandford` |
 | `us:harriet-robinson-scott` | 1.01 | - | `us:dred-scott-v-sandford` |
-| `us:states-rights` | 1.01 | - | `us:federalism` |
-| `us:supremacy-clause` | 1.01 | - | `us:federalism` |
-| `us:united-states-v-lopez` | 1.01 | - | `us:federalism` |
 | `us:burlingame-treaty` | 1.01 | - | `us:chinese-exclusion-act` |
 | `us:chae-chan-ping-v-united-states` | 1.01 | - | `us:chinese-exclusion-act` |
 | `us:chester-a-arthur` | 1.01 | Person | `us:chinese-exclusion-act` |
 | `us:geary-act` | 1.01 | - | `us:chinese-exclusion-act` |
 | `us:scott-act` | 1.01 | - | `us:chinese-exclusion-act` |
+| `us:states-rights` | 1.01 | - | `us:federalism` |
+| `us:supremacy-clause` | 1.01 | - | `us:federalism` |
+| `us:united-states-v-lopez` | 1.01 | - | `us:federalism` |
 | `us:pinckneys-treaty` | 1.01 | - | `us:mississippi-river` |
 | `us:henry-box-brown` | 1.01 | - | `us:underground-railroad` |
 | `us:national-underground-railroad-network-to-freedom` | 1.01 | - | `us:underground-railroad` |
@@ -572,6 +574,9 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:paul-jennings` | 1.01 | - | `us:james-madison` |
 | `us:virginia-and-kentucky-resolutions` | 1.01 | - | `us:james-madison` |
 | `us:three-fifths-compromise` | 1.01 | - | `us:federalist-papers` |
+| `us:coinage-act-of-1873` | 1.01 | - | `us:panic-of-1873` |
+| `us:jay-cooke-and-company` | 1.01 | - | `us:panic-of-1873` |
+| `us:northern-pacific-railway` | 1.01 | - | `us:panic-of-1873` |
 | `us:african-burial-ground-national-monument` | 1.01 | - | `us:new-york-city` |
 | `us:black-loyalists` | 1.01 | - | `us:new-york-city` |
 | `us:dutch-west-india-company` | 1.01 | - | `us:new-york-city` |
@@ -596,9 +601,6 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:society-of-the-cincinnati` | 1.01 | - | `us:benjamin-franklin` |
 | `us:united-states-minister-to-france` | 1.01 | Office | `us:benjamin-franklin` |
 | `us:university-of-pennsylvania` | 1.01 | - | `us:benjamin-franklin` |
-| `us:coinage-act-of-1873` | 1.01 | - | `us:panic-of-1873` |
-| `us:jay-cooke-and-company` | 1.01 | - | `us:panic-of-1873` |
-| `us:northern-pacific-railway` | 1.01 | - | `us:panic-of-1873` |
 | `us:society-of-american-indians` | 1.01 | - | `us:progressive-era` |
 | `us:american-frontier` | 1.01 | - | `us:the-west` |
 | `us:frontier-thesis` | 1.01 | - | `us:the-west` |
@@ -699,7 +701,6 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:james-w-marshall` | 1.01 | - | `us:california-gold-rush` |
 | `us:john-sutter` | 1.01 | - | `us:california-gold-rush` |
 | `us:nisenan` | 1.01 | - | `us:california-gold-rush` |
-| `us:centennial-exhibition` | 1.01 | - | `us:philadelphia` |
 | `us:free-african-society` | 1.01 | - | `us:philadelphia` |
 | `us:move-bombing` | 1.01 | - | `us:philadelphia` |
 | `us:richard-allen` | 1.01 | - | `us:philadelphia` |
@@ -796,6 +797,10 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:combahee-river-raid` | 1.01 | - | `us:harriet-tubman` |
 | `us:harriet-tubman-national-historical-park` | 1.01 | - | `us:harriet-tubman` |
 | `us:harriet-tubman-underground-railroad-national-historical-park` | 1.01 | - | `us:harriet-tubman` |
+| `us:harry-colmery` | 1.01 | - | `us:servicemens-readjustment-act-of-1944` |
+| `us:john-e-rankin` | 1.01 | - | `us:servicemens-readjustment-act-of-1944` |
+| `us:veterans-administration` | 1.01 | - | `us:servicemens-readjustment-act-of-1944` |
+| `us:veterans-benefits-in-the-united-states` | 1.01 | - | `us:servicemens-readjustment-act-of-1944` |
 | `us:eastern-shoshone-tribe` | 1.01 | - | `us:wyoming` |
 | `us:esther-hobart-morris` | 1.01 | - | `us:wyoming` |
 | `us:heart-mountain-relocation-center` | 1.01 | - | `us:wyoming` |
@@ -803,10 +808,6 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:northern-arapaho-tribe` | 1.01 | - | `us:wyoming` |
 | `us:wind-river-reservation` | 1.01 | - | `us:wyoming` |
 | `us:wyoming-statehood-act` | 1.01 | Document | `us:wyoming` |
-| `us:harry-colmery` | 1.01 | - | `us:servicemens-readjustment-act-of-1944` |
-| `us:john-e-rankin` | 1.01 | - | `us:servicemens-readjustment-act-of-1944` |
-| `us:veterans-administration` | 1.01 | - | `us:servicemens-readjustment-act-of-1944` |
-| `us:veterans-benefits-in-the-united-states` | 1.01 | - | `us:servicemens-readjustment-act-of-1944` |
 | `us:chief-justice-of-the-united-states` | 1.01 | Office | `us:john-marshall` |
 | `us:dartmouth-college-v-woodward` | 1.01 | - | `us:john-marshall` |
 | `us:gibbons-v-ogden` | 1.01 | - | `us:john-marshall` |
@@ -829,15 +830,15 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:jo-ann-robinson` | 1.01 | - | `us:montgomery-bus-boycott` |
 | `us:montgomery-improvement-association` | 1.01 | - | `us:montgomery-bus-boycott` |
 | `us:womens-political-council` | 1.01 | - | `us:montgomery-bus-boycott` |
+| `us:daniel-webster` | 1.01 | - | `us:mcculloch-v-maryland` |
+| `us:osborn-v-bank-of-the-united-states` | 1.01 | - | `us:mcculloch-v-maryland` |
+| `us:spencer-roane` | 1.01 | - | `us:mcculloch-v-maryland` |
+| `us:united-states-v-fisher` | 1.01 | - | `us:mcculloch-v-maryland` |
 | `us:anti-slavery-record` | 1.01 | - | `us:liberty-bell` |
 | `us:charter-of-privileges` | 1.01 | - | `us:liberty-bell` |
 | `us:independence-national-historical-park` | 1.01 | Place | `us:liberty-bell` |
 | `us:justice-bell` | 1.01 | - | `us:liberty-bell` |
 | `us:national-freedom-day` | 1.01 | - | `us:liberty-bell` |
-| `us:daniel-webster` | 1.01 | - | `us:mcculloch-v-maryland` |
-| `us:osborn-v-bank-of-the-united-states` | 1.01 | - | `us:mcculloch-v-maryland` |
-| `us:spencer-roane` | 1.01 | - | `us:mcculloch-v-maryland` |
-| `us:united-states-v-fisher` | 1.01 | - | `us:mcculloch-v-maryland` |
 | `us:central-lowlands` | 1.01 | Place | `us:great-plains` |
 | `us:exodusters` | 1.01 | - | `us:great-plains` |
 | `us:great-american-desert` | 1.01 | - | `us:great-plains` |
@@ -895,10 +896,10 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:virginia-minor` | 1.01 | - | `us:minor-v-happersett` |
 | `us:united-states-department-of-labor` | 1.01 | - | `us:minimum-wage` |
 | `us:united-states-v-darby` | 1.01 | - | `us:minimum-wage` |
+| `us:william-wirt` | 1.01 | - | `us:cherokee-nation-v-georgia` |
 | `us:dominican-customs-receivership` | 1.01 | - | `us:roosevelt-corollary` |
 | `us:luis-maria-drago` | 1.01 | - | `us:roosevelt-corollary` |
 | `us:venezuelan-crisis-of-1902-1903` | 1.01 | - | `us:roosevelt-corollary` |
-| `us:william-wirt` | 1.01 | - | `us:cherokee-nation-v-georgia` |
 | `us:idaho` | 1.01 | Place | `us:yellowstone-national-park` |
 | `us:national-park-protection-act-of-1894` | 1.01 | - | `us:yellowstone-national-park` |
 | `us:nez-perce-war` | 1.01 | - | `us:yellowstone-national-park` |
@@ -1077,6 +1078,11 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:john-marshall-harlan-ii` | 1.01 | - | `us:reynolds-v-sims` |
 | `us:lucas-v-forty-fourth-general-assembly-of-colorado` | 1.01 | - | `us:reynolds-v-sims` |
 | `us:wesberry-v-sanders` | 1.01 | - | `us:reynolds-v-sims` |
+| `us:alfred-vail` | 1.01 | - | `us:telegraph` |
+| `us:oreilly-v-morse` | 1.01 | - | `us:telegraph` |
+| `us:pony-express` | 1.01 | - | `us:telegraph` |
+| `us:samuel-morse` | 1.01 | Person | `us:telegraph` |
+| `us:sand-creek-massacre` | 1.01 | - | `us:telegraph` |
 | `us:daisy-bates` | 1.01 | - | `us:desegregation-of-little-rock-central-high-school` |
 | `us:elizabeth-eckford` | 1.01 | - | `us:desegregation-of-little-rock-central-high-school` |
 | `us:ernest-green` | 1.01 | - | `us:desegregation-of-little-rock-central-high-school` |
@@ -1090,6 +1096,12 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:nsc-68` | 1.01 | - | `us:truman-doctrine` |
 | `us:orval-faubus` | 1.01 | - | `us:desegregation-of-little-rock-central-high-school` |
 | `us:turkey` | 1.01 | - | `us:truman-doctrine` |
+| `us:alexander-graham-bell` | 1.01 | Person | `us:telephone` |
+| `us:american-telephone-and-telegraph-company` | 1.01 | - | `us:telephone` |
+| `us:antonio-meucci` | 1.01 | - | `us:telephone` |
+| `us:bell-telephone-patent` | 1.01 | - | `us:telephone` |
+| `us:breakup-of-the-bell-system` | 1.01 | - | `us:telephone` |
+| `us:elisha-gray` | 1.01 | - | `us:telephone` |
 | `us:jennings-randolph` | 1.01 | Person | `us:twenty-sixth-amendment` |
 | `us:richard-nixon` | 1.01 | - | `us:twenty-sixth-amendment` |
 | `us:youth-franchise-coalition` | 1.01 | - | `us:twenty-sixth-amendment` |
@@ -1135,7 +1147,6 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:abraham-g-mills` | 1.01 | - | `us:abner-doubleday-baseball-myth` |
 | `us:albert-spalding` | 1.01 | - | `us:abner-doubleday-baseball-myth` |
 | `us:alexander-cartwright` | 1.01 | - | `us:abner-doubleday-baseball-myth` |
-| `us:alfred-vail` | 1.01 | - | `us:telegraph` |
 | `us:antiterrorism-and-effective-death-penalty-act` | 1.01 | - | `us:oklahoma-city-bombing` |
 | `us:college-park-airport` | 1.01 | - | `us:wright-company-school-of-aviation` |
 | `us:cooperstown-new-york` | 1.01 | - | `us:abner-doubleday-baseball-myth` |
@@ -1153,7 +1164,6 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:henry-h-arnold` | 1.01 | - | `us:wright-company-school-of-aviation` |
 | `us:international-civil-rights-center-and-museum` | 1.01 | - | `us:greensboro-sit-ins` |
 | `us:jonathan-baldwin-turner` | 1.01 | - | `us:morrill-land-grant-college-act` |
-| `us:joseph-henry` | 1.01 | - | `us:telegraph` |
 | `us:justin-smith-morrill` | 1.01 | Person | `us:morrill-land-grant-college-act` |
 | `us:kinetoscope` | 1.01 | - | `us:hollywood` |
 | `us:knickerbocker-rules` | 1.01 | - | `us:abner-doubleday-baseball-myth` |
@@ -1168,14 +1178,10 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:national-day-of-mourning` | 1.01 | - | `us:thanksgiving` |
 | `us:oklahoma-city` | 1.01 | Place | `us:oklahoma-city-bombing` |
 | `us:oklahoma-city-national-memorial` | 1.01 | - | `us:oklahoma-city-bombing` |
-| `us:oreilly-v-morse` | 1.01 | - | `us:telegraph` |
 | `us:oskar-j-w-hansen` | 1.01 | Person | `us:winged-figures-of-the-republic` |
 | `us:pan-african-congresses` | 1.01 | - | `us:w-e-b-du-bois` |
-| `us:pony-express` | 1.01 | - | `us:telegraph` |
 | `us:public-art-in-the-united-states` | 1.01 | - | `us:winged-figures-of-the-republic` |
 | `us:ring-shout` | 1.01 | - | `us:gullah-geechee` |
-| `us:samuel-morse` | 1.01 | Person | `us:telegraph` |
-| `us:sand-creek-massacre` | 1.01 | - | `us:telegraph` |
 | `us:sarah-josepha-hale` | 1.01 | - | `us:thanksgiving` |
 | `us:sea-islands` | 1.01 | - | `us:gullah-geechee` |
 | `us:smith-lever-act` | 1.01 | - | `us:morrill-land-grant-college-act` |
@@ -1189,6 +1195,5 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `us:united-states-v-paramount-pictures` | 1.01 | - | `us:hollywood` |
 | `us:universal-pictures` | 1.01 | - | `us:hollywood` |
 | `us:wampanoag` | 1.01 | - | `us:thanksgiving` |
-| `us:western-union` | 1.01 | - | `us:telegraph` |
 | `us:wilbur-wright-field` | 1.01 | - | `us:wright-company-school-of-aviation` |
 | `us:wright-exhibition-team` | 1.01 | - | `us:wright-company-school-of-aviation` |

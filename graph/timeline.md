@@ -868,6 +868,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1859-02-24 | President James Buchanan vetoes the bill passed by Congress, citing cost and constitutional limits on federal power. — [Morrill Land-Grant College Act](../articles/science-and-innovation/morrill-land-grant-college-act.md) |
 | 1859-05 | Buys a house and seven acres near Auburn, New York, from Senator William H. Seward. — [Harriet Tubman](../articles/people-who-shaped-america/harriet-tubman.md) |
 | 1859-08 | Federal officials remove the Indians of the Brazos reservations, including about 1,050 Caddos, north of the Red River. — [Texas](../articles/states-and-territories/texas.md) |
+| 1860 | According to a 2002 House resolution, Antonio Meucci demonstrates his voice-transmission device in New York and a description appears in the city's Italian-language press. — [Telephone](../articles/science-and-innovation/telephone.md) |
 | 1860 | The South produces about two-thirds of the world's cotton, held in bondage by nearly four million enslaved people. — [Economic history of the United States](../articles/economy-and-work/economic-history-of-the-united-states.md) |
 | 1860 | The census counts 3,953,760 enslaved people, the peak and the last census to count them. — [Slavery in the United States](../articles/society-and-people/slavery-in-the-united-states.md) |
 | 1860 | The first federal census of California counts about 308,000 residents. — [California Gold Rush](../articles/early-republic-and-expansion/california-gold-rush.md) |
@@ -1068,6 +1069,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1871-10-08 | The Great Fire begins in the O'Leary barn on DeKoven Street and burns about 3.5 square miles of the city. — [Chicago](../articles/regions-cities-and-landmarks/chicago.md) |
 | 1871-12-18 | Park bills S. 392 and H.R. 764 are introduced in the Senate and House. — [Yellowstone National Park](../articles/geography-and-environment/yellowstone-national-park.md) |
 | 1871-12-18 | Senator Pomeroy introduces S. 392 to set the Yellowstone region apart as a park. — [Hayden Geological Survey of 1871](../articles/geography-and-environment/hayden-geological-survey-of-1871.md) |
+| 1871-12-28 | Meucci files his first caveat, a one-year renewable notice of an intended patent. — [Telephone](../articles/science-and-innovation/telephone.md) |
 | 1872 | John Gast paints American Progress, soon reproduced as a chromolithograph by George A. Crofutt. — [Manifest Destiny](../articles/early-republic-and-expansion/manifest-destiny.md) |
 | 1872 | Susan B. Anthony is arrested for voting in Rochester, New York, and Sojourner Truth is turned away from the polls in Battle Creek, Michigan. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
 | 1872 | William Still publishes The Underground Railroad, based on his Philadelphia vigilance committee records. — [Underground Railroad](../articles/civil-war-and-reconstruction/underground-railroad.md) |
@@ -1101,6 +1103,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1873-09-20 | The New York Stock Exchange closes for the first time in its history and stays shut for ten days. — [Panic of 1873](../articles/economy-and-work/panic-of-1873.md) |
 | 1873-09-24 | The New York Clearing House suspends cash payments in New York. — [Panic of 1873](../articles/economy-and-work/panic-of-1873.md) |
 | 1873-10 | The acute panic subsides by mid-October, but a long depression follows. — [Panic of 1873](../articles/economy-and-work/panic-of-1873.md) |
+| 1874 | Living on public assistance, Meucci cannot renew his caveat, and it lapses. — [Telephone](../articles/science-and-innovation/telephone.md) |
 | 1874-03 | Frederick Douglass is elected president of the struggling Freedman's Savings and Trust Company; Congress passes a bill to issue more greenback currency, which President Grant vetoes. — [Panic of 1873](../articles/economy-and-work/panic-of-1873.md) |
 | 1874-06-29 | The Freedman's Savings and Trust Company closes, days after Congress puts its assets under a three-member board. — [Panic of 1873](../articles/economy-and-work/panic-of-1873.md) |
 | 1874-08-10 – 1964-10-20 | **[Herbert Hoover](../articles/presidents-and-founders/herbert-hoover.md)** (Person) |
@@ -1117,7 +1120,11 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1875-03-29 | The U.S. Supreme Court unanimously affirms, in an opinion by Chief Justice Morrison Waite. — [Minor v. Happersett](../articles/rights-and-law/minor-v-happersett.md) |
 | 1876 | Alexander Graham Bell patents the telephone; Western Union declines to buy the patent. — [Electric telegraph](../articles/science-and-innovation/telegraph.md) |
 | 1876 | United States v. Reese and United States v. Cruikshank narrow federal enforcement. — [Fifteenth Amendment](../articles/democracy-and-elections/fifteenth-amendment.md) |
+| 1876-02-14 | Bell's attorney files his patent application for the telephone. — [Telephone](../articles/science-and-innovation/telephone.md) |
+| 1876-03-07 | The U.S. Patent Office issues Bell's telephone patent. — [Telephone](../articles/science-and-innovation/telephone.md) |
+| 1876-03-10 | Bell calls his assistant Thomas Watson over the experimental line. — [Telephone](../articles/science-and-innovation/telephone.md) |
 | 1876-05-10 | The Centennial Exhibition, the first major U.S. world's fair, opens in Fairmount Park. — [Philadelphia](../articles/regions-cities-and-landmarks/philadelphia.md) |
+| 1876-06 | Bell demonstrates the telephone at the Centennial Exhibition in Philadelphia, where Elisha Gray and Thomas Edison also exhibit telegraph improvements. — [Telephone](../articles/science-and-innovation/telephone.md) |
 | 1876-06 | George Armstrong Custer and 268 of his men are killed at the Little Bighorn. — [The West](../articles/regions-cities-and-landmarks/the-west.md) |
 | 1876-07-04 | Reads a Declaration of Rights of Women outside Independence Hall during the Centennial. — [Susan B. Anthony](../articles/people-who-shaped-america/susan-b-anthony.md) |
 | 1877 – 1968 | **[Jim Crow laws](../articles/gilded-age-and-progressive-era/jim-crow-laws.md)** (Policy) |
@@ -1141,8 +1148,10 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1878-01-10 | Senator Aaron Sargent of California introduces the woman suffrage amendment as S.Res. 12. — [Nineteenth Amendment](../articles/democracy-and-elections/nineteenth-amendment.md) |
 | 1878-01-10 | Senator Aaron Sargent of California introduces the woman suffrage amendment in the Senate. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
 | 1878-03-18 | Northern Arapaho led by Black Coal arrive under military escort on the Shoshone reservation at Wind River. — [Wyoming](../articles/states-and-territories/wyoming.md) |
+| 1878-06 | The Smithsonian installs telephones and electric bells linking workrooms and offices in its Castle building. — [Telephone](../articles/science-and-innovation/telephone.md) |
 | 1879 | Henry George publishes Progress and Poverty, a bestselling critique of inequality. — [Gilded Age](../articles/gilded-age-and-progressive-era/gilded-age.md) |
 | 1879 | The depression begins to lift early in the year. — [Panic of 1873](../articles/economy-and-work/panic-of-1873.md) |
+| 1880 | About 50,000 telephones are in use in the United States, including one at the White House. — [Telephone](../articles/science-and-innovation/telephone.md) |
 | 1880 | By early 1880 the railroads have restored the wages they had cut. — [Great Railroad Strike of 1877](../articles/economy-and-work/great-railroad-strike-of-1877.md) |
 | 1880 | Ferdinand de Lesseps's French company begins excavating a canal in Panama, then part of Colombia. — [Panama Canal](../articles/foreign-relations-and-military/panama-canal.md) |
 | 1880 | The Angell Treaty allows the United States to regulate or limit, but not wholly prohibit, Chinese immigration. — [Chinese Exclusion Act](../articles/gilded-age-and-progressive-era/chinese-exclusion-act.md) |
@@ -1190,6 +1199,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1887 | The General Allotment (Dawes) Act breaks up tribal lands into individual allotments and opens land west of the Mississippi to non-Indian settlers. — [Native Americans](../articles/native-nations/native-americans.md) |
 | 1887 | The Hatch Act funds agricultural experiment stations at the land-grant colleges. — [Morrill Land-Grant College Act](../articles/science-and-innovation/morrill-land-grant-college-act.md) |
 | 1887 | White landowners and businessmen force King Kalākaua to sign a constitution that strips him of power. — [Hawaii](../articles/states-and-territories/hawaii.md) |
+| 1887-01-13 | The federal government moves to annul Bell's patent for fraud and misrepresentation. — [Telephone](../articles/science-and-innovation/telephone.md) |
 | 1887-01-25 | The Senate holds its first vote on the amendment and defeats it, 16 to 34. — [Nineteenth Amendment](../articles/democracy-and-elections/nineteenth-amendment.md) |
 | 1887-01-25 | The Senate takes its first vote on the amendment and defeats it, 16 to 34. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
 | 1887-02-08 | **[Dawes Act](../articles/native-nations/dawes-act.md)** (Law) |
@@ -1244,6 +1254,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1893 | Colorado becomes the first state to adopt a state amendment enfranchising women. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
 | 1893 | Frederick Jackson Turner presents his frontier thesis to the American Historical Association in Chicago. — [The West](../articles/regions-cities-and-landmarks/the-west.md) |
 | 1893 | S. S. McClure and John S. Phillips launch McClure's Magazine at fifteen cents a copy. — [Muckrakers](../articles/gilded-age-and-progressive-era/muckrakers.md) |
+| 1893-01 | Bell's patent expires; the annulment case is later dropped as moot without deciding who invented the telephone. — [Telephone](../articles/science-and-innovation/telephone.md) |
 | 1893-01-17 | A Committee of Safety, backed by U.S. Minister John L. Stevens and U.S. naval forces landed the day before, overthrows Queen Liliʻuokalani. — [Hawaii](../articles/states-and-territories/hawaii.md) |
 | 1893-01-26 | Doubleday dies in Mendham, New Jersey, never having written about inventing baseball. — [Abner Doubleday baseball myth](../articles/culture-and-arts/abner-doubleday-baseball-myth.md) |
 | 1893-05-09 | Edison's Kinetoscope, a peephole motion-picture viewer developed largely by W. K. L. Dickson, is first shown publicly at the Brooklyn Institute of Arts and Sciences. — [Hollywood](../articles/culture-and-arts/hollywood.md) |
@@ -1292,6 +1303,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1900 | About 41 percent of the American workforce is employed in agriculture. — [Economic history of the United States](../articles/economy-and-work/economic-history-of-the-united-states.md) |
 | 1900 | Hawaiʻi becomes a U.S. territory with a single non-voting delegate in the House. — [Hawaii](../articles/states-and-territories/hawaii.md) |
 | 1900 | Pennsylvania produces 60 percent of U.S. steel. — [Pennsylvania](../articles/states-and-territories/pennsylvania.md) |
+| 1900 | Telephones in use reach about 1.35 million. — [Telephone](../articles/science-and-innovation/telephone.md) |
 | 1900 | The Gold Standard Act effectively settles the currency debate; the census counts 76,212,168 people. — [Gilded Age](../articles/gilded-age-and-progressive-era/gilded-age.md) |
 | 1900 | The Sanitary and Ship Canal permanently reverses the flow of the Chicago River away from Lake Michigan. — [Chicago](../articles/regions-cities-and-landmarks/chicago.md) |
 | 1900 | The Wrights begin testing gliders on the Outer Banks near Kitty Hawk, whose weather station had answered their inquiry about steady winds and open sand. — [Wright brothers' first flight](../articles/science-and-innovation/wright-brothers-first-flight.md) |
@@ -1873,6 +1885,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1949 | Becomes adviser to the Montgomery NAACP's youth council. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1949 | Lorenzo Dow Turner publishes Africanisms in the Gullah Dialect, documenting thousands of African-derived words and names. — [Gullah Geechee](../articles/society-and-people/gullah-geechee.md) |
 | 1949 | President Harry Truman signs legislation designating June 14 as national Flag Day. — [National symbols of the United States](../articles/symbols-and-national-identity/national-symbols-of-the-united-states.md) |
+| 1949 | The Justice Department files an antitrust complaint against AT&T over its manufacturing arm, Western Electric. — [Telephone](../articles/science-and-innovation/telephone.md) |
 | 1949-04 | The United States, Canada and Western European states form NATO, pledging mutual defense. — [Cold War](../articles/cold-war-and-civil-rights/cold-war.md) |
 | 1949-04-04 | **[North Atlantic Treaty Organization](../articles/foreign-relations-and-military/nato.md)** (Organization) |
 | 1949-04-04 | Twelve nations sign the North Atlantic Treaty in Washington; Secretary of State Dean Acheson signs for the United States. — [North Atlantic Treaty Organization](../articles/foreign-relations-and-military/nato.md) |
@@ -1952,6 +1965,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1955-12-05 | About 90 percent of Black riders stay off the buses; the Montgomery Improvement Association forms and elects Martin Luther King Jr. president. — [Montgomery bus boycott](../articles/cold-war-and-civil-rights/montgomery-bus-boycott.md) |
 | 1955-12-05 | Black residents of Montgomery begin boycotting the city's buses; Parks is convicted under city law and fined $10, and appeals. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1955-12-08 | The MIA presents its demands: courtesy, first-come seating and Black drivers on mainly Black routes. — [Montgomery bus boycott](../articles/cold-war-and-civil-rights/montgomery-bus-boycott.md) |
+| 1956 | A consent decree settles the case without divestiture but bars AT&T from most businesses beyond common-carrier communications. — [Telephone](../articles/science-and-innovation/telephone.md) |
 | 1956 | The education and training program for World War II veterans ends after paying out $14.5 billion. — [Servicemen's Readjustment Act of 1944](../articles/cold-war-and-civil-rights/servicemens-readjustment-act-of-1944.md) |
 | 1956-01-30 | Segregationists bomb King's house. — [Montgomery bus boycott](../articles/cold-war-and-civil-rights/montgomery-bus-boycott.md) |
 | 1956-02-01 | Fred Gray and Charles D. Langford file Browder v. Gayle in federal court. — [Montgomery bus boycott](../articles/cold-war-and-civil-rights/montgomery-bus-boycott.md) |
@@ -2168,6 +2182,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1973-08-11 | **[Hip hop](../articles/culture-and-arts/hip-hop.md)** (Tradition) |
 | 1973-08-11 | DJ Kool Herc plays the "Back to School Jam" organized by his sister Cindy Campbell at 1520 Sedgwick Avenue in the Bronx. — [Hip hop](../articles/culture-and-arts/hip-hop.md) |
 | 1974 | Domestic workers are brought under the law. — [Minimum wage](../articles/economy-and-work/minimum-wage.md) |
+| 1974-11-20 | The Justice Department files a new antitrust suit seeking to separate AT&T from Western Electric and its local operating companies. — [Telephone](../articles/science-and-innovation/telephone.md) |
 | 1975 | Congress extends preclearance and updates the formula for the last time, using 1972 election data. — [Shelby County v. Holder](../articles/democracy-and-elections/shelby-county-v-holder.md) |
 | 1975 | Congress extends preclearance for seven years and adds protections for language-minority citizens. — [Voting Rights Act of 1965](../articles/democracy-and-elections/voting-rights-act-of-1965.md) |
 | 1975 | The House abolishes its Committee on Internal Security, HUAC's successor; the Civil Service Commission ends its ban on gay federal employees. — [McCarthyism](../articles/cold-war-and-civil-rights/mccarthyism.md) |
@@ -2202,6 +2217,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1982 | Congress renews the special provisions for 25 years and amends Section 2 so plaintiffs need not prove discriminatory purpose, responding to Mobile v. Bolden (1980). — [Voting Rights Act of 1965](../articles/democracy-and-elections/voting-rights-act-of-1965.md) |
 | 1982 | UNESCO inscribes Cahokia Mounds State Historic Site on the World Heritage List. — [Cahokia](../articles/native-nations/cahokia.md) |
 | 1982-01-19 | Secretarial Order 3071 establishes the Minerals Management Service, which later combines offshore leasing, safety oversight and royalty collection. — [Bureau of Ocean Energy Management](../articles/geography-and-environment/bureau-of-ocean-energy-management.md) |
+| 1982-08-24 | After a settlement agreed in January, the case is dismissed and AT&T commits to divest its local operating companies. — [Telephone](../articles/science-and-innovation/telephone.md) |
 | 1982-11 | A severe recession that followed the Federal Reserve's anti-inflation policy ends; the Great Inflation era closes. — [Economic history of the United States](../articles/economy-and-work/economic-history-of-the-united-states.md) |
 | 1983 | Amendments based on the Greenspan Commission's work tax part of benefits, speed up payroll tax increases and phase in a higher retirement age. — [Social Security Act](../articles/depression-and-world-war/social-security-act.md) |
 | 1983 | The first Chesapeake Bay Agreement creates the Chesapeake Executive Council. — [Chesapeake Bay](../articles/geography-and-environment/chesapeake-bay.md) |
@@ -2212,6 +2228,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1984 | Former residents of Chenega resettle at Chenega Bay on Evans Island, twenty years after the tsunami. — [1964 Alaska earthquake](../articles/geography-and-environment/1964-alaska-earthquake.md) |
 | 1984 | The "Montgomery GI Bill" creates an education program for the all-volunteer force, funded partly by a pay reduction during a recruit's first year. — [Servicemen's Readjustment Act of 1944](../articles/cold-war-and-civil-rights/servicemens-readjustment-act-of-1944.md) |
 | 1984 | Video Music Box becomes the first music-video program devoted to hip hop. — [Hip hop](../articles/culture-and-arts/hip-hop.md) |
+| 1984-01-01 | Divestiture takes effect, creating seven regional operating companies, the 'Baby Bells'. — [Telephone](../articles/science-and-innovation/telephone.md) |
 | 1984-03-22 | Mississippi, which had rejected the amendment in 1920, becomes the last state to ratify it. — [Nineteenth Amendment](../articles/democracy-and-elections/nineteenth-amendment.md) |
 | 1985 | The Interior Department designates the dam a National Historic Landmark. — [Hoover Dam](../articles/regions-cities-and-landmarks/hoover-dam.md) |
 | 1985-05-13 | A bomb dropped on the MOVE house on Osage Avenue kills eleven people and burns more than 60 homes. — [Philadelphia](../articles/regions-cities-and-landmarks/philadelphia.md) |
@@ -2302,6 +2319,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 2001-12-07 | Hamid Karzai's southern opposition forces and U.S. Marines take Kandahar after the Taliban abandon Kabul and the north. — [War in Afghanistan (2001–2021)](../articles/foreign-relations-and-military/war-in-afghanistan.md) |
 | 2002-05-30 | The recovery effort at Ground Zero formally ends with the removal of the Last Column. — [September 11 attacks](../articles/contemporary-america/september-11-attacks.md) |
 | 2002-06-06 | President George W. Bush, reversing his earlier position, proposes a Cabinet-level department in an address to the nation. — [Department of Homeland Security](../articles/contemporary-america/department-of-homeland-security.md) |
+| 2002-06-11 | The House of Representatives adopts H. Res. 269 recognizing Meucci's work on the telephone. — [Telephone](../articles/science-and-innovation/telephone.md) |
 | 2002-06-26 | A divided Ninth Circuit panel holds the 1954 words unconstitutional in a California school case brought by Michael Newdow. — [Pledge of Allegiance](../articles/symbols-and-national-identity/pledge-of-allegiance.md) |
 | 2002-07-26 | The House passes H.R. 5005, 295–132. — [Department of Homeland Security](../articles/contemporary-america/department-of-homeland-security.md) |
 | 2002-11-13 | Congress reenacts the national-motto statute without changing its wording. — [E pluribus unum](../articles/symbols-and-national-identity/e-pluribus-unum.md) |
@@ -2492,6 +2510,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 2024-03-07 | Sweden becomes the 32nd member. — [North Atlantic Treaty Organization](../articles/foreign-relations-and-military/nato.md) |
 | 2024-04-13 | The Cherokee Nation includes chunkey in a Traditional Native Games competition at One Fire Field in Tahlequah, Oklahoma. — [Chunkey](../articles/native-nations/chunkey.md) |
 | 2024-07-30 | The Interior Department's boarding school report identifies 417 federal Indian boarding schools and at least 973 children who died while attending them. — [Native Americans](../articles/native-nations/native-americans.md) |
+| 2024-12 | A federal survey for July–December 2024 finds 78.7 percent of U.S. adults living in households with no landline, only wireless phones. — [Telephone](../articles/science-and-innovation/telephone.md) |
 | 2024-12-23 | Public Law 118-206 designates the bald eagle as the national bird. — [National symbols of the United States](../articles/symbols-and-national-identity/national-symbols-of-the-united-states.md) |
 | 2025 | The BLS counts 14.7 million union members, 10.0 percent of wage and salary workers. — [Labor movement](../articles/economy-and-work/labor-movement.md) |
 | 2025-11-10 | The Supreme Court denies review in Davis v. Ermold, a former Kentucky clerk's petition that had asked it to revisit Obergefell. — [Obergefell v. Hodges](../articles/contemporary-america/obergefell-v-hodges.md) |

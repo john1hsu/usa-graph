@@ -2521,6 +2521,23 @@ Every review question (with its answer) and every myth-versus-fact in the graph,
 - **Q:** How did the 1890 Morrill Act reshape the system the 1862 act began?
   **A:** It added annual federal funding and barred racial discrimination in admissions, but let states meet that rule with separate institutions "of like character," which produced the 19 historically Black 1890 Institutions in the segregated South.
 
+### [Telephone](../articles/science-and-innovation/telephone.md) — Industry
+
+| Myth | Fact |
+|---|---|
+| Alexander Graham Bell invented the telephone alone in a single flash of genius — or, in the opposite version, Congress officially declared Antonio Meucci the telephone's true inventor. | Several inventors, including Meucci, Elisha Gray and Thomas Edison, worked on transmitting speech; Bell was the first to patent the telephone (March 7, 1876) and the first to build a business on it. The 2002 House resolution expresses only the "sense of the House" that Meucci's work should be acknowledged; it changes no patent, and the government's 1887 suit against Bell's patent ended as moot without deciding who invented the telephone. |
+
+**Why it matters:** The tidy story of a lone inventor was shaped in patent litigation that defended a very valuable patent, while the resolution's wording is easy to over-read as an official verdict.
+
+- **Q:** Why did Western Union end up handing Thomas Edison's telephone improvements to the Bell company?
+  **A:** Western Union had turned down Bell's invention and then hired Edison to improve the telephone, but fearing a costly patent fight it was likely to lose against Bell's patent, it sold Edison's work to the Bell company.
+- **Q:** How did the 1982 settlement of United States v. AT&T change the American telephone industry?
+  **A:** AT&T agreed to divest its local operating companies in exchange for modifying the 1956 decree so it could enter computing; on January 1, 1984 the local business was split among seven regional "Baby Bell" companies.
+- **Q:** Why did no court ever decide whether Meucci or Bell was the true inventor?
+  **A:** The federal suit to annul Bell's patent, begun in 1887, was still pending when Meucci died in 1889 and when the patent expired in 1893, so it was dropped as moot without a ruling on who invented the telephone.
+- **Q:** How did the telephone grow out of the telegraph business?
+  **A:** Bell, Gray and Edison were all working mainly on higher-capacity telegraphs for an overloaded network when they turned to sending speech, and Bell's 1876 patent was filed as an improvement in telegraphy.
+
 ### [Wright brothers' first flight](../articles/science-and-innovation/wright-brothers-first-flight.md) — Event
 
 | Myth | Fact |

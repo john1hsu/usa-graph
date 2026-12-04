@@ -29211,6 +29211,217 @@
   ]
  },
  {
+  "id": "us:telephone",
+  "title": "Telephone",
+  "aliases": [
+   "Telephone industry",
+   "Telephony",
+   "Invention of the telephone",
+   "Bell telephone"
+  ],
+  "type": "Industry",
+  "domain": "science-and-innovation",
+  "level": "introductory",
+  "evidenceStatus": "interpretive",
+  "file": "articles/science-and-innovation/telephone.md",
+  "created": "2026-12-04",
+  "summary": "The device for sending speech over wires as electric current, patented by Alexander Graham Bell on March 7, 1876 after work by several rival inventors, and the American industry built on it, dominated for a century by the Bell System until its court-ordered breakup took effect on January 1, 1984.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "us:economic-history-of-the-united-states"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:telegraph"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:centennial-exhibition"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:gilded-age"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:western-union"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:thomas-edison"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:smithsonian-institution"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:joseph-henry"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:antonio-meucci"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:elisha-gray"
+   },
+   {
+    "predicate": "uso:requires",
+    "object": "us:telegraph"
+   },
+   {
+    "predicate": "uso:introducedBy",
+    "object": "us:alexander-graham-bell",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:introducedIn",
+    "object": "us:bell-telephone-patent",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:influencedBy",
+    "object": "us:telegraph",
+    "source": "s2",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "uso:affected",
+    "object": "us:western-union",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:ledTo",
+    "object": "us:american-telephone-and-telegraph-company",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:ledTo",
+    "object": "us:breakup-of-the-bell-system",
+    "source": "s5",
+    "confidence": "medium"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "review": [
+   {
+    "question": "Why did Western Union end up handing Thomas Edison's telephone improvements to the Bell company?",
+    "answer": "Western Union had turned down Bell's invention and then hired Edison to improve the telephone, but fearing a costly patent fight it was likely to lose against Bell's patent, it sold Edison's work to the Bell company."
+   },
+   {
+    "question": "How did the 1982 settlement of United States v. AT&T change the American telephone industry?",
+    "answer": "AT&T agreed to divest its local operating companies in exchange for modifying the 1956 decree so it could enter computing; on January 1, 1984 the local business was split among seven regional \"Baby Bell\" companies."
+   },
+   {
+    "question": "Why did no court ever decide whether Meucci or Bell was the true inventor?",
+    "answer": "The federal suit to annul Bell's patent, begun in 1887, was still pending when Meucci died in 1889 and when the patent expired in 1893, so it was dropped as moot without a ruling on who invented the telephone."
+   },
+   {
+    "question": "How did the telephone grow out of the telegraph business?",
+    "answer": "Bell, Gray and Edison were all working mainly on higher-capacity telegraphs for an overloaded network when they turned to sending speech, and Bell's 1876 patent was filed as an improvement in telegraphy."
+   }
+  ],
+  "timeline": [
+   {
+    "date": "1860",
+    "event": "According to a 2002 House resolution, Antonio Meucci demonstrates his voice-transmission device in New York and a description appears in the city's Italian-language press."
+   },
+   {
+    "date": "1871-12-28",
+    "event": "Meucci files his first caveat, a one-year renewable notice of an intended patent."
+   },
+   {
+    "date": "1874",
+    "event": "Living on public assistance, Meucci cannot renew his caveat, and it lapses."
+   },
+   {
+    "date": "1876-02-14",
+    "event": "Bell's attorney files his patent application for the telephone."
+   },
+   {
+    "date": "1876-03-07",
+    "event": "The U.S. Patent Office issues Bell's telephone patent."
+   },
+   {
+    "date": "1876-03-10",
+    "event": "Bell calls his assistant Thomas Watson over the experimental line."
+   },
+   {
+    "date": "1876-06",
+    "event": "Bell demonstrates the telephone at the Centennial Exhibition in Philadelphia, where Elisha Gray and Thomas Edison also exhibit telegraph improvements."
+   },
+   {
+    "date": "1878-06",
+    "event": "The Smithsonian installs telephones and electric bells linking workrooms and offices in its Castle building."
+   },
+   {
+    "date": "1880",
+    "event": "About 50,000 telephones are in use in the United States, including one at the White House."
+   },
+   {
+    "date": "1887-01-13",
+    "event": "The federal government moves to annul Bell's patent for fraud and misrepresentation."
+   },
+   {
+    "date": "1893-01",
+    "event": "Bell's patent expires; the annulment case is later dropped as moot without deciding who invented the telephone."
+   },
+   {
+    "date": "1900",
+    "event": "Telephones in use reach about 1.35 million."
+   },
+   {
+    "date": "1949",
+    "event": "The Justice Department files an antitrust complaint against AT&T over its manufacturing arm, Western Electric."
+   },
+   {
+    "date": "1956",
+    "event": "A consent decree settles the case without divestiture but bars AT&T from most businesses beyond common-carrier communications."
+   },
+   {
+    "date": "1974-11-20",
+    "event": "The Justice Department files a new antitrust suit seeking to separate AT&T from Western Electric and its local operating companies."
+   },
+   {
+    "date": "1982-08-24",
+    "event": "After a settlement agreed in January, the case is dismissed and AT&T commits to divest its local operating companies."
+   },
+   {
+    "date": "1984-01-01",
+    "event": "Divestiture takes effect, creating seven regional operating companies, the 'Baby Bells'."
+   },
+   {
+    "date": "2002-06-11",
+    "event": "The House of Representatives adopts H. Res. 269 recognizing Meucci's work on the telephone."
+   },
+   {
+    "date": "2024-12",
+    "event": "A federal survey for July–December 2024 finds 78.7 percent of U.S. adults living in households with no landline, only wireless phones."
+   }
+  ],
+  "misconception": {
+   "myth": "Alexander Graham Bell invented the telephone alone in a single flash of genius — or, in the opposite version, Congress officially declared Antonio Meucci the telephone's true inventor.",
+   "fact": "Several inventors, including Meucci, Elisha Gray and Thomas Edison, worked on transmitting speech; Bell was the first to patent the telephone (March 7, 1876) and the first to build a business on it. The 2002 House resolution expresses only the \"sense of the House\" that Meucci's work should be acknowledged; it changes no patent, and the government's 1887 suit against Bell's patent ended as moot without deciding who invented the telephone.",
+   "why": "The tidy story of a lone inventor was shaped in patent litigation that defended a very valuable patent, while the resolution's wording is easy to over-read as an official verdict."
+  },
+  "source_urls": [
+   "https://docsteach.org/document/drawing-for-improvements-in-telegraphy/",
+   "https://lcm.loc.gov/issue/may-june-2026/inventing-telephones-at-the-centennial/",
+   "https://openstax.org/books/us-history/pages/18-1-inventors-of-the-age",
+   "https://www.govinfo.gov/content/pkg/BILLS-107hres269eh/html/BILLS-107hres269eh.htm",
+   "https://www.fjc.gov/node/11371686",
+   "https://stacks.cdc.gov/view/cdc/174608",
+   "https://www.si.edu/spotlight/phones"
+  ]
+ },
+ {
   "id": "us:texas",
   "title": "Texas",
   "aliases": [
