@@ -238,7 +238,9 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1780-03-01 | Pennsylvania enacts the first state law for the gradual abolition of slavery. — [Abolitionism](../articles/civil-war-and-reconstruction/abolitionism.md) |
 | 1780-03-01 | The Assembly passes the Gradual Abolition Act, the first emancipation statute in the United States. — [Pennsylvania](../articles/states-and-territories/pennsylvania.md) |
 | 1780-03-25 | A second committee, advised by Francis Hopkinson, takes up the design; its report is recommitted in May. — [Great Seal of the United States](../articles/symbols-and-national-identity/great-seal-of-the-united-states.md) |
+| 1781 | **[Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md)** (Concept) |
 | 1781 | Captured by the British with his brother Robert during the Revolutionary War; both contract smallpox, and Robert dies. — [Andrew Jackson](../articles/presidents-and-founders/andrew-jackson.md) |
+| 1781 | States begin ceding their western land claims to the national government, a process completed in 1802. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1781-01-10 | Congress creates a Department of Foreign Affairs. — [Articles of Confederation](../articles/colonial-and-revolutionary/articles-of-confederation.md) |
 | 1781-03-01 | Maryland ratifies after Virginia agrees to give up its western claims; the Articles take effect. — [Articles of Confederation](../articles/colonial-and-revolutionary/articles-of-confederation.md) |
 | 1781-03-01 | Maryland's ratification puts the Articles of Confederation into effect, ending the Second Continental Congress's provisional rule. — [Second Continental Congress](../articles/colonial-and-revolutionary/second-continental-congress.md) |
@@ -467,6 +469,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1802-10 | Spain's King Charles IV signs the decree transferring Louisiana to France, and the Spanish official at New Orleans revokes Americans' right of deposit. — [Louisiana Purchase](../articles/early-republic-and-expansion/louisiana-purchase.md) |
 | 1803 | Delivers the Court's opinion in Marbury v. Madison, establishing judicial review of acts of Congress. — [John Marshall](../articles/people-who-shaped-america/john-marshall.md) |
 | 1803 | In Marbury v. Madison the Court for the first time declares an act of Congress unconstitutional. — [Supreme Court of the United States](../articles/constitution-and-government/supreme-court-of-the-united-states.md) |
+| 1803 | The Louisiana Purchase adds about 530 million acres, the largest single addition to the public domain. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1803 | The U.S. Army erects Fort Dearborn near the mouth of the Chicago River. — [Chicago](../articles/regions-cities-and-landmarks/chicago.md) |
 | 1803 | The United States buys Louisiana from France for $15 million. — [Thomas Jefferson](../articles/presidents-and-founders/thomas-jefferson.md) |
 | 1803 | The United States buys the Louisiana territory, about 530 million acres, from France for $15 million. — [United States](../articles/states-and-territories/united-states.md) |
@@ -574,6 +577,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1818-02-11 | Maryland's legislature passes a stamp tax on banks operating in the state without a state charter, effective May 1, 1818. — [McCulloch v. Maryland](../articles/rights-and-law/mcculloch-v-maryland.md) |
 | 1818-04-28 | The U.S. Senate approves the Rush–Bagot agreement limiting each country to one or two naval vessels per lake. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1818-05-01 | The Maryland tax takes effect; James W. McCulloch, cashier of the Baltimore branch, later issues notes without the required stamps. — [McCulloch v. Maryland](../articles/rights-and-law/mcculloch-v-maryland.md) |
+| 1819 | A cession from Spain adds Florida and neighbouring lands. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1819 | Kamehameha I dies; his son Liholiho (Kamehameha II) soon ends the kapu system. — [Hawaii](../articles/states-and-territories/hawaii.md) |
 | 1819 | McCulloch v. Maryland upholds Congress's implied power to charter a national bank and affirms national supremacy. — [Federalism](../articles/constitution-and-government/federalism.md) |
 | 1819 | The Adams-Onís (Transcontinental) Treaty with Spain finally settles the purchase's disputed borders. — [Louisiana Purchase](../articles/early-republic-and-expansion/louisiana-purchase.md) |
@@ -742,6 +746,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1845-12-29 | **[Texas](../articles/states-and-territories/texas.md)** (State) |
 | 1845-12-29 | President Polk signs the act admitting Texas as the 28th state. — [Texas](../articles/states-and-territories/texas.md) |
 | 1846 | The Magnetic Telegraph Company opens the first commercial line, from New York to Washington. — [Electric telegraph](../articles/science-and-innovation/telegraph.md) |
+| 1846 | The Oregon Compromise with Britain adds about 183 million acres in the Pacific Northwest. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1846 | War between the United States and Mexico begins; in California, the Bear Flag Revolt breaks out. — [California](../articles/states-and-territories/california.md) |
 | 1846-01-13 | President James K. Polk orders General Zachary Taylor to advance from Corpus Christi to the Rio Grande, into land Mexico considered its own. — [Mexican–American War](../articles/early-republic-and-expansion/mexican-american-war.md) |
 | 1846-02 | Workers drill out a hairline crack before Washington's Birthday; a new fissure opens and the bell is silenced for good. — [Liberty Bell](../articles/symbols-and-national-identity/liberty-bell.md) |
@@ -772,6 +777,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1848 | Newspapers form the Associated Press to pool telegraphed news. — [Electric telegraph](../articles/science-and-innovation/telegraph.md) |
 | 1848 | Teaching in Canajoharie, New York, she learns that male teachers earn $10 a month and women $2.50. — [Susan B. Anthony](../articles/people-who-shaped-america/susan-b-anthony.md) |
 | 1848 | The Illinois & Michigan Canal is completed, the first railroad opens, the telegraph arrives and the Board of Trade is founded. — [Chicago](../articles/regions-cities-and-landmarks/chicago.md) |
+| 1848 | The Mexican Cession follows the Treaty of Guadalupe Hidalgo that ended the war with Mexico. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1848-01-24 – 1855 | **[California Gold Rush](../articles/early-republic-and-expansion/california-gold-rush.md)** (Event) |
 | 1848-01-24 | Gold is found on the American River, setting off the Gold Rush. — [California](../articles/states-and-territories/california.md) |
 | 1848-01-24 | James Marshall finds a gold nugget at the sawmill he is building for John Sutter on the South Fork of the American River at Coloma. — [California Gold Rush](../articles/early-republic-and-expansion/california-gold-rush.md) |
@@ -800,6 +806,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1850 | The Narrative of Sojourner Truth, dictated to Olive Gilbert, is published. — [Sojourner Truth](../articles/people-who-shaped-america/sojourner-truth.md) |
 | 1850 | The United States and Britain sign the Clayton-Bulwer Treaty to limit rivalry over a proposed isthmian canal. — [Panama Canal](../articles/foreign-relations-and-military/panama-canal.md) |
 | 1850 | The census asks birthplace for the first time and counts 2.2 million foreign-born residents, 9.7 percent of the population. — [Immigration to the United States](../articles/society-and-people/immigration-to-the-united-states.md) |
+| 1850 | The federal government buys land claims from the state of Texas. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1850 | The legislature imposes a $20-a-month license fee on foreign miners, aimed chiefly at Latin American miners; it is repealed the next year. — [California Gold Rush](../articles/early-republic-and-expansion/california-gold-rush.md) |
 | 1850 | The legislature passes the Act for the Government and Protection of Indians, allowing Native people to be held as indentured servants. — [California](../articles/states-and-territories/california.md) |
 | 1850-01-12 | A St. Louis jury finds the Scotts free. — [Dred Scott v. Sandford](../articles/rights-and-law/dred-scott-v-sandford.md) |
@@ -830,6 +837,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1852-07-08 | The U.S. Senate refuses to ratify 18 treaties negotiated with California tribes, which had promised them about 7.5 million acres. — [California](../articles/states-and-territories/california.md) |
 | 1853 | A Nebraska territorial bill passes the House but fails in the Senate, largely because of southern opposition. — [Kansas–Nebraska Act of 1854](../articles/civil-war-and-reconstruction/kansas-nebraska-act.md) |
 | 1853 | In O'Reilly v. Morse (December Term 1853) the Supreme Court upholds Morse's patent but strikes down his broadest claim. — [Electric telegraph](../articles/science-and-innovation/telegraph.md) |
+| 1853-12-30 | James Gadsden and Antonio López de Santa Anna sign the treaty for the Gadsden Purchase. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1854 | Anthony Burns escapes from Richmond; he is arrested in Boston and returned to slavery under the 1850 law. — [Underground Railroad](../articles/civil-war-and-reconstruction/underground-railroad.md) |
 | 1854 | The Consolidation Act merges the city with all of Philadelphia County, growing it from about 2 to nearly 130 square miles. — [Philadelphia](../articles/regions-cities-and-landmarks/philadelphia.md) |
 | 1854 | The Kansas-Nebraska Act repeals the 36°30′ restriction after 34 years. — [Missouri Compromise](../articles/early-republic-and-expansion/missouri-compromise.md) |
@@ -837,6 +845,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1854-01-04 | Senator Stephen A. Douglas of Illinois introduces his Nebraska bill; later that month, under southern pressure, he amends it to repeal the 36°30′ line explicitly and to create two territories instead of one. — [Kansas–Nebraska Act of 1854](../articles/civil-war-and-reconstruction/kansas-nebraska-act.md) |
 | 1854-03 | Indian Commissioner George Manypenny begins negotiating cessions with 11 nations in what became Kansas Territory; by June they cede nearly 13 million acres. — [Kansas–Nebraska Act of 1854](../articles/civil-war-and-reconstruction/kansas-nebraska-act.md) |
 | 1854-03-04 | The Senate passes the bill 37 to 14 before dawn. — [Kansas–Nebraska Act of 1854](../articles/civil-war-and-reconstruction/kansas-nebraska-act.md) |
+| 1854-04-25 | The U.S. Senate ratifies a revised Gadsden treaty: 29,670 square miles for $10 million. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1854-05 | In the federal suit against John F. A. Sanford, Judge Robert W. Wells rules that Missouri law governs and finds for Sanford. — [Dred Scott v. Sandford](../articles/rights-and-law/dred-scott-v-sandford.md) |
 | 1854-05-22 | The House passes the bill 113 to 100, with northern Democrats split 44 to 44. — [Kansas–Nebraska Act of 1854](../articles/civil-war-and-reconstruction/kansas-nebraska-act.md) |
 | 1854-05-30 | **[Kansas–Nebraska Act of 1854](../articles/civil-war-and-reconstruction/kansas-nebraska-act.md)** (Law) |
@@ -844,6 +853,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1854-06-02 | Federal troops escort Anthony Burns through Boston to a ship returning him to Virginia. — [Fugitive Slave Act of 1850](../articles/civil-war-and-reconstruction/fugitive-slave-act-of-1850.md) |
 | 1854-10-16 | Abraham Lincoln attacks the act and popular sovereignty in a speech at Peoria, Illinois. — [Kansas–Nebraska Act of 1854](../articles/civil-war-and-reconstruction/kansas-nebraska-act.md) |
 | 1854-12-25 | Rescues her three remaining brothers from Dorchester County. — [Harriet Tubman](../articles/people-who-shaped-america/harriet-tubman.md) |
+| 1856 | The Guano Islands Act begins the acquisition of insular, unincorporated territories. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1856 | Works as an agent of the American Anti-Slavery Society. — [Susan B. Anthony](../articles/people-who-shaped-america/susan-b-anthony.md) |
 | 1856-02 | The U.S. Supreme Court hears the first oral argument; it orders re-argument, held in December 1856. — [Dred Scott v. Sandford](../articles/rights-and-law/dred-scott-v-sandford.md) |
 | 1857 | Brings her aging parents north after learning her father faces arrest. — [Harriet Tubman](../articles/people-who-shaped-america/harriet-tubman.md) |
@@ -996,9 +1006,11 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1867-03-02 | The Reconstruction Act places former Confederate states except Tennessee under military districts. — [Fourteenth Amendment](../articles/rights-and-law/fourteenth-amendment.md) |
 | 1867-03-02 | The first Reconstruction Act becomes law over Johnson's veto, placing the former Confederate states except Tennessee under five military districts. — [Reconstruction era](../articles/civil-war-and-reconstruction/reconstruction-era.md) |
 | 1867-03-30 | Secretary of State William H. Seward and Russian minister Edouard de Stoeckl sign the treaty of cession. — [Alaska](../articles/states-and-territories/alaska.md) |
+| 1867-03-30 | Secretary of State William Seward agrees to buy Alaska from Russia for $7.2 million. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1867-04-09 | The Senate approves the treaty 37–2. — [Alaska](../articles/states-and-territories/alaska.md) |
 | 1867-05-08 | Virginia Minor and four other St. Louis women found the Woman Suffrage Association of Missouri, with Minor as its first president. — [Minor v. Happersett](../articles/rights-and-law/minor-v-happersett.md) |
 | 1867-06-24 | Chinese workers of the Central Pacific Railroad stop work along a 30-mile stretch between Cisco and Truckee, California, demanding higher pay and shorter hours. — [Chinese Americans](../articles/society-and-people/chinese-americans.md) |
+| 1867-10-18 | Alaska is formally transferred to the United States. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1867-10-18 | Alaska, bought from Russia for $7.2 million, is formally transferred to the United States. — [United States](../articles/states-and-territories/united-states.md) |
 | 1867-10-18 | Russia formally transfers the territory to the United States. — [Alaska](../articles/states-and-territories/alaska.md) |
 | 1868 | Becomes an editor, with Stanton, of the newspaper The Revolution. — [Susan B. Anthony](../articles/people-who-shaped-america/susan-b-anthony.md) |
@@ -1006,6 +1018,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1868 | The Burlingame Treaty secures free migration between the United States and China. — [Chinese Exclusion Act](../articles/gilded-age-and-progressive-era/chinese-exclusion-act.md) |
 | 1868 | The Fourteenth Amendment replaces the three-fifths formula with a count of the whole number of persons. — [Census and apportionment](../articles/democracy-and-elections/census-and-apportionment.md) |
 | 1868 | The Fourteenth Amendment's citizenship clause makes all persons born in the United States citizens, overturning the decision's citizenship holding. — [Dred Scott v. Sandford](../articles/rights-and-law/dred-scott-v-sandford.md) |
+| 1868 | The Treaty of Fort Laramie recognizes a 32-million-acre Great Sioux Reservation including the Black Hills. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1868-02-23 – 1963-08-27 | **[W. E. B. Du Bois](../articles/people-who-shaped-america/w-e-b-du-bois.md)** (Person) |
 | 1868-02-23 | Born in Great Barrington, Massachusetts. — [W. E. B. Du Bois](../articles/people-who-shaped-america/w-e-b-du-bois.md) |
 | 1868-06-22 | Arkansas becomes the first state readmitted to congressional representation under the Reconstruction Acts. — [Reconstruction era](../articles/civil-war-and-reconstruction/reconstruction-era.md) |
@@ -1206,6 +1219,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1887-02-08 | Congress approves the Dawes Act, dividing reservation land held in common into individual allotments. — [Gilded Age](../articles/gilded-age-and-progressive-era/gilded-age.md) |
 | 1887-02-08 | President Grover Cleveland signs the General Allotment Act, drafted by Senator Henry L. Dawes of Massachusetts. — [Dawes Act](../articles/native-nations/dawes-act.md) |
 | 1887-02-08 | The Dawes General Allotment Act divides reservation land into individual allotments and opens the 'surplus' to settlers. — [The West](../articles/regions-cities-and-landmarks/the-west.md) |
+| 1887-02-08 | The Dawes General Allotment Act divides reservations into individual allotments and opens remaining lands to settlers. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1888-10-01 | The Scott Act voids the return certificates of Chinese laborers abroad, stranding about 20,000 people. — [Chinese Exclusion Act](../articles/gilded-age-and-progressive-era/chinese-exclusion-act.md) |
 | 1889 | Appointed U.S. minister resident and consul general to Haiti, serving until 1891. — [Frederick Douglass](../articles/people-who-shaped-america/frederick-douglass.md) |
 | 1889 | Appointed to the U.S. Civil Service Commission by President Benjamin Harrison. — [Theodore Roosevelt](../articles/presidents-and-founders/theodore-roosevelt.md) |
@@ -1294,12 +1308,15 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1898-02-01 | Martin and his deputies go on trial for murder at the Luzerne County Courthouse in Wilkes-Barre. — [Lattimer massacre](../articles/economy-and-work/lattimer-massacre.md) |
 | 1898-03-02 | The jury acquits all the defendants. — [Lattimer massacre](../articles/economy-and-work/lattimer-massacre.md) |
 | 1898-06-28 | The Curtis Act ratifies the Choctaw-Chickasaw and Creek allotment agreements and gives the Dawes Commission power over tribal enrollment. — [Dawes Act](../articles/native-nations/dawes-act.md) |
+| 1898-07 | The United States annexes the Hawaiian Islands, five years after American businessmen overthrew the Hawaiian monarchy. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1898-07-01 | Leads the Rough Riders in the fighting for the San Juan Heights in Cuba, alongside Black regulars of the 9th and 10th Cavalry. — [Theodore Roosevelt](../articles/presidents-and-founders/theodore-roosevelt.md) |
 | 1898-07-07 | President McKinley signs the Newlands Resolution annexing Hawaiʻi by joint resolution, after an annexation treaty failed in the Senate. — [Hawaii](../articles/states-and-territories/hawaii.md) |
 | 1898-08-12 | The United States formally annexes Hawaiʻi. — [Hawaii](../articles/states-and-territories/hawaii.md) |
+| 1898-12 | The Treaty of Paris transfers Guam, Puerto Rico and the Philippines from Spain. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1898-12-19 | Queen Liliuokalani writes to the House objecting to the U.S. claim of ownership over Hawaii. — [United States](../articles/states-and-territories/united-states.md) |
 | 1899 | Publishes The Philadelphia Negro, a study of the city's Seventh Ward. — [W. E. B. Du Bois](../articles/people-who-shaped-america/w-e-b-du-bois.md) |
 | 1899-01-19 | Congress passes H.R. 4982, raising her pension to $20 a month in recognition of her service as an army nurse. — [Harriet Tubman](../articles/people-who-shaped-america/harriet-tubman.md) |
+| 1899-02 | Fighting begins in the Philippine-American War, which the U.S. declares over in 1902. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1900 | About 41 percent of the American workforce is employed in agriculture. — [Economic history of the United States](../articles/economy-and-work/economic-history-of-the-united-states.md) |
 | 1900 | Hawaiʻi becomes a U.S. territory with a single non-voting delegate in the House. — [Hawaii](../articles/states-and-territories/hawaii.md) |
 | 1900 | Pennsylvania produces 60 percent of U.S. steel. — [Pennsylvania](../articles/states-and-territories/pennsylvania.md) |
@@ -1310,6 +1327,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1900-10-29 | A UMW-led anthracite strike of about 125,000 workers ends. — [Lattimer massacre](../articles/economy-and-work/lattimer-massacre.md) |
 | 1901 | Alabama's constitution disfranchises Black voters, segregates schools and bars interracial marriage. — [Jim Crow laws](../articles/gilded-age-and-progressive-era/jim-crow-laws.md) |
 | 1901 | Alabama's new constitution requires legislative seats to be reapportioned by population after each federal census; no statewide reapportionment follows the 1900 census. — [Reynolds v. Sims](../articles/democracy-and-elections/reynolds-v-sims.md) |
+| 1901 | In Downes v. Bidwell, the first of the Insular Cases, the Supreme Court begins distinguishing unincorporated territories. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1901 | The Hay-Pauncefote Treaty supersedes Clayton-Bulwer, letting the United States build and run its own canal. — [Panama Canal](../articles/foreign-relations-and-military/panama-canal.md) |
 | 1901 | The ten-story Asch Building is completed at 23–29 Washington Place in Greenwich Village; the Triangle Waist Company later occupies its eighth, ninth and tenth floors. — [Triangle Shirtwaist Factory fire](../articles/economy-and-work/triangle-shirtwaist-factory-fire.md) |
 | 1901 | Theodore Roosevelt becomes president, and Progressive reform reaches the federal government. — [Progressive Era](../articles/gilded-age-and-progressive-era/progressive-era.md) |
@@ -2008,6 +2026,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1959 | Alaska and Hawaii join the Union with voting ages of 19 and 20. — [Twenty-sixth Amendment](../articles/democracy-and-elections/twenty-sixth-amendment.md) |
 | 1959 | The introduced oyster parasite MSX appears in the bay. — [Chesapeake Bay](../articles/geography-and-environment/chesapeake-bay.md) |
 | 1959-01-03 | **[Alaska](../articles/states-and-territories/alaska.md)** (State) |
+| 1959-01-03 | Alaska becomes a state. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1959-01-03 | Alaska becomes a state. — [United States](../articles/states-and-territories/united-states.md) |
 | 1959-01-03 | Eisenhower proclaims Alaska's admission as the forty-ninth state. — [Alaska](../articles/states-and-territories/alaska.md) |
 | 1959-01-12 | Berry Gordy Jr. founds Tamla Records, soon joined by the Motown label. — [Detroit](../articles/regions-cities-and-landmarks/detroit.md) |

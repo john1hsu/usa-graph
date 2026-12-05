@@ -6,26 +6,26 @@ Pairs of written nodes that share many neighbours but are not yet connected (Ada
 |---|---|---|---|
 | 4.33 | `us:california` | `us:labor-movement` | `us:cesar-chavez`, `us:dolores-huerta`, `us:united-farm-workers` |
 | 4.32 | `us:james-madison` | `us:united-states-constitution` | `us:articles-of-confederation`, `us:bill-of-rights`, `us:constitutional-convention`, `us:electoral-college`, `us:federalism` |
-| 4.04 | `us:native-americans` | `us:slavery-in-the-united-states` | `us:andrew-jackson`, `us:census-and-apportionment`, `us:chesapeake-bay`, `us:immigration-to-the-united-states`, `us:indian-removal-act` |
-| 3.71 | `us:slavery-in-the-united-states` | `us:united-states-congress` | `us:census-and-apportionment`, `us:constitutional-convention`, `us:electoral-college`, `us:fugitive-slave-act-of-1850`, `us:indian-removal-act` |
+| 4.03 | `us:native-americans` | `us:slavery-in-the-united-states` | `us:andrew-jackson`, `us:census-and-apportionment`, `us:chesapeake-bay`, `us:immigration-to-the-united-states`, `us:indian-removal-act` |
+| 3.70 | `us:slavery-in-the-united-states` | `us:united-states-congress` | `us:census-and-apportionment`, `us:constitutional-convention`, `us:electoral-college`, `us:fugitive-slave-act-of-1850`, `us:indian-removal-act` |
 | 3.54 | `us:united-states` | `us:united-states-congress` | `us:articles-of-confederation`, `us:census-and-apportionment`, `us:covid-19-pandemic-in-the-united-states`, `us:great-recession`, `us:indian-removal-act` |
-| 3.52 | `us:manifest-destiny` | `us:texas` | `us:great-plains`, `us:mexican-american-war`, `us:native-americans`, `us:republic-of-texas`, `us:texas-annexation` |
 | 3.48 | `us:thomas-jefferson` | `us:united-states-constitution` | `us:bill-of-rights`, `us:census-and-apportionment`, `us:declaration-of-independence`, `us:electoral-college`, `us:john-marshall` |
 | 3.44 | `us:andrew-jackson` | `us:james-madison` | `us:mcculloch-v-maryland`, `us:nullification-crisis`, `us:presidency-of-the-united-states`, `us:presidents-of-the-united-states`, `us:second-bank-of-the-united-states` |
+| 3.33 | `us:manifest-destiny` | `us:texas` | `us:great-plains`, `us:mexican-american-war`, `us:native-americans`, `us:republic-of-texas`, `us:texas-annexation` |
 | 3.32 | `us:james-madison` | `us:john-marshall` | `us:american-colonization-society`, `us:federalism`, `us:house-of-representatives`, `us:marbury-v-madison`, `us:mcculloch-v-maryland` |
 | 3.26 | `us:american-revolutionary-war` | `us:slavery-in-the-united-states` | `us:african-americans`, `us:andrew-jackson`, `us:benjamin-franklin`, `us:chesapeake-bay`, `us:declaration-of-independence` |
-| 3.24 | `us:cherokee-nation-v-georgia` | `us:dawes-act` | `us:federal-indian-law`, `us:federal-trust-responsibility`, `us:indian-removal-act`, `us:native-americans`, `us:tribal-sovereignty` |
 | 3.24 | `us:constitutional-convention` | `us:second-continental-congress` | `us:articles-of-confederation`, `us:benjamin-franklin`, `us:confederation-period`, `us:declaration-of-independence`, `us:george-washington` |
+| 3.24 | `us:cherokee-nation-v-georgia` | `us:dawes-act` | `us:federal-indian-law`, `us:federal-trust-responsibility`, `us:indian-removal-act`, `us:native-americans`, `us:tribal-sovereignty` |
 | 3.20 | `us:declaration-of-independence` | `us:treaty-of-paris-1783` | `us:american-revolutionary-war`, `us:articles-of-confederation`, `us:benjamin-franklin`, `us:founding-documents-of-the-united-states`, `us:second-continental-congress` |
-| 3.19 | `us:louisiana-purchase` | `us:monroe-doctrine` | `us:adams-onis-treaty`, `us:early-republic`, `us:james-monroe`, `us:war-of-1812` |
 | 3.15 | `us:affordable-care-act` | `us:social-security-act` | `us:medicaid`, `us:medicare`, `us:united-states-congress` |
 | 3.08 | `us:constitutional-convention` | `us:thomas-jefferson` | `us:benjamin-franklin`, `us:bill-of-rights`, `us:census-and-apportionment`, `us:declaration-of-independence`, `us:electoral-college` |
 | 3.02 | `us:chunkey` | `us:indian-removal-act` | `us:cahokia`, `us:cherokee-nation`, `us:chickasaw-nation`, `us:native-americans` |
 | 2.96 | `us:abolitionism` | `us:pennsylvania` | `us:benjamin-franklin`, `us:harriet-tubman`, `us:liberty-bell`, `us:pennsylvania-gradual-abolition-act`, `us:quakers` |
 | 2.95 | `us:house-of-representatives` | `us:slavery-in-the-united-states` | `us:abraham-lincoln`, `us:census-and-apportionment`, `us:electoral-college`, `us:james-madison`, `us:john-marshall` |
 | 2.95 | `us:great-migration` | `us:servicemens-readjustment-act-of-1944` | `us:fair-housing-act-of-1968`, `us:jim-crow-laws`, `us:redlining`, `us:world-war-ii-and-the-united-states` |
-| 2.94 | `us:united-states` | `us:war-of-1812` | `us:canada`, `us:chesapeake-bay`, `us:indian-removal-act`, `us:louisiana-purchase`, `us:national-symbols-of-the-united-states` |
+| 2.93 | `us:united-states` | `us:war-of-1812` | `us:canada`, `us:chesapeake-bay`, `us:indian-removal-act`, `us:louisiana-purchase`, `us:national-symbols-of-the-united-states` |
 | 2.87 | `us:greensboro-sit-ins` | `us:rosa-parks` | `us:civil-rights-act-of-1964`, `us:civil-rights-movement`, `us:jim-crow-laws`, `us:martin-luther-king-jr`, `us:montgomery-bus-boycott` |
 | 2.83 | `us:george-washington` | `us:james-madison` | `us:alexander-hamilton`, `us:articles-of-confederation`, `us:bill-of-rights`, `us:constitutional-convention`, `us:presidency-of-the-united-states` |
-| 2.77 | `us:native-americans` | `us:united-states-congress` | `us:census-and-apportionment`, `us:covid-19-pandemic-in-the-united-states`, `us:dawes-act`, `us:hayden-geological-survey-of-1871`, `us:indian-removal-act` |
+| 2.76 | `us:native-americans` | `us:united-states-congress` | `us:census-and-apportionment`, `us:covid-19-pandemic-in-the-united-states`, `us:dawes-act`, `us:hayden-geological-survey-of-1871`, `us:indian-removal-act` |
 | 2.73 | `us:james-madison` | `us:united-states-congress` | `us:articles-of-confederation`, `us:bill-of-rights`, `us:constitutional-convention`, `us:electoral-college`, `us:house-of-representatives` |
+| 2.73 | `us:george-washington` | `us:pennsylvania` | `us:benjamin-franklin`, `us:betsy-ross-flag-myth`, `us:constitutional-convention`, `us:philadelphia`, `us:whiskey-rebellion` |

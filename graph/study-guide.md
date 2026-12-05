@@ -1210,6 +1210,21 @@ Every review question (with its answer) and every myth-versus-fact in the graph,
 - **Q:** How did the Roosevelt Corollary change the doctrine's meaning?
   **A:** The 1823 message warned Europeans against intervening in the Americas; Roosevelt's 1904 corollary claimed a right for the United States itself to intervene, leading to Marine deployments in Santo Domingo, Nicaragua and Haiti.
 
+### [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) — Concept
+
+| Myth | Fact |
+|---|---|
+| The United States never held colonies; its expansion was simply settlers filling in an empty continent. | Native nations held the lands the United States acquired from European powers and Mexico, and they lost them through treaties, wars, removal and allotment; from the Guano Islands Act of 1856 and the war with Spain in 1898 the United States also governed island territories that the Supreme Court classed as "unincorporated" — not clearly on a path to statehood — where only certain fundamental constitutional rights apply. |
+
+**Why it matters:** Anti-imperialists and later historians often treated the post-1898 colonies as a brief, reversible lapse and wrote Native dispossession out of the story of expansion, so the familiar map of tidy "acquisitions" hides both who lost the land and the territories that never became states.
+
+- **Q:** Why do the famous purchase prices in U.S. territorial history understate what expansion involved?
+  **A:** Payments such as $23.2 million for Louisiana or $7.2 million for Alaska bought European, Mexican, Texan or Russian claims; the Native nations living on those lands were dispossessed separately through treaties, wars, removal to shrinking reservations and allotment under the Dawes Act, a history the Bureau of American Ethnology compiled as a separate record of Indian land cessions.
+- **Q:** How did the territories acquired in 1898 differ legally from earlier western territories?
+  **A:** In the Insular Cases beginning with Downes v. Bidwell (1901) the Supreme Court held that Congress had extended full constitutional protections to incorporated territories but not to unincorporated ones, which were not clearly headed for statehood and where only certain fundamental rights applied; Puerto Rico and the Philippines were governed under this doctrine.
+- **Q:** Why do historians disagree about whether 1898 was a turning point?
+  **A:** Some define empire narrowly as the overseas islands taken after 1898 and see it as a short episode, while others stress continuity with continental conquest and settler colonialism; Paul Kramer argues that both a narrow island-only view and a blurring of all expansion into one story miss how different forms of U.S. power worked.
+
 ### [War of 1812](../articles/early-republic-and-expansion/war-of-1812.md) — Conflict
 
 | Myth | Fact |

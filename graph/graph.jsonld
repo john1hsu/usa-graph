@@ -42775,6 +42775,118 @@
    "uso:sourceType": "museum"
   },
   {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/territorial-expansion-of-the-united-states/s1",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "U.S. Department of the Interior, Bureau of Land Management",
+   "dcterms:title": "Public Land Statistics 2018, Table 1-1: Acquisition of the Public Domain, 1781–1867",
+   "schema:url": {
+    "@id": "https://www.blm.gov/sites/blm.gov/files/PublicLandStatistics2018.pdf"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/territorial-expansion-of-the-united-states/s2",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "U.S. Department of State, Office of the Historian",
+   "dcterms:title": "Gadsden Purchase, 1853–1854",
+   "schema:url": {
+    "@id": "https://history.state.gov/milestones/1830-1860/gadsden-purchase"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/territorial-expansion-of-the-united-states/s3",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "U.S. Department of State, Office of the Historian",
+   "dcterms:title": "Purchase of Alaska, 1867",
+   "schema:url": {
+    "@id": "https://history.state.gov/milestones/1866-1898/alaska-purchase"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/territorial-expansion-of-the-united-states/s4",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "The American Yawp (Stanford University Press)",
+   "dcterms:title": "19. American Empire",
+   "schema:url": {
+    "@id": "https://www.americanyawp.com/text/?p=101"
+   },
+   "uso:sourceType": "textbook"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/territorial-expansion-of-the-united-states/s5",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "The American Yawp, Second Edition",
+   "dcterms:title": "16. Geographies of Empire",
+   "schema:url": {
+    "@id": "https://www.americanyawp.com/lite/2e-c16.html"
+   },
+   "uso:sourceType": "textbook"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/territorial-expansion-of-the-united-states/s6",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "Congressional Research Service, Constitution Annotated, via Legal Information Institute, Cornell Law School",
+   "dcterms:title": "Power of Congress over Territories (Article IV, Section 3, Clause 2)",
+   "schema:url": {
+    "@id": "https://www.law.cornell.edu/constitution-conan/article-4/section-3/clause-2/power-of-congress-over-territories"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/territorial-expansion-of-the-united-states/s7",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "Paul A. Kramer, Diplomatic History 42, no. 5 (2018), doi:10.1093/dh/dhy071",
+   "dcterms:title": "How Not to Write the History of U.S. Empire",
+   "schema:url": {
+    "@id": "https://www.paulkrameronline.com/wp-content/uploads/2022/10/How-Not-to-Write-the-History-of-US-Empire.pdf"
+   },
+   "uso:sourceType": "peer-reviewed"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/territorial-expansion-of-the-united-states/s8",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "Charles C. Royce, Eighteenth Annual Report of the Bureau of American Ethnology, 1896–1897 (1902), via Smithsonian Research Online",
+   "dcterms:title": "Indian land cessions in the United States",
+   "schema:url": {
+    "@id": "https://repository.si.edu/handle/10088/91692"
+   },
+   "uso:sourceType": "museum"
+  },
+  {
    "@id": "https://github.com/john1hsu/usa-graph/id/source/texas/s1",
    "@type": "uso:Source",
    "dcterms:date": {
@@ -48100,6 +48212,202 @@
    "uso:date": {
     "@type": "xsd:gYear",
     "@value": "1880"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/misconception",
+   "@type": "uso:Misconception",
+   "uso:fact": "Native nations held the lands the United States acquired from European powers and Mexico, and they lost them through treaties, wars, removal and allotment; from the Guano Islands Act of 1856 and the war with Spain in 1898 the United States also governed island territories that the Supreme Court classed as \"unincorporated\" — not clearly on a path to statehood — where only certain fundamental constitutional rights apply.",
+   "uso:myth": "The United States never held colonies; its expansion was simply settlers filling in an empty continent.",
+   "uso:why": "Anti-imperialists and later historians often treated the post-1898 colonies as a brief, reversible lapse and wrote Native dispossession out of the story of expansion, so the familiar map of tidy \"acquisitions\" hides both who lost the land and the territories that never became states."
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/review/1",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why do the famous purchase prices in U.S. territorial history understate what expansion involved?",
+   "uso:answer": "Payments such as $23.2 million for Louisiana or $7.2 million for Alaska bought European, Mexican, Texan or Russian claims; the Native nations living on those lands were dispossessed separately through treaties, wars, removal to shrinking reservations and allotment under the Dawes Act, a history the Bureau of American Ethnology compiled as a separate record of Indian land cessions.",
+   "uso:questionFor": {
+    "@id": "us:territorial-expansion-of-the-united-states"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/review/2",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "How did the territories acquired in 1898 differ legally from earlier western territories?",
+   "uso:answer": "In the Insular Cases beginning with Downes v. Bidwell (1901) the Supreme Court held that Congress had extended full constitutional protections to incorporated territories but not to unincorporated ones, which were not clearly headed for statehood and where only certain fundamental rights applied; Puerto Rico and the Philippines were governed under this doctrine.",
+   "uso:questionFor": {
+    "@id": "us:territorial-expansion-of-the-united-states"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/review/3",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why do historians disagree about whether 1898 was a turning point?",
+   "uso:answer": "Some define empire narrowly as the overseas islands taken after 1898 and see it as a short episode, while others stress continuity with continental conquest and settler colonialism; Paul Kramer argues that both a narrow island-only view and a blurring of all expansion into one story miss how different forms of U.S. power worked.",
+   "uso:questionFor": {
+    "@id": "us:territorial-expansion-of-the-united-states"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/1",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "States begin ceding their western land claims to the national government, a process completed in 1802.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1781"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/10",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Secretary of State William Seward agrees to buy Alaska from Russia for $7.2 million.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1867-03-30"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/11",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Alaska is formally transferred to the United States.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1867-10-18"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/12",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Treaty of Fort Laramie recognizes a 32-million-acre Great Sioux Reservation including the Black Hills.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1868"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/13",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Dawes General Allotment Act divides reservations into individual allotments and opens remaining lands to settlers.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1887-02-08"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/14",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The United States annexes the Hawaiian Islands, five years after American businessmen overthrew the Hawaiian monarchy.",
+   "uso:date": {
+    "@type": "xsd:gYearMonth",
+    "@value": "1898-07"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/15",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Treaty of Paris transfers Guam, Puerto Rico and the Philippines from Spain.",
+   "uso:date": {
+    "@type": "xsd:gYearMonth",
+    "@value": "1898-12"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/16",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Fighting begins in the Philippine-American War, which the U.S. declares over in 1902.",
+   "uso:date": {
+    "@type": "xsd:gYearMonth",
+    "@value": "1899-02"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/17",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "In Downes v. Bidwell, the first of the Insular Cases, the Supreme Court begins distinguishing unincorporated territories.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1901"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/18",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Alaska becomes a state.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1959-01-03"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/2",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Louisiana Purchase adds about 530 million acres, the largest single addition to the public domain.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1803"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/3",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "A cession from Spain adds Florida and neighbouring lands.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1819"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/4",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Oregon Compromise with Britain adds about 183 million acres in the Pacific Northwest.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1846"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/5",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Mexican Cession follows the Treaty of Guadalupe Hidalgo that ended the war with Mexico.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1848"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/6",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The federal government buys land claims from the state of Texas.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1850"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/7",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "James Gadsden and Antonio López de Santa Anna sign the treaty for the Gadsden Purchase.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1853-12-30"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/8",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The U.S. Senate ratifies a revised Gadsden treaty: 29,670 square miles for $10 million.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1854-04-25"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/9",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Guano Islands Act begins the acquisition of insular, unincorporated territories.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1856"
    }
   },
   {
@@ -77861,6 +78169,195 @@
     },
     {
      "@id": "https://github.com/john1hsu/usa-graph/id/telephone/timeline/9"
+    }
+   ]
+  },
+  {
+   "@id": "us:territorial-expansion-of-the-united-states",
+   "@type": "uso:Concept",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/territorial-expansion-of-the-united-states/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/territorial-expansion-of-the-united-states/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/territorial-expansion-of-the-united-states/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/territorial-expansion-of-the-united-states/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/territorial-expansion-of-the-united-states/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/territorial-expansion-of-the-united-states/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/territorial-expansion-of-the-united-states/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/territorial-expansion-of-the-united-states/s8"
+    }
+   ],
+   "rdfs:label": "Territorial expansion of the United States",
+   "schema:startDate": {
+    "@type": "xsd:gYear",
+    "@value": "1781"
+   },
+   "skos:altLabel": [
+    "American territorial expansion",
+    "U.S. territorial expansion",
+    "territorial acquisitions of the United States",
+    "westward and overseas expansion"
+   ],
+   "skos:broader": {
+    "@id": "us:history-of-the-united-states"
+   },
+   "skos:definition": "The process by which the United States grew from the thirteen original states into a continental and overseas power, acquiring European, Mexican, Texan and Russian claims by cession, purchase, treaty and war between 1781 and 1867, taking Native nations' lands through treaties, removal and conquest, and adding island territories such as Hawaii, Puerto Rico, Guam and the Philippines from 1856 to 1898.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/scheme/early-republic-and-expansion"
+   },
+   "skos:prefLabel": "Territorial expansion of the United States",
+   "skos:related": [
+    {
+     "@id": "us:adams-onis-treaty"
+    },
+    {
+     "@id": "us:alaska-purchase"
+    },
+    {
+     "@id": "us:american-frontier"
+    },
+    {
+     "@id": "us:anti-imperialist-league"
+    },
+    {
+     "@id": "us:dawes-act"
+    },
+    {
+     "@id": "us:gadsden-purchase"
+    },
+    {
+     "@id": "us:guano-islands-act"
+    },
+    {
+     "@id": "us:hawaii"
+    },
+    {
+     "@id": "us:indian-removal-act"
+    },
+    {
+     "@id": "us:louisiana-purchase"
+    },
+    {
+     "@id": "us:mexican-american-war"
+    },
+    {
+     "@id": "us:oregon-treaty"
+    },
+    {
+     "@id": "us:overthrow-of-the-hawaiian-kingdom"
+    },
+    {
+     "@id": "us:puerto-rico"
+    },
+    {
+     "@id": "us:spanish-american-war"
+    },
+    {
+     "@id": "us:texas-annexation"
+    },
+    {
+     "@id": "us:the-west"
+    },
+    {
+     "@id": "us:treaty-of-guadalupe-hidalgo"
+    }
+   ],
+   "uso:affected": {
+    "@id": "us:native-americans"
+   },
+   "uso:domain": "early-republic-and-expansion",
+   "uso:evidenceStatus": "interpretive",
+   "uso:file": "articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md",
+   "uso:influencedBy": {
+    "@id": "us:manifest-destiny"
+   },
+   "uso:ledTo": [
+    {
+     "@id": "us:insular-cases"
+    },
+    {
+     "@id": "us:philippine-american-war"
+    }
+   ],
+   "uso:level": "introductory",
+   "uso:misconception": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/misconception"
+   },
+   "uso:requires": {
+    "@id": "us:treaty-of-paris-1783"
+   },
+   "uso:timelineEntry": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/12"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/13"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/14"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/15"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/16"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/17"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/18"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states/timeline/9"
     }
    ]
   },
