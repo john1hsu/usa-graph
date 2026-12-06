@@ -32755,6 +32755,299 @@
   ]
  },
  {
+  "id": "us:virginia",
+  "title": "Virginia",
+  "aliases": [
+   "Commonwealth of Virginia",
+   "State of Virginia"
+  ],
+  "type": "State",
+  "domain": "states-and-territories",
+  "level": "introductory",
+  "evidenceStatus": "established",
+  "file": "articles/states-and-territories/virginia.md",
+  "created": "2026-12-06",
+  "summary": "A U.S. state built on the homelands of the Powhatan, Monacan and other Native nations, where English colonists arrived at Jamestown in 1607, the first representative assembly in English America met in 1619 and enslaved Africans were sold the same year; it adopted the Virginia Declaration of Rights in 1776, ratified the Constitution on June 25, 1788, seceded in 1861 and led \"massive resistance\" to school desegregation in the 1950s.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "us:united-states"
+   },
+   {
+    "predicate": "skos:broader",
+    "object": "us:thirteen-colonies"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:colony-of-virginia"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:jamestown"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:chesapeake-bay"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:powhatan"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:pocahontas"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:opechancanough"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:anglo-powhatan-wars"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:pamunkey-indian-tribe"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:monacan-indian-nation"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:virginia-general-assembly"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:first-africans-in-virginia"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:slavery-in-the-united-states"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:african-americans"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:native-americans"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:virginia-declaration-of-rights"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:george-mason"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:declaration-of-independence"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:bill-of-rights"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:virginia-ratifying-convention"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:united-states-constitution"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:james-madison"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:virginia-convention-of-1861"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:american-civil-war"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:confederate-states-of-america"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:racial-integrity-act-of-1924"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:loving-v-virginia"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:massive-resistance"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:brown-v-board-of-education"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:griffin-v-county-school-board-of-prince-edward-county"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:pennsylvania"
+   },
+   {
+    "predicate": "uso:locatedIn",
+    "object": "us:united-states",
+    "source": "s9",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:ledTo",
+    "object": "us:west-virginia",
+    "source": "s7",
+    "confidence": "medium"
+   }
+  ],
+  "start": "1788-06-25",
+  "end": null,
+  "review": [
+   {
+    "question": "Why is 1619 a key year in both Virginia's democratic and its slave-holding history?",
+    "answer": "In 1619 the House of Burgesses was established at Jamestown, the origin of the General Assembly that calls itself the oldest continuous law-making body in the New World; the same summer the White Lion sold more than 20 captive Africans at Old Point Comfort, the first enslaved Africans recorded in English Virginia."
+   },
+   {
+    "question": "How did the Virginia Declaration of Rights shape the nation, and what contradiction did it contain?",
+    "answer": "Adopted on June 12, 1776, and drafted mainly by George Mason, it influenced the second sentence of the Declaration of Independence and the federal Bill of Rights. Yet its authors enslaved people, and the final text added the phrase \"when they enter into a state of society,\" wording that scholars ask whether was meant to exclude enslaved Virginians."
+   },
+   {
+    "question": "Why did Virginia's convention reject secession on April 4, 1861, but adopt it on April 17?",
+    "answer": "The convention had a Unionist majority, but the fall of Fort Sumter and Lincoln's April 15 call for 75,000 volunteers turned momentum toward secession, which passed 88 to 55; most western delegates voted no, and their break with Richmond led to the creation of West Virginia."
+   },
+   {
+    "question": "What was massive resistance and how did it end in the courts?",
+    "answer": "It was a 1956 state policy, championed by Senator Harry F. Byrd Sr., to block desegregation after Brown v. Board of Education, including laws letting the governor close schools under federal orders. After schools in three cities were closed in 1958, state and federal courts struck the closings down on January 19, 1959; Prince Edward County kept its schools shut until the Supreme Court's 1964 Griffin ruling."
+   }
+  ],
+  "timeline": [
+   {
+    "date": "1607-05",
+    "event": "English colonists arrive in Tsenacommacah, where Wahunsunacock (Chief Powhatan) leads more than 30 tribes of about 15,000 people."
+   },
+   {
+    "date": "1614",
+    "event": "Pocahontas marries John Rolfe, bringing a temporary peace."
+   },
+   {
+    "date": "1619",
+    "event": "The House of Burgesses is established at Jamestown, the origin of today's General Assembly."
+   },
+   {
+    "date": "1619-08-25",
+    "event": "The White Lion reaches Old Point Comfort with Africans seized from the slave ship São João Bautista; '20. and odd' are bought for food."
+   },
+   {
+    "date": "1622-03-22",
+    "event": "Opechancanough's coordinated attack kills about 350–400 of some 1,200 colonists."
+   },
+   {
+    "date": "1646",
+    "event": "Opechancanough is captured and killed; a treaty begins confining Powhatan peoples to reservations."
+   },
+   {
+    "date": "1677",
+    "event": "A further treaty sets up reservations and yearly tribute to the English king."
+   },
+   {
+    "date": "1776-05-15",
+    "event": "The Virginia Convention instructs its delegates in Congress to declare independence."
+   },
+   {
+    "date": "1776-06-12",
+    "event": "The convention unanimously adopts the Virginia Declaration of Rights, drafted mainly by George Mason."
+   },
+   {
+    "date": "1788-06-25",
+    "event": "Virginia's ratifying convention approves the Constitution 89 to 79, after rejecting prior amendments 88 to 80."
+   },
+   {
+    "date": "1788-06-27",
+    "event": "The convention recommends a declaration of rights and 20 amendments to Congress."
+   },
+   {
+    "date": "1861-04-04",
+    "event": "The Virginia Convention, meeting since February 13, rejects secession 90 to 45."
+   },
+   {
+    "date": "1861-04-17",
+    "event": "After Fort Sumter and Lincoln's call for 75,000 volunteers, the convention adopts an Ordinance of Secession 88 to 55."
+   },
+   {
+    "date": "1861-05-23",
+    "event": "Voters ratify secession 125,950 to 20,373, with many western returns discarded."
+   },
+   {
+    "date": "1924",
+    "event": "The Racial Integrity Act recognizes only two racial classifications, white and colored, and registrar Walter Plecker uses it against Virginia Indians."
+   },
+   {
+    "date": "1956-02-25",
+    "event": "Senator Harry F. Byrd Sr. calls for massive resistance to school desegregation."
+   },
+   {
+    "date": "1958-09",
+    "event": "Governor Almond closes schools in Front Royal, Charlottesville and Norfolk, locking out nearly 13,000 students."
+   },
+   {
+    "date": "1959-01-19",
+    "event": "State and federal courts strike down the school closings."
+   },
+   {
+    "date": "1959-09",
+    "event": "Prince Edward County closes its public schools rather than desegregate."
+   },
+   {
+    "date": "1964-05-25",
+    "event": "The U.S. Supreme Court rules against Prince Edward County in Griffin, and the schools reopen."
+   },
+   {
+    "date": "1967",
+    "event": "Loving v. Virginia overturns the Racial Integrity Act."
+   },
+   {
+    "date": "1989",
+    "event": "Virginia recognizes the Monacan Indian Nation, bringing state-recognized tribes to eight."
+   },
+   {
+    "date": "2010",
+    "event": "Three more tribes are recognized, for eleven state-recognized tribes."
+   },
+   {
+    "date": "2020-04-01",
+    "event": "The census counts 8,631,393 Virginians."
+   }
+  ],
+  "misconception": {
+   "myth": "The first Africans brought to Virginia in 1619 were indentured servants, not enslaved people.",
+   "fact": "The National Park Service describes them as enslaved Africans from the kingdom of Ndongo, seized by English privateers from a Spanish slave ship and traded for food. Virginia's laws did not yet define slavery, so their formal legal status is unclear, but they arrived as captives sold by their captors, not as people who had signed indentures.",
+   "why": "Because Virginia law did not codify slavery until later, some accounts read the absence of a slave law as proof of voluntary servitude, which blurs how forced labor took root in English America."
+  },
+  "source_urls": [
+   "https://avalon.law.yale.edu/18th_century/ratva.asp",
+   "https://founders.archives.gov/documents/Madison/01-11-02-0113",
+   "https://www.commonwealth.virginia.gov/virginia-indians/",
+   "https://home.nps.gov/jame/learn/historyculture/chronology-of-powhatan-indian-activity.htm",
+   "https://www.nps.gov/articles/000/arrival-of-the-first-africans-in-1619.htm",
+   "https://vga.virginia.gov/about/virginias-legislature/",
+   "https://encyclopediavirginia.org/entries/virginia-convention-of-1861/",
+   "https://encyclopediavirginia.org/entries/massive-resistance/",
+   "https://www.census.gov/quickfacts/VA",
+   "https://www.archives.gov/founding-docs/virginia-declaration-of-rights",
+   "https://encyclopediavirginia.org/entries/the-virginia-declaration-of-rights/"
+  ]
+ },
+ {
   "id": "us:voting-rights-act-of-1965",
   "title": "Voting Rights Act of 1965",
   "aliases": [

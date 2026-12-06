@@ -28,6 +28,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1542 | Juan Rodríguez Cabrillo sails north along the coast as far as present-day Oregon. — [California](../articles/states-and-territories/california.md) |
 | 1562 | Diego Gutiérrez maps the bay as Bahia de Santa Maria. — [Chesapeake Bay](../articles/geography-and-environment/chesapeake-bay.md) |
 | 1606-04-10 | King James I grants the Virginia Company of London a royal charter to colonize Virginia. — [Jamestown Colony](../articles/colonial-and-revolutionary/jamestown.md) |
+| 1607-05 | English colonists arrive in Tsenacommacah, where Wahunsunacock (Chief Powhatan) leads more than 30 tribes of about 15,000 people. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1607-05-13 – 1699 | **[Jamestown Colony](../articles/colonial-and-revolutionary/jamestown.md)** (City) |
 | 1607-05-13 | 104 English men and boys choose a site on the James River and name it for the king. — [Jamestown Colony](../articles/colonial-and-revolutionary/jamestown.md) |
 | 1607-06-15 | The colonists finish the triangular James Fort. — [Jamestown Colony](../articles/colonial-and-revolutionary/jamestown.md) |
@@ -52,18 +53,22 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1612 | Smith's map of Virginia, labelling the Chesapeake and its Native towns, is published in England. — [Chesapeake Bay](../articles/geography-and-environment/chesapeake-bay.md) |
 | 1612 | William Strachey publishes the collected orders in London as For the Colony in Virginea Britannia. Lawes Divine, Morall and Martiall, &c. — [Lawes Divine, Morall and Martiall](../articles/colonial-and-revolutionary/lawes-divine-morall-and-martiall.md) |
 | 1613 | Jan (Juan) Rodrigues, a free Black sailor from Santo Domingo, sets up a trading post with the Lenape on Manhattan. — [New York City](../articles/regions-cities-and-landmarks/new-york-city.md) |
+| 1614 | Pocahontas marries John Rolfe, bringing a temporary peace. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1614-04 | Pocahontas marries John Rolfe, bringing a peace that lasts until 1622. — [Jamestown Colony](../articles/colonial-and-revolutionary/jamestown.md) |
 | 1616 | Epidemics brought by Europeans begin sweeping coastal New England; by 1619 they have killed up to 90 percent of the region's Native people. — [Thanksgiving](../articles/culture-and-arts/thanksgiving.md) |
 | 1616-05 | Dale sails for England; George Yeardley serves as deputy governor. — [Lawes Divine, Morall and Martiall](../articles/colonial-and-revolutionary/lawes-divine-morall-and-martiall.md) |
+| 1619 | The House of Burgesses is established at Jamestown, the origin of today's General Assembly. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1619 | The first documented Africans are forcibly brought to Virginia to work the tobacco fields. — [Jamestown Colony](../articles/colonial-and-revolutionary/jamestown.md) |
 | 1619 | Virginia brings in its first enslaved African laborers; tobacco comes to dominate the Chesapeake economy. — [Economic history of the United States](../articles/economy-and-work/economic-history-of-the-united-states.md) |
 | 1619-04-18 | George Yeardley arrives as governor under the company's reformed charter, ending government under the Lawes. — [Lawes Divine, Morall and Martiall](../articles/colonial-and-revolutionary/lawes-divine-morall-and-martiall.md) |
 | 1619-07-30 | Governor George Yeardley convenes the first representative legislative assembly in English America. — [Jamestown Colony](../articles/colonial-and-revolutionary/jamestown.md) |
 | 1619-07-30 | The first General Assembly meets at Jamestown and begins making laws for the colony's civilian government. — [Lawes Divine, Morall and Martiall](../articles/colonial-and-revolutionary/lawes-divine-morall-and-martiall.md) |
 | 1619-08 | The English privateer White Lion lands about twenty captive Africans at Point Comfort, Virginia, and sells them for food. — [Slavery in the United States](../articles/society-and-people/slavery-in-the-united-states.md) |
+| 1619-08-25 | The White Lion reaches Old Point Comfort with Africans seized from the slave ship São João Bautista; '20. and odd' are bought for food. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1619-08-25 | The privateer White Lion brings captive Africans from the kingdom of Ndongo to Old Point Comfort, Virginia. — [African Americans](../articles/society-and-people/african-americans.md) |
 | 1621 | Wampanoag leader Ousamequin (Massasoit) and about 90 men join the Plymouth colonists for a three-day harvest gathering, probably in late September or early October. — [Thanksgiving](../articles/culture-and-arts/thanksgiving.md) |
 | 1622-03-22 | Opechancanough's coordinated attack kills 350 to 400 of about 1,200 colonists; Jamestown itself is warned and spared. — [Jamestown Colony](../articles/colonial-and-revolutionary/jamestown.md) |
+| 1622-03-22 | Opechancanough's coordinated attack kills about 350–400 of some 1,200 colonists. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1624 | Virginia's Ancient Planters describe the famine, including cannibalism, in a report commissioned by the General Assembly. — [Starving Time of 1609–1610](../articles/colonial-and-revolutionary/starving-time.md) |
 | 1624-05-24 | The Crown revokes the Virginia Company's charter and Virginia becomes a royal colony. — [Jamestown Colony](../articles/colonial-and-revolutionary/jamestown.md) |
 | 1625 | The first enslaved Africans arrive in New Amsterdam to labor for the Dutch West India Company. — [New York City](../articles/regions-cities-and-landmarks/new-york-city.md) |
@@ -74,12 +79,14 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1638 | Swedes and Finns found New Sweden on the Delaware River, among Lenape communities already living on both banks. — [Pennsylvania](../articles/states-and-territories/pennsylvania.md) |
 | 1641 | Sir Edward Coke's Second Institutes equates "law of the land" with "due process of law," shaping the founders' understanding. — [Due process](../articles/rights-and-law/due-process.md) |
 | 1644-02-25 | Eleven enslaved men are freed and granted farmland north of New Amsterdam. — [New York City](../articles/regions-cities-and-landmarks/new-york-city.md) |
+| 1646 | Opechancanough is captured and killed; a treaty begins confining Powhatan peoples to reservations. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1662 | Virginia makes slavery hereditary by law; Maryland follows in 1663. — [Chesapeake Bay](../articles/geography-and-environment/chesapeake-bay.md) |
 | 1662-12 | Virginia's General Assembly rules that a child is enslaved or free according to the mother's status, making slavery hereditary. — [Slavery in the United States](../articles/society-and-people/slavery-in-the-united-states.md) |
 | 1664 | The English seize the Dutch colony and rename the town New York after James, Duke of York. — [New York City](../articles/regions-cities-and-landmarks/new-york-city.md) |
 | 1673 | French explorer Louis Jolliet notes the low divide at Chicago between the Great Lakes and Mississippi drainage systems. — [Chicago](../articles/regions-cities-and-landmarks/chicago.md) |
 | 1673 | Louis Jolliet and the Jesuit Jacques Marquette travel the river for France. — [Mississippi River](../articles/geography-and-environment/mississippi-river.md) |
 | 1676-09 | Followers of Nathaniel Bacon burn Jamestown during Bacon's Rebellion. — [Jamestown Colony](../articles/colonial-and-revolutionary/jamestown.md) |
+| 1677 | A further treaty sets up reservations and yearly tribute to the English king. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1681-03-04 | Charles II grants William Penn the Charter of Pennsylvania, settling a debt owed to Penn's father. — [Pennsylvania](../articles/states-and-territories/pennsylvania.md) |
 | 1682-10 | Penn arrives on the Welcome; Philadelphia is laid out as the capital. — [Pennsylvania](../articles/states-and-territories/pennsylvania.md) |
 | 1682-10-28 | **[Philadelphia](../articles/regions-cities-and-landmarks/philadelphia.md)** (City) |
@@ -171,9 +178,11 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1776 | The Domínguez–Escalante expedition fords the river at the Crossing of the Fathers, now beneath Lake Powell. — [Colorado River](../articles/geography-and-environment/colorado-river.md) |
 | 1776-01-01 | The Continental Union (Grand Union) flag, with British crosses in its canton, flies over Washington's camp in Massachusetts. — [Betsy Ross flag myth](../articles/symbols-and-national-identity/betsy-ross-flag-myth.md) |
 | 1776-04-06 | Congress opens American ports to the ships of all nations except Britain. — [Second Continental Congress](../articles/colonial-and-revolutionary/second-continental-congress.md) |
+| 1776-05-15 | The Virginia Convention instructs its delegates in Congress to declare independence. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1776-06-07 | Congress receives Richard Henry Lee's resolution for independence. — [Second Continental Congress](../articles/colonial-and-revolutionary/second-continental-congress.md) |
 | 1776-06-07 | Richard Henry Lee of Virginia moves in Congress that the colonies are, and ought to be, free and independent states. — [Declaration of Independence](../articles/colonial-and-revolutionary/declaration-of-independence.md) |
 | 1776-06-11 | After the Lee Resolution, the Second Continental Congress appoints a committee, one member per colony, to plan a confederation. — [Articles of Confederation](../articles/colonial-and-revolutionary/articles-of-confederation.md) |
+| 1776-06-12 | The convention unanimously adopts the Virginia Declaration of Rights, drafted mainly by George Mason. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1776-06-28 | The drafting committee presents Jefferson's draft, edited by Adams and Franklin, to Congress. — [Declaration of Independence](../articles/colonial-and-revolutionary/declaration-of-independence.md) |
 | 1776-07-01 | A first vote on Lee's resolution: nine colonies in favour, Pennsylvania and South Carolina opposed, Delaware deadlocked and New York abstaining. — [Declaration of Independence](../articles/colonial-and-revolutionary/declaration-of-independence.md) |
 | 1776-07-02 | Congress votes for independence. — [Second Continental Congress](../articles/colonial-and-revolutionary/second-continental-congress.md) |
@@ -348,7 +357,10 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1788-06-17 | New York's ratifying convention meets at Poughkeepsie with Antifederalists outnumbering Federalists by more than two to one. — [The Federalist Papers](../articles/constitution-and-government/federalist-papers.md) |
 | 1788-06-21 | New Hampshire becomes the ninth state to ratify, enough for the Constitution to take effect. — [Constitutional Convention](../articles/constitution-and-government/constitutional-convention.md) |
 | 1788-06-21 | New Hampshire becomes the ninth state to ratify, enough for the Constitution to take effect. — [United States Constitution](../articles/constitution-and-government/united-states-constitution.md) |
+| 1788-06-25 | **[Virginia](../articles/states-and-territories/virginia.md)** (State) |
+| 1788-06-25 | Virginia's ratifying convention approves the Constitution 89 to 79, after rejecting prior amendments 88 to 80. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1788-06-25 | Virginia's ratifying convention approves the Constitution, 89 to 79, after Madison answers Patrick Henry. — [James Madison](../articles/presidents-and-founders/james-madison.md) |
+| 1788-06-27 | The convention recommends a declaration of rights and 20 amendments to Congress. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1788-07-26 | New York ratifies the Constitution by a vote of 30 to 27, after New Hampshire and Virginia have already ratified. — [The Federalist Papers](../articles/constitution-and-government/federalist-papers.md) |
 | 1788-08-16 | Newspaper reprinting of the essays that first appeared in the second volume ends. — [The Federalist Papers](../articles/constitution-and-government/federalist-papers.md) |
 | 1789 | The Articles cease to be in force as government under the Constitution begins. — [Articles of Confederation](../articles/colonial-and-revolutionary/articles-of-confederation.md) |
@@ -895,10 +907,13 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1861-03-01 | The Provisional Confederate Government accepts Texas as a Confederate state. — [Texas](../articles/states-and-territories/texas.md) |
 | 1861-03-04 | Abraham Lincoln's first inaugural address argues that Court rulings bind the parties but should not irrevocably fix national policy. — [Judicial review](../articles/constitution-and-government/judicial-review.md) |
 | 1861-03-04 | Inaugurated after seven Southern states had seceded. — [Abraham Lincoln](../articles/presidents-and-founders/abraham-lincoln.md) |
+| 1861-04-04 | The Virginia Convention, meeting since February 13, rejects secession 90 to 45. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1861-04-12 – 1865-04-09 | **[American Civil War](../articles/civil-war-and-reconstruction/american-civil-war.md)** (Conflict) |
 | 1861-04-12 | At Fort Sumter, Doubleday aims the first U.S. shot fired back at Confederate batteries. — [Abner Doubleday baseball myth](../articles/culture-and-arts/abner-doubleday-baseball-myth.md) |
 | 1861-04-12 | Confederate forces fire on Fort Sumter in Charleston Harbor; it surrenders the next day and Lincoln calls for 75,000 volunteers. — [American Civil War](../articles/civil-war-and-reconstruction/american-civil-war.md) |
+| 1861-04-17 | After Fort Sumter and Lincoln's call for 75,000 volunteers, the convention adopts an Ordinance of Secession 88 to 55. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1861-05 | At Fort Monroe, General Benjamin Butler begins receiving people fleeing slavery as "contraband of war." — [American Civil War](../articles/civil-war-and-reconstruction/american-civil-war.md) |
+| 1861-05-23 | Voters ratify secession 125,950 to 20,373, with many western returns discarded. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1861-10-24 | The first transcontinental telegraph line is completed, and the Pony Express soon shuts down. — [Electric telegraph](../articles/science-and-innovation/telegraph.md) |
 | 1862 | Arrives at Port Royal, South Carolina, to serve the Union Army as a scout, spy, cook and nurse. — [Harriet Tubman](../articles/people-who-shaped-america/harriet-tubman.md) |
 | 1862 | Congress passes the Homestead Act, offering 160-acre claims to settlers who live on and improve the land for five years. — [The West](../articles/regions-cities-and-landmarks/the-west.md) |
@@ -1566,6 +1581,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1924 | Ma Rainey records "See See Rider Blues" with Louis Armstrong and Fletcher Henderson. — [Blues](../articles/culture-and-arts/blues.md) |
 | 1924 | The Immigration Act of 1924 sets national-origins quotas based on the 1890 census and bars immigration from Asia. — [Immigration to the United States](../articles/society-and-people/immigration-to-the-united-states.md) |
 | 1924 | The Immigration Act of 1924 sets national-origins quotas that favor northern and western Europe and bar Asian immigrants. — [Immigration and Nationality Act of 1965](../articles/society-and-people/immigration-and-nationality-act-of-1965.md) |
+| 1924 | The Racial Integrity Act recognizes only two racial classifications, white and colored, and registrar Walter Plecker uses it against Virginia Indians. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1924 | The conference adds 'of America'. — [Pledge of Allegiance](../articles/symbols-and-national-identity/pledge-of-allegiance.md) |
 | 1924-06-02 | The Indian Citizenship Act makes Native Americans born in the United States citizens; about 40 percent had not been citizens before. — [Native Americans](../articles/native-nations/native-americans.md) |
 | 1924-06-24 | The Indian Citizenship Act makes Native Americans U.S. citizens. — [Fourteenth Amendment](../articles/rights-and-law/fourteenth-amendment.md) |
@@ -1988,6 +2004,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1956-01-30 | Segregationists bomb King's house. — [Montgomery bus boycott](../articles/cold-war-and-civil-rights/montgomery-bus-boycott.md) |
 | 1956-02-01 | Fred Gray and Charles D. Langford file Browder v. Gayle in federal court. — [Montgomery bus boycott](../articles/cold-war-and-civil-rights/montgomery-bus-boycott.md) |
 | 1956-02-22 | Arrested and fingerprinted again during the boycott. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
+| 1956-02-25 | Senator Harry F. Byrd Sr. calls for massive resistance to school desegregation. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1956-03 | The State Department sends Dizzy Gillespie on the first of its Cold War jazz-ambassador tours. — [Jazz](../articles/culture-and-arts/jazz.md) |
 | 1956-03-12 | The Southern Manifesto denouncing the decision is introduced in Congress. — [Brown v. Board of Education](../articles/cold-war-and-civil-rights/brown-v-board-of-education.md) |
 | 1956-03-22 | King is convicted under a 1921 anti-boycott law and fined $500 or 386 days in jail. — [Montgomery bus boycott](../articles/cold-war-and-civil-rights/montgomery-bus-boycott.md) |
@@ -2022,6 +2039,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1958-05 | Ernest Green becomes the first Black student to graduate from Central High. — [Desegregation of Little Rock Central High School](../articles/cold-war-and-civil-rights/desegregation-of-little-rock-central-high-school.md) |
 | 1958-05-12 | Canada and the United States formally establish NORAD, the binational air defense command. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1958-07-07 | President Eisenhower signs the Alaska Statehood Act after House passage on May 28 and Senate passage on June 30. — [Alaska](../articles/states-and-territories/alaska.md) |
+| 1958-09 | Governor Almond closes schools in Front Royal, Charlottesville and Norfolk, locking out nearly 13,000 students. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1958-09-29 | In Cooper v. Aaron all nine justices declare the federal judiciary supreme in expounding the Constitution and reject Arkansas's resistance to desegregation. — [Judicial review](../articles/constitution-and-government/judicial-review.md) |
 | 1959 | Alaska and Hawaii join the Union with voting ages of 19 and 20. — [Twenty-sixth Amendment](../articles/democracy-and-elections/twenty-sixth-amendment.md) |
 | 1959 | The introduced oyster parasite MSX appears in the bay. — [Chesapeake Bay](../articles/geography-and-environment/chesapeake-bay.md) |
@@ -2030,11 +2048,13 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1959-01-03 | Alaska becomes a state. — [United States](../articles/states-and-territories/united-states.md) |
 | 1959-01-03 | Eisenhower proclaims Alaska's admission as the forty-ninth state. — [Alaska](../articles/states-and-territories/alaska.md) |
 | 1959-01-12 | Berry Gordy Jr. founds Tamla Records, soon joined by the Motown label. — [Detroit](../articles/regions-cities-and-landmarks/detroit.md) |
+| 1959-01-19 | State and federal courts strike down the school closings. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1959-03-18 | President Eisenhower signs the statehood act passed by Congress. — [Hawaii](../articles/states-and-territories/hawaii.md) |
 | 1959-06-26 | Prince Edward County, Virginia, cuts off public school funding rather than desegregate. — [Brown v. Board of Education](../articles/cold-war-and-civil-rights/brown-v-board-of-education.md) |
 | 1959-08-21 | **[Hawaii](../articles/states-and-territories/hawaii.md)** (State) |
 | 1959-08-21 | Eisenhower proclaims Hawaii the fiftieth state, after island voters accept statehood in a June referendum. — [Hawaii](../articles/states-and-territories/hawaii.md) |
 | 1959-08-21 | Hawaii becomes the fiftieth state. — [United States](../articles/states-and-territories/united-states.md) |
+| 1959-09 | Prince Edward County closes its public schools rather than desegregate. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1960 | Discussions in Princeton's experimental gravitation research group plant the idea of ranging to a reflector on the Moon. — [Lunar Laser Ranging Experiment](../articles/science-and-innovation/lunar-laser-ranging-experiment.md) |
 | 1960-01 | N.C. A&T freshman Joseph McNeil suggests the sit-in tactic to three classmates. — [Greensboro sit-ins](../articles/cold-war-and-civil-rights/greensboro-sit-ins.md) |
 | 1960-02-01 – 1960-07-25 | **[Greensboro sit-ins](../articles/cold-war-and-civil-rights/greensboro-sit-ins.md)** (Event) |
@@ -2087,6 +2107,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1964-03-27 | Underwater landslides collapse the Valdez waterfront and send waves into Seward, Whittier and Chenega; the Turnagain Heights slide destroys about 75 homes in Anchorage. — [1964 Alaska earthquake](../articles/geography-and-environment/1964-alaska-earthquake.md) |
 | 1964-03-28 | President Johnson declares Alaska a disaster area and directs federal agencies and the military to assist. — [1964 Alaska earthquake](../articles/geography-and-environment/1964-alaska-earthquake.md) |
 | 1964-04-02 | Executive Order 11150 creates the Federal Reconstruction and Development Planning Commission for Alaska. — [1964 Alaska earthquake](../articles/geography-and-environment/1964-alaska-earthquake.md) |
+| 1964-05-25 | The U.S. Supreme Court rules against Prince Edward County in Griffin, and the schools reopen. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1964-06-15 | **[Reynolds v. Sims](../articles/democracy-and-elections/reynolds-v-sims.md)** (CourtCase) |
 | 1964-06-15 | The Court decides Reynolds 8 to 1 along with companion cases from New York, Maryland, Virginia, Delaware and Colorado. — [Reynolds v. Sims](../articles/democracy-and-elections/reynolds-v-sims.md) |
 | 1964-06-21 | Mississippi Freedom Summer begins; James Chaney, Andrew Goodman and Michael Schwerner are murdered by Klansmen in Neshoba County. — [Civil rights movement](../articles/cold-war-and-civil-rights/civil-rights-movement.md) |
@@ -2131,6 +2152,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1966 | The Veterans Readjustment Benefits Act provides education benefits and home and farm loans for Vietnam-era veterans. — [Servicemen's Readjustment Act of 1944](../articles/cold-war-and-civil-rights/servicemens-readjustment-act-of-1944.md) |
 | 1966-06-16 | Stokely Carmichael of SNCC makes Black Power a public slogan at a rally in Greenwood, Mississippi. — [Civil rights movement](../articles/cold-war-and-civil-rights/civil-rights-movement.md) |
 | 1966-08-26 | The Chicago Freedom Movement reaches an open-housing summit agreement with city officials and lenders. — [Civil rights movement](../articles/cold-war-and-civil-rights/civil-rights-movement.md) |
+| 1967 | Loving v. Virginia overturns the Racial Integrity Act. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1967 | Melvin Fowler begins excavating Cahokia's Mound 72, where a burial holds a cache of 15 polished chunkey stones. — [Chunkey](../articles/native-nations/chunkey.md) |
 | 1967 | The West Coast/Alaska Tsunami Warning Center is founded at Palmer because of the earthquake (renamed the National Tsunami Warning Center in 2013). — [1964 Alaska earthquake](../articles/geography-and-environment/1964-alaska-earthquake.md) |
 | 1967-02-01 | Under the 1966 amendments, farmworkers are covered by the federal minimum for the first time, at $1.00 an hour. — [Minimum wage](../articles/economy-and-work/minimum-wage.md) |
@@ -2268,6 +2290,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1988-10-21 | Congress agrees to H. Con. Res. 331, acknowledging the contributions of the Iroquois Confederacy and other Indian nations to the formation of the United States. — [Haudenosaunee](../articles/native-nations/haudenosaunee.md) |
 | 1989 | The Canada–United States Free Trade Agreement takes effect; NAFTA, adding Mexico, follows in 1994. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 1989 | The wampum belts taken in 1890 are returned to the Onondaga Nation. — [Haudenosaunee](../articles/native-nations/haudenosaunee.md) |
+| 1989 | Virginia recognizes the Monacan Indian Nation, bringing state-recognized tribes to eight. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 1989-06-21 | In Texas v. Johnson the Supreme Court holds that burning a flag in political protest is protected expression. — [National symbols of the United States](../articles/symbols-and-national-identity/national-symbols-of-the-united-states.md) |
 | 1989-11 | The Berlin Wall falls, and Communist rule collapses across Eastern Europe. — [Cold War](../articles/cold-war-and-civil-rights/cold-war.md) |
 | 1990 | Huffman Prairie Flying Field is designated a National Historic Landmark. — [Huffman Prairie Flying Field](../articles/science-and-innovation/huffman-prairie.md) |
@@ -2395,6 +2418,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 2009-12-24 | The Senate passes H.R. 3590, as amended, by 60 to 39. — [Affordable Care Act](../articles/contemporary-america/affordable-care-act.md) |
 | 2010 | McDonald v. City of Chicago applies the Second Amendment to the states. — [Bill of Rights](../articles/rights-and-law/bill-of-rights.md) |
 | 2010 | Shelby County, Alabama, sues the Attorney General in federal court in Washington, D.C., to have Sections 4(b) and 5 declared unconstitutional. — [Shelby County v. Holder](../articles/democracy-and-elections/shelby-county-v-holder.md) |
+| 2010 | Three more tribes are recognized, for eleven state-recognized tribes. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 2010 | University of Maryland archaeologists and local volunteers survey the massacre site with metal detectors. — [Lattimer massacre](../articles/economy-and-work/lattimer-massacre.md) |
 | 2010-03-21 | The House agrees to the Senate amendments, 219 to 212, with no Republican votes in favor. — [Affordable Care Act](../articles/contemporary-america/affordable-care-act.md) |
 | 2010-03-23 | **[Affordable Care Act](../articles/contemporary-america/affordable-care-act.md)** (Law) |
@@ -2494,6 +2518,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 2020-04-01 | The census counts 576,851 residents, the fewest of any state. — [Wyoming](../articles/states-and-territories/wyoming.md) |
 | 2020-04-01 | The census counts 639,111 residents. — [Detroit](../articles/regions-cities-and-landmarks/detroit.md) |
 | 2020-04-01 | The census counts 733,391 residents. — [Alaska](../articles/states-and-territories/alaska.md) |
+| 2020-04-01 | The census counts 8,631,393 Virginians. — [Virginia](../articles/states-and-territories/virginia.md) |
 | 2020-04-01 | The census counts 8,804,190 residents, the city's highest total ever. — [New York City](../articles/regions-cities-and-landmarks/new-york-city.md) |
 | 2020-04-30 | The administration launches Operation Warp Speed to speed development of a vaccine. — [COVID-19 pandemic in the United States](../articles/contemporary-america/covid-19-pandemic-in-the-united-states.md) |
 | 2020-05-08 | BLS reports April unemployment of 14.7 percent and a loss of 20.5 million payroll jobs. — [COVID-19 pandemic in the United States](../articles/contemporary-america/covid-19-pandemic-in-the-united-states.md) |

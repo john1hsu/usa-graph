@@ -2817,6 +2817,23 @@ Every review question (with its answer) and every myth-versus-fact in the graph,
 - **Q:** How do Native nations fit into the U.S. political system today?
   **A:** The 575 federally recognized tribes hold inherent rights of self-government (tribal sovereignty) and a government-to-government relationship with the United States, alongside the federal government, the fifty states, the District of Columbia and the territories.
 
+### [Virginia](../articles/states-and-territories/virginia.md) — State
+
+| Myth | Fact |
+|---|---|
+| The first Africans brought to Virginia in 1619 were indentured servants, not enslaved people. | The National Park Service describes them as enslaved Africans from the kingdom of Ndongo, seized by English privateers from a Spanish slave ship and traded for food. Virginia's laws did not yet define slavery, so their formal legal status is unclear, but they arrived as captives sold by their captors, not as people who had signed indentures. |
+
+**Why it matters:** Because Virginia law did not codify slavery until later, some accounts read the absence of a slave law as proof of voluntary servitude, which blurs how forced labor took root in English America.
+
+- **Q:** Why is 1619 a key year in both Virginia's democratic and its slave-holding history?
+  **A:** In 1619 the House of Burgesses was established at Jamestown, the origin of the General Assembly that calls itself the oldest continuous law-making body in the New World; the same summer the White Lion sold more than 20 captive Africans at Old Point Comfort, the first enslaved Africans recorded in English Virginia.
+- **Q:** How did the Virginia Declaration of Rights shape the nation, and what contradiction did it contain?
+  **A:** Adopted on June 12, 1776, and drafted mainly by George Mason, it influenced the second sentence of the Declaration of Independence and the federal Bill of Rights. Yet its authors enslaved people, and the final text added the phrase "when they enter into a state of society," wording that scholars ask whether was meant to exclude enslaved Virginians.
+- **Q:** Why did Virginia's convention reject secession on April 4, 1861, but adopt it on April 17?
+  **A:** The convention had a Unionist majority, but the fall of Fort Sumter and Lincoln's April 15 call for 75,000 volunteers turned momentum toward secession, which passed 88 to 55; most western delegates voted no, and their break with Richmond led to the creation of West Virginia.
+- **Q:** What was massive resistance and how did it end in the courts?
+  **A:** It was a 1956 state policy, championed by Senator Harry F. Byrd Sr., to block desegregation after Brown v. Board of Education, including laws letting the governor close schools under federal orders. After schools in three cities were closed in 1958, state and federal courts struck the closings down on January 19, 1959; Prince Edward County kept its schools shut until the Supreme Court's 1964 Griffin ruling.
+
 ### [Wyoming](../articles/states-and-territories/wyoming.md) — State
 
 | Myth | Fact |

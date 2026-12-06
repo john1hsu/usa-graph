@@ -1,13 +1,13 @@
 # Graph statistics
 
-- Articles (nodes written): **181**
-- Frontier nodes (referenced, unwritten): **1196**
-- Asserted edges: **3509** (typed + evidenced: **934**)
-- Asserted triples: **31411**; inferred by OWL-RL: **8277**
-- Citations: **1746**
-- Review questions: **634**; timeline entries: **2382**; myths debunked: **181**
+- Articles (nodes written): **182**
+- Frontier nodes (referenced, unwritten): **1201**
+- Asserted edges: **3543** (typed + evidenced: **936**)
+- Asserted triples: **31652**; inferred by OWL-RL: **8350**
+- Citations: **1757**
+- Review questions: **638**; timeline entries: **2406**; myths debunked: **182**
 - Weakly connected components: **1**
-- Communities (Louvain): **15**; max k-core: **8**
+- Communities (Louvain): **14**; max k-core: **8**
 
 ## Most central nodes
 
@@ -15,34 +15,34 @@ PageRank = authority; betweenness = bridges between areas.
 
 | Node | PageRank | Betweenness | Written |
 |---|---|---|---|
-| `us:slavery-in-the-united-states` | 0.0028 | 0.0949 | yes |
-| `us:united-states-constitution` | 0.0025 | 0.0221 | yes |
-| `us:united-states-congress` | 0.0024 | 0.0684 | yes |
-| `us:fourteenth-amendment` | 0.0023 | 0.0354 | yes |
-| `us:united-states` | 0.0021 | 0.1399 | yes |
-| `us:native-americans` | 0.0021 | 0.0799 | yes |
-| `us:african-americans` | 0.0020 | 0.0615 | yes |
-| `us:american-civil-war` | 0.0018 | 0.0419 | yes |
-| `us:supreme-court-of-the-united-states` | 0.0017 | 0.0386 | yes |
-| `us:franklin-d-roosevelt` | 0.0017 | 0.0483 | yes |
-| `us:jim-crow-laws` | 0.0016 | 0.0250 | yes |
-| `us:articles-of-confederation` | 0.0015 | 0.0082 | yes |
-| `us:thirteenth-amendment` | 0.0015 | 0.0073 | yes |
-| `us:new-deal` | 0.0015 | 0.0339 | yes |
-| `us:presidency-of-the-united-states` | 0.0015 | 0.0187 | yes |
+| `us:slavery-in-the-united-states` | 0.0028 | 0.0910 | yes |
+| `us:united-states-constitution` | 0.0026 | 0.0229 | yes |
+| `us:united-states-congress` | 0.0024 | 0.0671 | yes |
+| `us:fourteenth-amendment` | 0.0023 | 0.0337 | yes |
+| `us:united-states` | 0.0022 | 0.1423 | yes |
+| `us:native-americans` | 0.0021 | 0.0806 | yes |
+| `us:african-americans` | 0.0020 | 0.0625 | yes |
+| `us:american-civil-war` | 0.0018 | 0.0426 | yes |
+| `us:supreme-court-of-the-united-states` | 0.0017 | 0.0371 | yes |
+| `us:franklin-d-roosevelt` | 0.0017 | 0.0477 | yes |
+| `us:jim-crow-laws` | 0.0016 | 0.0237 | yes |
+| `us:articles-of-confederation` | 0.0015 | 0.0081 | yes |
+| `us:thirteenth-amendment` | 0.0015 | 0.0072 | yes |
+| `us:new-deal` | 0.0015 | 0.0334 | yes |
+| `us:declaration-of-independence` | 0.0015 | 0.0102 | yes |
 
 ## Communities
 
-1. `us:african-burial-ground-national-monument`, `us:albany-plan`, `us:american-bison`, `us:american-legion`, `us:american-revolutionary-war`, `us:anti-slavery-record`, `us:bald-eagle`, `us:battle-of-oriskany`, `us:battle-of-saratoga`, `us:battle-of-the-capes`, `us:battles-of-lexington-and-concord`, `us:benjamin-franklin` …
-2. `us:1906-san-francisco-earthquake`, `us:1964-alaska-earthquake`, `us:act-for-the-government-and-protection-of-indians`, `us:alaska`, `us:alaska-anti-discrimination-act-of-1945`, `us:alaska-native-claims-settlement-act`, `us:alaska-purchase`, `us:alaska-statehood-act`, `us:aleutian-islands-campaign`, `us:aleutian-trench`, `us:alutiiq`, `us:american-exceptionalism` …
-3. `us:a-philip-randolph`, `us:adkins-v-childrens-hospital`, `us:afl-cio`, `us:agricultural-adjustment-act`, `us:agriculture-in-the-united-states`, `us:alexander-hamilton`, `us:american-federation-of-labor`, `us:american-recovery-and-reinvestment-act-of-2009`, `us:american-relief-administration`, `us:anthracite-coal-strike-of-1902`, `us:assistant-secretary-of-the-navy`, `us:banking-act-of-1933` …
-4. `us:act-prohibiting-importation-of-slaves`, `us:annapolis-convention`, `us:anthony-kennedy`, `us:anti-federalists`, `us:articles-of-confederation`, `us:baker-v-nelson`, `us:barron-v-baltimore`, `us:benjamin-r-curtis`, `us:bill-of-rights`, `us:census-and-apportionment`, `us:checks-and-balances`, `us:chiafalo-v-washington` …
-5. `us:a-little-pretty-pocket-book`, `us:abner-doubleday`, `us:abner-doubleday-baseball-myth`, `us:abner-graves`, `us:abraham-g-mills`, `us:abraham-lincoln`, `us:albert-spalding`, `us:alexander-cartwright`, `us:alexander-graham-bell`, `us:alfred-vail`, `us:american-civil-war`, `us:american-national-identity` …
-6. `us:african-american-history`, `us:african-americans`, `us:african-methodist-episcopal-church`, `us:alabama`, `us:alabama-constitution-of-1901`, `us:avery-v-midland-county`, `us:baker-v-carr`, `us:baton-rouge-bus-boycott`, `us:bessie-smith`, `us:black-immigrants-in-the-united-states`, `us:black-power-movement`, `us:blues` …
-7. `us:alger-hiss`, `us:apollo-11`, `us:apollo-program`, `us:army-mccarthy-hearings`, `us:arthur-vandenberg`, `us:aviation-in-the-united-states`, `us:berlin-airlift`, `us:brussels-treaty`, `us:buzz-aldrin`, `us:cold-war`, `us:college-park-airport`, `us:communist-control-act-of-1954` …
-8. `us:aaron-sargent`, `us:ableman-v-booth`, `us:abolitionism`, `us:aint-i-a-woman-myth`, `us:akron-womens-rights-convention`, `us:alice-paul`, `us:american-anti-slavery-society`, `us:american-equal-rights-association`, `us:antebellum-reform-movements`, `us:anthony-burns`, `us:bainbridge-colby`, `us:breedlove-v-suttles` …
-9. `us:american-indian-movement`, `us:andrew-jackson`, `us:archaeology`, `us:bank-war`, `us:battle-of-new-orleans`, `us:battle-of-the-thames`, `us:bureau-of-indian-affairs`, `us:burke-act`, `us:cahokia`, `us:cherokee-nation`, `us:cherokee-nation-v-georgia`, `us:chickasaw-nation` …
-10. `us:antiquities-act`, `us:booker-t-washington`, `us:brownsville-affair`, `us:buffalo-soldiers`, `us:columbia-river`, `us:david-graham-phillips`, `us:eastern-shoshone-tribe`, `us:esther-hobart-morris`, `us:ferdinand-v-hayden`, `us:gilded-age`, `us:great-surveys-of-the-west`, `us:hayden-geological-survey-of-1871` …
+1. `us:1964-alaska-earthquake`, `us:act-for-the-government-and-protection-of-indians`, `us:alaska`, `us:alaska-anti-discrimination-act-of-1945`, `us:alaska-native-claims-settlement-act`, `us:alaska-purchase`, `us:alaska-statehood-act`, `us:aleutian-islands-campaign`, `us:aleutian-trench`, `us:alutiiq`, `us:american-exceptionalism`, `us:american-frontier` …
+2. `us:a-philip-randolph`, `us:adkins-v-childrens-hospital`, `us:afl-cio`, `us:agricultural-adjustment-act`, `us:agriculture-in-the-united-states`, `us:american-federation-of-labor`, `us:american-legion`, `us:american-recovery-and-reinvestment-act-of-2009`, `us:american-relief-administration`, `us:anthracite-coal-strike-of-1902`, `us:arizona`, `us:arizona-v-california` …
+3. `us:2020-united-states-census`, `us:act-prohibiting-importation-of-slaves`, `us:alabama-constitution-of-1901`, `us:alexander-hamilton`, `us:american-colonization-society`, `us:anti-federalists`, `us:avery-v-midland-county`, `us:baker-v-carr`, `us:barron-v-baltimore`, `us:benjamin-r-curtis`, `us:bill-of-rights`, `us:bleeding-kansas` …
+4. `us:a-little-pretty-pocket-book`, `us:ableman-v-booth`, `us:abner-doubleday`, `us:abner-doubleday-baseball-myth`, `us:abner-graves`, `us:abolitionism`, `us:abraham-g-mills`, `us:abraham-lincoln`, `us:african-american-history`, `us:african-americans`, `us:african-methodist-episcopal-church`, `us:aint-i-a-woman-myth` …
+5. `us:aaron-sargent`, `us:alabama`, `us:antiquities-act`, `us:bainbridge-colby`, `us:baton-rouge-bus-boycott`, `us:bolling-v-sharpe`, `us:booker-t-washington`, `us:breedlove-v-suttles`, `us:browder-v-gayle`, `us:brown-v-board-of-education`, `us:brownsville-affair`, `us:buffalo-soldiers` …
+6. `us:alger-hiss`, `us:anthony-kennedy`, `us:apollo-11`, `us:apollo-program`, `us:army-mccarthy-hearings`, `us:arthur-vandenberg`, `us:aviation-in-the-united-states`, `us:baker-v-nelson`, `us:berlin-airlift`, `us:brussels-treaty`, `us:buzz-aldrin`, `us:cold-war` …
+7. `us:african-burial-ground-national-monument`, `us:american-home-front-during-world-war-ii`, `us:anti-slavery-record`, `us:antoine-de-la-mothe-cadillac`, `us:automobile-industry`, `us:baltimore-and-ohio-railroad`, `us:black-loyalists`, `us:charter-of-pennsylvania`, `us:charter-of-privileges`, `us:chicago`, `us:chicago-defender`, `us:chicago-race-riot-of-1919` …
+8. `us:albany-plan`, `us:american-bison`, `us:american-revolutionary-war`, `us:annapolis-convention`, `us:articles-of-confederation`, `us:bald-eagle`, `us:battle-of-oriskany`, `us:battle-of-saratoga`, `us:battle-of-the-capes`, `us:battles-of-lexington-and-concord`, `us:benjamin-franklin`, `us:betsy-ross` …
+9. `us:alexander-graham-bell`, `us:alfred-vail`, `us:american-telephone-and-telegraph-company`, `us:anglo-powhatan-wars`, `us:antonio-meucci`, `us:bacons-rebellion`, `us:baltimore`, `us:battle-of-baltimore`, `us:battle-of-the-thames`, `us:bell-telephone-patent`, `us:breakup-of-the-bell-system`, `us:burning-of-washington` …
+10. `us:1906-san-francisco-earthquake`, `us:442nd-regimental-combat-team`, `us:american-poetry`, `us:angel-island-immigration-station`, `us:asian-american-literature`, `us:asian-americans`, `us:atomic-bombings-of-hiroshima-and-nagasaki`, `us:attack-on-pearl-harbor`, `us:battle-of-midway`, `us:bracero-program`, `us:burlingame-treaty`, `us:chae-chan-ping-v-united-states` …
 
 ## By type
 
@@ -69,7 +69,7 @@ PageRank = authority; betweenness = bridges between areas.
 - Principle: 4
 - Region: 1
 - Right: 2
-- State: 6
+- State: 7
 - Symbol: 5
 - Tradition: 5
 - TribalNation: 1
@@ -97,24 +97,23 @@ PageRank = authority; betweenness = bridges between areas.
 - rights-and-law: 9
 - science-and-innovation: 8
 - society-and-people: 8
-- states-and-territories: 7
+- states-and-territories: 8
 - symbols-and-national-identity: 7
 
 ## By level
 
 - intermediate: 7
-- introductory: 174
+- introductory: 175
 
 ## By evidence status
 
-- established: 62
+- established: 63
 - interpretive: 90
 - legal-text: 27
 - myth: 2
 
 ## Domain coverage (breadth runs pick the lowest)
 
-- states-and-territories: 7
 - symbols-and-national-identity: 7
 - cold-war-and-civil-rights: 8
 - contemporary-america: 8
@@ -129,6 +128,7 @@ PageRank = authority; betweenness = bridges between areas.
 - regions-cities-and-landmarks: 8
 - science-and-innovation: 8
 - society-and-people: 8
+- states-and-territories: 8
 - civil-war-and-reconstruction: 9
 - colonial-and-revolutionary: 9
 - constitution-and-government: 9

@@ -26235,6 +26235,72 @@
 <https://github.com/john1hsu/usa-graph/id/source/united-states/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
 <https://github.com/john1hsu/usa-graph/id/source/united-states/s9> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
 <https://github.com/john1hsu/usa-graph/id/source/united-states/s9> <https://schema.org/url> <https://history.state.gov/milestones/1866-1898/alaska-purchase> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s10> <http://purl.org/dc/terms/date> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s10> <http://purl.org/dc/terms/publisher> "National Archives, America's Founding Documents" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s10> <http://purl.org/dc/terms/title> "The Virginia Declaration of Rights" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s10> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s10> <https://schema.org/url> <https://www.archives.gov/founding-docs/virginia-declaration-of-rights> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s11> <http://purl.org/dc/terms/date> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s11> <http://purl.org/dc/terms/publisher> "Encyclopedia Virginia (Virginia Humanities), by Daniel Dreisbach" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s11> <http://purl.org/dc/terms/title> "The Virginia Declaration of Rights" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s11> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s11> <https://schema.org/url> <https://encyclopediavirginia.org/entries/the-virginia-declaration-of-rights/> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s1> <http://purl.org/dc/terms/date> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s1> <http://purl.org/dc/terms/publisher> "Avalon Project, Yale Law School" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s1> <http://purl.org/dc/terms/title> "Ratification of the Constitution by the State of Virginia; June 26, 1788" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s1> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s1> <https://schema.org/url> <https://avalon.law.yale.edu/18th_century/ratva.asp> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s2> <http://purl.org/dc/terms/date> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s2> <http://purl.org/dc/terms/publisher> "Founders Online, National Archives" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s2> <http://purl.org/dc/terms/title> "James Madison to George Washington, 25 June 1788" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s2> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s2> <https://schema.org/url> <https://founders.archives.gov/documents/Madison/01-11-02-0113> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s3> <http://purl.org/dc/terms/date> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s3> <http://purl.org/dc/terms/publisher> "Secretary of the Commonwealth of Virginia" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s3> <http://purl.org/dc/terms/title> "Virginia Indians" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s3> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s3> <https://schema.org/url> <https://www.commonwealth.virginia.gov/virginia-indians/> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s4> <http://purl.org/dc/terms/date> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s4> <http://purl.org/dc/terms/publisher> "National Park Service, Historic Jamestowne" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s4> <http://purl.org/dc/terms/title> "Chronology of Powhatan Indian Activity" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s4> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s4> <https://schema.org/url> <https://home.nps.gov/jame/learn/historyculture/chronology-of-powhatan-indian-activity.htm> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s5> <http://purl.org/dc/terms/date> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s5> <http://purl.org/dc/terms/publisher> "National Park Service" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s5> <http://purl.org/dc/terms/title> "Arrival of the First Africans in 1619" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s5> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s5> <https://schema.org/url> <https://www.nps.gov/articles/000/arrival-of-the-first-africans-in-1619.htm> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s6> <http://purl.org/dc/terms/date> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s6> <http://purl.org/dc/terms/publisher> "Virginia General Assembly" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s6> <http://purl.org/dc/terms/title> "Virginia's Legislature" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s6> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s6> <https://schema.org/url> <https://vga.virginia.gov/about/virginias-legislature/> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s7> <http://purl.org/dc/terms/date> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s7> <http://purl.org/dc/terms/publisher> "Encyclopedia Virginia (Virginia Humanities), by Nelson D. Lankford" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s7> <http://purl.org/dc/terms/title> "Virginia Convention of 1861" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s7> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s7> <https://schema.org/url> <https://encyclopediavirginia.org/entries/virginia-convention-of-1861/> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s8> <http://purl.org/dc/terms/date> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s8> <http://purl.org/dc/terms/publisher> "Encyclopedia Virginia (Virginia Humanities), by James H. Hershman" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s8> <http://purl.org/dc/terms/title> "Massive Resistance" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s8> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s8> <https://schema.org/url> <https://encyclopediavirginia.org/entries/massive-resistance/> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s9> <http://purl.org/dc/terms/date> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s9> <http://purl.org/dc/terms/publisher> "U.S. Census Bureau" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s9> <http://purl.org/dc/terms/title> "QuickFacts: Virginia" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s9> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/usa-graph/id/source/virginia/s9> <https://schema.org/url> <https://www.census.gov/quickfacts/VA> .
 <https://github.com/john1hsu/usa-graph/id/source/voting-rights-act-of-1965/s1> <http://purl.org/dc/terms/date> "2026-11-13"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/usa-graph/id/source/voting-rights-act-of-1965/s1> <http://purl.org/dc/terms/publisher> "National Archives, Milestone Documents" .
 <https://github.com/john1hsu/usa-graph/id/source/voting-rights-act-of-1965/s1> <http://purl.org/dc/terms/title> "Voting Rights Act (1965)" .
@@ -29855,6 +29921,181 @@
 <https://github.com/john1hsu/usa-graph/id/united-states> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/united-states/timeline/8> .
 <https://github.com/john1hsu/usa-graph/id/united-states> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/united-states/timeline/9> .
 <https://github.com/john1hsu/usa-graph/id/united-states> <https://schema.org/startDate> "1776-07-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/virginia/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Misconception> .
+<https://github.com/john1hsu/usa-graph/id/virginia/misconception> <https://github.com/john1hsu/usa-graph/ontology#fact> "The National Park Service describes them as enslaved Africans from the kingdom of Ndongo, seized by English privateers from a Spanish slave ship and traded for food. Virginia's laws did not yet define slavery, so their formal legal status is unclear, but they arrived as captives sold by their captors, not as people who had signed indentures." .
+<https://github.com/john1hsu/usa-graph/id/virginia/misconception> <https://github.com/john1hsu/usa-graph/ontology#myth> "The first Africans brought to Virginia in 1619 were indentured servants, not enslaved people." .
+<https://github.com/john1hsu/usa-graph/id/virginia/misconception> <https://github.com/john1hsu/usa-graph/ontology#why> "Because Virginia law did not codify slavery until later, some accounts read the absence of a slave law as proof of voluntary servitude, which blurs how forced labor took root in English America." .
+<https://github.com/john1hsu/usa-graph/id/virginia/review/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+<https://github.com/john1hsu/usa-graph/id/virginia/review/1> <http://www.w3.org/2000/01/rdf-schema#label> "Why is 1619 a key year in both Virginia's democratic and its slave-holding history?" .
+<https://github.com/john1hsu/usa-graph/id/virginia/review/1> <https://github.com/john1hsu/usa-graph/ontology#answer> "In 1619 the House of Burgesses was established at Jamestown, the origin of the General Assembly that calls itself the oldest continuous law-making body in the New World; the same summer the White Lion sold more than 20 captive Africans at Old Point Comfort, the first enslaved Africans recorded in English Virginia." .
+<https://github.com/john1hsu/usa-graph/id/virginia/review/1> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/virginia> .
+<https://github.com/john1hsu/usa-graph/id/virginia/review/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+<https://github.com/john1hsu/usa-graph/id/virginia/review/2> <http://www.w3.org/2000/01/rdf-schema#label> "How did the Virginia Declaration of Rights shape the nation, and what contradiction did it contain?" .
+<https://github.com/john1hsu/usa-graph/id/virginia/review/2> <https://github.com/john1hsu/usa-graph/ontology#answer> "Adopted on June 12, 1776, and drafted mainly by George Mason, it influenced the second sentence of the Declaration of Independence and the federal Bill of Rights. Yet its authors enslaved people, and the final text added the phrase \"when they enter into a state of society,\" wording that scholars ask whether was meant to exclude enslaved Virginians." .
+<https://github.com/john1hsu/usa-graph/id/virginia/review/2> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/virginia> .
+<https://github.com/john1hsu/usa-graph/id/virginia/review/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+<https://github.com/john1hsu/usa-graph/id/virginia/review/3> <http://www.w3.org/2000/01/rdf-schema#label> "Why did Virginia's convention reject secession on April 4, 1861, but adopt it on April 17?" .
+<https://github.com/john1hsu/usa-graph/id/virginia/review/3> <https://github.com/john1hsu/usa-graph/ontology#answer> "The convention had a Unionist majority, but the fall of Fort Sumter and Lincoln's April 15 call for 75,000 volunteers turned momentum toward secession, which passed 88 to 55; most western delegates voted no, and their break with Richmond led to the creation of West Virginia." .
+<https://github.com/john1hsu/usa-graph/id/virginia/review/3> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/virginia> .
+<https://github.com/john1hsu/usa-graph/id/virginia/review/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+<https://github.com/john1hsu/usa-graph/id/virginia/review/4> <http://www.w3.org/2000/01/rdf-schema#label> "What was massive resistance and how did it end in the courts?" .
+<https://github.com/john1hsu/usa-graph/id/virginia/review/4> <https://github.com/john1hsu/usa-graph/ontology#answer> "It was a 1956 state policy, championed by Senator Harry F. Byrd Sr., to block desegregation after Brown v. Board of Education, including laws letting the governor close schools under federal orders. After schools in three cities were closed in 1958, state and federal courts struck the closings down on January 19, 1959; Prince Edward County kept its schools shut until the Supreme Court's 1964 Griffin ruling." .
+<https://github.com/john1hsu/usa-graph/id/virginia/review/4> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/virginia> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/10> <http://www.w3.org/2000/01/rdf-schema#label> "Virginia's ratifying convention approves the Constitution 89 to 79, after rejecting prior amendments 88 to 80." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/10> <https://github.com/john1hsu/usa-graph/ontology#date> "1788-06-25"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/11> <http://www.w3.org/2000/01/rdf-schema#label> "The convention recommends a declaration of rights and 20 amendments to Congress." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/11> <https://github.com/john1hsu/usa-graph/ontology#date> "1788-06-27"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/12> <http://www.w3.org/2000/01/rdf-schema#label> "The Virginia Convention, meeting since February 13, rejects secession 90 to 45." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/12> <https://github.com/john1hsu/usa-graph/ontology#date> "1861-04-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/13> <http://www.w3.org/2000/01/rdf-schema#label> "After Fort Sumter and Lincoln's call for 75,000 volunteers, the convention adopts an Ordinance of Secession 88 to 55." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/13> <https://github.com/john1hsu/usa-graph/ontology#date> "1861-04-17"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/14> <http://www.w3.org/2000/01/rdf-schema#label> "Voters ratify secession 125,950 to 20,373, with many western returns discarded." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/14> <https://github.com/john1hsu/usa-graph/ontology#date> "1861-05-23"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/15> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/15> <http://www.w3.org/2000/01/rdf-schema#label> "The Racial Integrity Act recognizes only two racial classifications, white and colored, and registrar Walter Plecker uses it against Virginia Indians." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/15> <https://github.com/john1hsu/usa-graph/ontology#date> "1924"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/16> <http://www.w3.org/2000/01/rdf-schema#label> "Senator Harry F. Byrd Sr. calls for massive resistance to school desegregation." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/16> <https://github.com/john1hsu/usa-graph/ontology#date> "1956-02-25"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/17> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/17> <http://www.w3.org/2000/01/rdf-schema#label> "Governor Almond closes schools in Front Royal, Charlottesville and Norfolk, locking out nearly 13,000 students." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/17> <https://github.com/john1hsu/usa-graph/ontology#date> "1958-09"^^<http://www.w3.org/2001/XMLSchema#gYearMonth> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/18> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/18> <http://www.w3.org/2000/01/rdf-schema#label> "State and federal courts strike down the school closings." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/18> <https://github.com/john1hsu/usa-graph/ontology#date> "1959-01-19"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/19> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/19> <http://www.w3.org/2000/01/rdf-schema#label> "Prince Edward County closes its public schools rather than desegregate." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/19> <https://github.com/john1hsu/usa-graph/ontology#date> "1959-09"^^<http://www.w3.org/2001/XMLSchema#gYearMonth> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/1> <http://www.w3.org/2000/01/rdf-schema#label> "English colonists arrive in Tsenacommacah, where Wahunsunacock (Chief Powhatan) leads more than 30 tribes of about 15,000 people." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/1> <https://github.com/john1hsu/usa-graph/ontology#date> "1607-05"^^<http://www.w3.org/2001/XMLSchema#gYearMonth> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/20> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/20> <http://www.w3.org/2000/01/rdf-schema#label> "The U.S. Supreme Court rules against Prince Edward County in Griffin, and the schools reopen." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/20> <https://github.com/john1hsu/usa-graph/ontology#date> "1964-05-25"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/21> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/21> <http://www.w3.org/2000/01/rdf-schema#label> "Loving v. Virginia overturns the Racial Integrity Act." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/21> <https://github.com/john1hsu/usa-graph/ontology#date> "1967"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/22> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/22> <http://www.w3.org/2000/01/rdf-schema#label> "Virginia recognizes the Monacan Indian Nation, bringing state-recognized tribes to eight." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/22> <https://github.com/john1hsu/usa-graph/ontology#date> "1989"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/23> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/23> <http://www.w3.org/2000/01/rdf-schema#label> "Three more tribes are recognized, for eleven state-recognized tribes." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/23> <https://github.com/john1hsu/usa-graph/ontology#date> "2010"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/24> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/24> <http://www.w3.org/2000/01/rdf-schema#label> "The census counts 8,631,393 Virginians." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/24> <https://github.com/john1hsu/usa-graph/ontology#date> "2020-04-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/2> <http://www.w3.org/2000/01/rdf-schema#label> "Pocahontas marries John Rolfe, bringing a temporary peace." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/2> <https://github.com/john1hsu/usa-graph/ontology#date> "1614"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/3> <http://www.w3.org/2000/01/rdf-schema#label> "The House of Burgesses is established at Jamestown, the origin of today's General Assembly." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/3> <https://github.com/john1hsu/usa-graph/ontology#date> "1619"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/4> <http://www.w3.org/2000/01/rdf-schema#label> "The White Lion reaches Old Point Comfort with Africans seized from the slave ship São João Bautista; '20. and odd' are bought for food." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/4> <https://github.com/john1hsu/usa-graph/ontology#date> "1619-08-25"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/5> <http://www.w3.org/2000/01/rdf-schema#label> "Opechancanough's coordinated attack kills about 350–400 of some 1,200 colonists." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/5> <https://github.com/john1hsu/usa-graph/ontology#date> "1622-03-22"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/6> <http://www.w3.org/2000/01/rdf-schema#label> "Opechancanough is captured and killed; a treaty begins confining Powhatan peoples to reservations." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/6> <https://github.com/john1hsu/usa-graph/ontology#date> "1646"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/7> <http://www.w3.org/2000/01/rdf-schema#label> "A further treaty sets up reservations and yearly tribute to the English king." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/7> <https://github.com/john1hsu/usa-graph/ontology#date> "1677"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/8> <http://www.w3.org/2000/01/rdf-schema#label> "The Virginia Convention instructs its delegates in Congress to declare independence." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/8> <https://github.com/john1hsu/usa-graph/ontology#date> "1776-05-15"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/9> <http://www.w3.org/2000/01/rdf-schema#label> "The convention unanimously adopts the Virginia Declaration of Rights, drafted mainly by George Mason." .
+<https://github.com/john1hsu/usa-graph/id/virginia/timeline/9> <https://github.com/john1hsu/usa-graph/ontology#date> "1776-06-12"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://purl.org/dc/terms/created> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#State> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2000/01/rdf-schema#label> "Virginia" .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#altLabel> "Commonwealth of Virginia" .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#altLabel> "State of Virginia" .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/usa-graph/id/thirteen-colonies> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/usa-graph/id/united-states> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#definition> "A U.S. state built on the homelands of the Powhatan, Monacan and other Native nations, where English colonists arrived at Jamestown in 1607, the first representative assembly in English America met in 1619 and enslaved Africans were sold the same year; it adopted the Virginia Declaration of Rights in 1776, ratified the Constitution on June 25, 1788, seceded in 1861 and led \"massive resistance\" to school desegregation in the 1950s." .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/usa-graph/id/scheme/states-and-territories> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#prefLabel> "Virginia" .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/african-americans> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/american-civil-war> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/anglo-powhatan-wars> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/bill-of-rights> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/brown-v-board-of-education> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/chesapeake-bay> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/colony-of-virginia> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/confederate-states-of-america> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/declaration-of-independence> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/first-africans-in-virginia> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/george-mason> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/griffin-v-county-school-board-of-prince-edward-county> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/james-madison> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/jamestown> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/loving-v-virginia> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/massive-resistance> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/monacan-indian-nation> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/native-americans> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/opechancanough> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/pamunkey-indian-tribe> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/pennsylvania> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/pocahontas> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/powhatan> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/racial-integrity-act-of-1924> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/slavery-in-the-united-states> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/united-states-constitution> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/virginia-convention-of-1861> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/virginia-declaration-of-rights> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/virginia-general-assembly> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/virginia-ratifying-convention> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/virginia/s10> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/virginia/s11> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/virginia/s1> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/virginia/s2> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/virginia/s3> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/virginia/s4> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/virginia/s5> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/virginia/s6> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/virginia/s7> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/virginia/s8> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/virginia/s9> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#domain> "states-and-territories" .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#evidenceStatus> "established" .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#file> "articles/states-and-territories/virginia.md" .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#ledTo> <https://github.com/john1hsu/usa-graph/id/west-virginia> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#level> "introductory" .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#locatedIn> <https://github.com/john1hsu/usa-graph/id/united-states> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#misconception> <https://github.com/john1hsu/usa-graph/id/virginia/misconception> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/10> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/11> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/12> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/13> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/14> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/15> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/16> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/17> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/18> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/19> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/1> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/20> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/21> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/22> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/23> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/24> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/2> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/3> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/4> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/5> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/6> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/7> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/8> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/virginia/timeline/9> .
+<https://github.com/john1hsu/usa-graph/id/virginia> <https://schema.org/startDate> "1788-06-25"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/usa-graph/id/voting-rights-act-of-1965/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Misconception> .
 <https://github.com/john1hsu/usa-graph/id/voting-rights-act-of-1965/misconception> <https://github.com/john1hsu/usa-graph/ontology#fact> "The bans on racial discrimination in voting in the Fifteenth Amendment and in the Act's core provisions, such as Section 2, are permanent; only the \"special provisions\" for certain jurisdictions, such as Section 5 preclearance and federal examiners and observers, were written with expiration dates and periodically renewed." .
 <https://github.com/john1hsu/usa-graph/id/voting-rights-act-of-1965/misconception> <https://github.com/john1hsu/usa-graph/ontology#myth> "Black Americans' right to vote rests on the Voting Rights Act and will expire unless Congress renews the Act." .
