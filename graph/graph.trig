@@ -2303,6 +2303,18 @@
 <https://github.com/john1hsu/usa-graph/id/star-spangled-banner#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/star-spangled-banner/s10> .
 <https://github.com/john1hsu/usa-graph/id/star-spangled-banner#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/star-spangled-banner/s11> .
 <https://github.com/john1hsu/usa-graph/id/star-spangled-banner#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/star-spangled-banner/s12> .
+<https://github.com/john1hsu/usa-graph/id/uncle-sam#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<https://github.com/john1hsu/usa-graph/id/uncle-sam#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
+<https://github.com/john1hsu/usa-graph/id/uncle-sam#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/usa-graph/blob/main/articles/symbols-and-national-identity/uncle-sam.md" .
+<https://github.com/john1hsu/usa-graph/id/uncle-sam#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s1> .
+<https://github.com/john1hsu/usa-graph/id/uncle-sam#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s2> .
+<https://github.com/john1hsu/usa-graph/id/uncle-sam#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s3> .
+<https://github.com/john1hsu/usa-graph/id/uncle-sam#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s4> .
+<https://github.com/john1hsu/usa-graph/id/uncle-sam#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s5> .
+<https://github.com/john1hsu/usa-graph/id/uncle-sam#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s6> .
+<https://github.com/john1hsu/usa-graph/id/uncle-sam#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s7> .
+<https://github.com/john1hsu/usa-graph/id/uncle-sam#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s8> .
+<https://github.com/john1hsu/usa-graph/id/uncle-sam#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s9> .
 
 <https://github.com/john1hsu/usa-graph/id/abolitionism#graph> {
   <https://github.com/john1hsu/usa-graph/id/abolitionism/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Misconception> .
@@ -34458,6 +34470,159 @@
   <https://github.com/john1hsu/usa-graph/id/star-spangled-banner> <https://schema.org/startDate> "1814-09-14"^^<http://www.w3.org/2001/XMLSchema#date> .
 }
 
+<https://github.com/john1hsu/usa-graph/id/uncle-sam#graph> {
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s1> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s1> <http://purl.org/dc/terms/publisher> "National Park Service" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s1> <http://purl.org/dc/terms/title> "Uncle Sam and National Identity" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s1> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s1> <https://schema.org/url> <https://www.nps.gov/articles/uncle-sam.htm> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s2> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s2> <http://purl.org/dc/terms/publisher> "New York State Museum" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s2> <http://purl.org/dc/terms/title> "Samuel Wilson (War of 1812 biographies)" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s2> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "museum" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s2> <https://schema.org/url> <https://exhibitions.nysm.nysed.gov/Warof1812/biographies/wilson.html> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s3> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s3> <http://purl.org/dc/terms/publisher> "Albert Matthews; The Davis Press, Worcester, Mass. (Project Gutenberg edition)" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s3> <http://purl.org/dc/terms/title> "Uncle Sam (reprinted from the Proceedings of the American Antiquarian Society, vol. XIX, 1908)" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s3> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "academic" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s3> <https://schema.org/url> <https://gutenberg.org/files/45717/45717-h/45717-h.htm> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s4> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s4> <http://purl.org/dc/terms/publisher> "Library of Congress" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s4> <http://purl.org/dc/terms/title> "I Want You — Echoes of the Great War: American Experiences of World War I" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s4> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s4> <https://schema.org/url> <https://www.loc.gov/exhibitions/world-war-i-american-experiences/about-this-exhibition/over-here/raising-an-army/i-want-you/> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s5> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s5> <http://purl.org/dc/terms/publisher> "USS Constitution Museum" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s5> <http://purl.org/dc/terms/title> "Isaac Mayo's Private Journal at Sea from 1809 to 1819" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s5> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "museum" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s5> <https://schema.org/url> <https://ussconstitutionmuseum.org/collection-items/isaac-mayos-private-journal-at-sea-from-1809-to-1819/> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s6> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s6> <http://purl.org/dc/terms/publisher> "Smithsonian Magazine" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s6> <http://purl.org/dc/terms/title> "Meet Brother Jonathan, the Predecessor to Uncle Sam" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s6> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "magazine" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s6> <https://schema.org/url> <https://www.smithsonianmag.com/history/meet-brother-jonathan-the-predecessor-to-uncle-sam-180982818/> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s7> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s7> <http://purl.org/dc/terms/publisher> "Encyclopaedia Britannica" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s7> <http://purl.org/dc/terms/title> "Uncle Sam" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s7> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "encyclopedia" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s7> <https://schema.org/url> <https://www.britannica.com/topic/Uncle-Sam> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s8> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s8> <http://purl.org/dc/terms/publisher> "Kansas Historical Society" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s8> <http://purl.org/dc/terms/title> "Uncle Sam Army Recruitment Poster (Kansapedia)" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s8> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s8> <https://schema.org/url> <https://www.kansashistory.gov/kansapedia/uncle-sam-army-recruitment-poster/10169> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s9> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s9> <http://purl.org/dc/terms/publisher> "Library of Congress, Teaching with the Library blog" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s9> <http://purl.org/dc/terms/title> "Uncle Sam: American Symbol, American Icon (Danna Bell, July 1, 2014)" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s9> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+  <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s9> <https://schema.org/url> <https://blogs.loc.gov/teachers/2014/07/uncle-sam-american-symbol-american-icon/> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Misconception> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/misconception> <https://github.com/john1hsu/usa-graph/ontology#fact> "The Wilson story is a long-standing tradition that Congress endorsed in 1961, but the earliest known use of \"Uncle Sam\" dates from March 1810, more than two years before the War of 1812, and early printed uses tie the name to the \"U.S.\" initials in general rather than to Wilson." .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/misconception> <https://github.com/john1hsu/usa-graph/ontology#myth> "Historians have proved that Uncle Sam was named after Samuel Wilson, whose army beef barrels were stamped \"U.S.\"" .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/misconception> <https://github.com/john1hsu/usa-graph/ontology#why> "A named person from a real town gives a symbol a satisfying birth story; Congress's 1961 resolution made the tradition look official, even though the National Park Service still treats the origin as uncertain." .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/review/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/review/1> <http://www.w3.org/2000/01/rdf-schema#label> "Why do historians doubt that Uncle Sam was named after Samuel Wilson?" .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/review/1> <https://github.com/john1hsu/usa-graph/ontology#answer> "The phrase \"uncle Sam, as they call him\" appears in Isaac Mayo's journal in March 1810, more than two years before the War of 1812 and Wilson's army supply work. The earliest newspaper use Albert Matthews found, in the Troy Post of September 7, 1813, credited the \"U.S.\" letters on government wagons in general rather than Wilson, and the National Park Service still describes the origin as uncertain." .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/review/1> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/review/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/review/2> <http://www.w3.org/2000/01/rdf-schema#label> "How did Uncle Sam replace Brother Jonathan as the main figure for the United States?" .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/review/2> <https://github.com/john1hsu/usa-graph/ontology#answer> "Cartoonists used the two figures interchangeably from the early 1830s until 1861, but Brother Jonathan, born as a Revolutionary-era mockery of patriots, came to seem too youthful for a growing nation. During and after the Civil War Uncle Sam took on a Lincoln-like beard, and Thomas Nast's Harper's Weekly drawings made him a hero of the Union cause; by 1900 he was firmly established." .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/review/2> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/review/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/review/3> <http://www.w3.org/2000/01/rdf-schema#label> "How did a magazine cover become the best-known image of Uncle Sam?" .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/review/3> <https://github.com/john1hsu/usa-graph/ontology#answer> "Flagg's drawing of a stern Uncle Sam pointing at the viewer first ran on the July 6, 1916, Leslie's Weekly cover about military preparedness. When the United States entered World War I it was reissued as the \"I Want You for U.S. Army\" poster, printed in more than four million copies in 1917–1918 and used again in World War II, which fixed the figure's look for later generations." .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/review/3> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/10> <http://www.w3.org/2000/01/rdf-schema#label> "Congress passes a resolution saluting Samuel Wilson as the progenitor of the national symbol of Uncle Sam." .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/10> <https://github.com/john1hsu/usa-graph/ontology#date> "1961-09"^^<http://www.w3.org/2001/XMLSchema#gYearMonth> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/1> <http://www.w3.org/2000/01/rdf-schema#label> "Samuel Wilson, the Troy, New York, meat packer later linked to the name, is born." .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/1> <https://github.com/john1hsu/usa-graph/ontology#date> "1766"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/2> <http://www.w3.org/2000/01/rdf-schema#label> "Midshipman Isaac Mayo writes \"uncle Sam, as they call him\" in his journal, the earliest known use of the name." .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/2> <https://github.com/john1hsu/usa-graph/ontology#date> "1810-03-24"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/3> <http://www.w3.org/2000/01/rdf-schema#label> "The Troy Post prints the earliest use Albert Matthews found in a newspaper, mocking the government's wartime losses." .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/3> <https://github.com/john1hsu/usa-graph/ontology#date> "1813-09-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/4> <http://www.w3.org/2000/01/rdf-schema#label> "The Adventures of Uncle Sam, a political satire by the pseudonymous \"Frederick Augustus Fidfaddy,\" becomes the first book to use the name." .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/4> <https://github.com/john1hsu/usa-graph/ontology#date> "1816"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/5> <http://www.w3.org/2000/01/rdf-schema#label> "Samuel Wilson dies in Troy at age 88." .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/5> <https://github.com/john1hsu/usa-graph/ontology#date> "1854"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/6> <http://www.w3.org/2000/01/rdf-schema#label> "Thomas Nast draws Uncle Sam hosting a Thanksgiving dinner for Americans of many origins under the words \"Free and Equal.\"" .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/6> <https://github.com/john1hsu/usa-graph/ontology#date> "1869"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/7> <http://www.w3.org/2000/01/rdf-schema#label> "Albert Matthews publishes a study in the Proceedings of the American Antiquarian Society tracing the name's early printed uses." .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/7> <https://github.com/john1hsu/usa-graph/ontology#date> "1908"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/8> <http://www.w3.org/2000/01/rdf-schema#label> "Flagg's pointing Uncle Sam appears on the cover of Leslie's Weekly as \"What Are You Doing for Preparedness?\"" .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/8> <https://github.com/john1hsu/usa-graph/ontology#date> "1916-07-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/9> <http://www.w3.org/2000/01/rdf-schema#label> "The image is reissued as the \"I Want You for U.S. Army\" recruiting poster; more than four million copies are printed in 1917–1918." .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/9> <https://github.com/john1hsu/usa-graph/ontology#date> "1917"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://purl.org/dc/terms/created> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Symbol> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2000/01/rdf-schema#label> "Uncle Sam" .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#altLabel> "Uncle Sam (national personification)" .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#altLabel> "Uncle Sam Wilson" .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#definition> "The tall, white-whiskered, top-hatted figure who personifies the United States and especially its federal government; the nickname was in use by 1810, became popular during the War of 1812, and was given its lasting look by nineteenth-century cartoonists and James Montgomery Flagg's World War I \"I Want You\" poster." .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/usa-graph/id/scheme/symbols-and-national-identity> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#prefLabel> "Uncle Sam" .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/abraham-lincoln> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/betsy-ross-flag-myth> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/columbia-personification> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/great-seal-of-the-united-states> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/i-want-you-poster> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/james-montgomery-flagg> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/samuel-wilson> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/statue-of-liberty> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/thanksgiving> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/war-of-1812> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/world-war-i> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s1> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s2> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s3> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s4> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s5> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s6> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s7> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s8> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s9> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#challengedBy> <https://github.com/john1hsu/usa-graph/id/isaac-mayo-journal> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#domain> "symbols-and-national-identity" .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#evidenceStatus> "contested" .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#file> "articles/symbols-and-national-identity/uncle-sam.md" .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#influencedBy> <https://github.com/john1hsu/usa-graph/id/brother-jonathan> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#influencedBy> <https://github.com/john1hsu/usa-graph/id/thomas-nast> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#level> "introductory" .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#misconception> <https://github.com/john1hsu/usa-graph/id/uncle-sam/misconception> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/war-of-1812> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#symbolizes> <https://github.com/john1hsu/usa-graph/id/united-states> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/10> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/1> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/2> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/3> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/4> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/5> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/6> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/7> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/8> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/9> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://schema.org/startDate> "1810-03-24"^^<http://www.w3.org/2001/XMLSchema#date> .
+}
+
 <https://github.com/john1hsu/usa-graph/id/inferred> {
   <https://github.com/john1hsu/usa-graph/id/1906-san-francisco-earthquake> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/1964-alaska-earthquake> .
   <https://github.com/john1hsu/usa-graph/id/1906-san-francisco-earthquake> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/angel-island-immigration-station> .
@@ -34585,6 +34750,7 @@
   <https://github.com/john1hsu/usa-graph/id/abraham-lincoln> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/sojourner-truth> .
   <https://github.com/john1hsu/usa-graph/id/abraham-lincoln> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/telegraph> .
   <https://github.com/john1hsu/usa-graph/id/abraham-lincoln> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/thanksgiving> .
+  <https://github.com/john1hsu/usa-graph/id/abraham-lincoln> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/abraham-lincoln> <https://github.com/john1hsu/usa-graph/ontology#signed> <https://github.com/john1hsu/usa-graph/id/morrill-land-grant-college-act> .
   <https://github.com/john1hsu/usa-graph/id/abraham-lincoln> <https://github.com/john1hsu/usa-graph/ontology#signed> <https://github.com/john1hsu/usa-graph/id/thirteenth-amendment> .
   <https://github.com/john1hsu/usa-graph/id/act-for-the-government-and-protection-of-indians> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/california> .
@@ -34897,6 +35063,7 @@
   <https://github.com/john1hsu/usa-graph/id/american-national-identity> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/american-national-identity> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/pledge-of-allegiance> .
   <https://github.com/john1hsu/usa-graph/id/american-national-identity> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/star-spangled-banner> .
+  <https://github.com/john1hsu/usa-graph/id/american-national-identity> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/american-national-identity> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/abner-doubleday-baseball-myth> .
   <https://github.com/john1hsu/usa-graph/id/american-poetry> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/chinese-detention-barracks-poetry> .
   <https://github.com/john1hsu/usa-graph/id/american-poetry> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/chinese-detention-barracks-poetry> .
@@ -34950,6 +35117,7 @@
   <https://github.com/john1hsu/usa-graph/id/american-revolutionary-war> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/territorial-expansion-of-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/american-revolutionary-war> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/thomas-jefferson> .
   <https://github.com/john1hsu/usa-graph/id/american-revolutionary-war> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/treaty-of-paris-1783> .
+  <https://github.com/john1hsu/usa-graph/id/american-revolutionary-war> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/american-revolutionary-war> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/war-of-1812> .
   <https://github.com/john1hsu/usa-graph/id/american-telephone-and-telegraph-company> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/telephone> .
   <https://github.com/john1hsu/usa-graph/id/anchorage> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/1964-alaska-earthquake> .
@@ -35335,6 +35503,7 @@
   <https://github.com/john1hsu/usa-graph/id/betsy-ross-flag-myth> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/betsy-ross-flag-myth> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/abner-doubleday-baseball-myth> .
   <https://github.com/john1hsu/usa-graph/id/betsy-ross-flag-myth> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> .
+  <https://github.com/john1hsu/usa-graph/id/betsy-ross-flag-myth> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/betsy-ross-flag-myth> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/thirteen-colonies> .
   <https://github.com/john1hsu/usa-graph/id/betsy-ross> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/betsy-ross-flag-myth> .
   <https://github.com/john1hsu/usa-graph/id/bill-of-rights/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
@@ -35428,6 +35597,7 @@
   <https://github.com/john1hsu/usa-graph/id/bracero-program> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/world-war-ii-and-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/breakup-of-the-bell-system> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/telephone> .
   <https://github.com/john1hsu/usa-graph/id/breedlove-v-suttles> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/nineteenth-amendment> .
+  <https://github.com/john1hsu/usa-graph/id/brother-jonathan> <https://github.com/john1hsu/usa-graph/ontology#influenced> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/brotherhood-of-sleeping-car-porters> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/labor-movement> .
   <https://github.com/john1hsu/usa-graph/id/browder-v-gayle> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/rosa-parks> .
   <https://github.com/john1hsu/usa-graph/id/browder-v-gayle> <https://github.com/john1hsu/usa-graph/ontology#resultedFrom> <https://github.com/john1hsu/usa-graph/id/montgomery-bus-boycott> .
@@ -36070,6 +36240,7 @@
   <https://github.com/john1hsu/usa-graph/id/colorado-river> <https://github.com/john1hsu/usa-graph/ontology#locatedIn> <https://github.com/john1hsu/usa-graph/id/north-america> .
   <https://github.com/john1hsu/usa-graph/id/colorado-river> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/hoover-dam> .
   <https://github.com/john1hsu/usa-graph/id/colorado-river> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/winged-figures-of-the-republic> .
+  <https://github.com/john1hsu/usa-graph/id/columbia-personification> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/columbia-river> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/lewis-and-clark-expedition> .
   <https://github.com/john1hsu/usa-graph/id/comanche> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/texas> .
   <https://github.com/john1hsu/usa-graph/id/combahee-river-raid> <https://github.com/john1hsu/usa-graph/ontology#participant> <https://github.com/john1hsu/usa-graph/id/harriet-tubman> .
@@ -37575,6 +37746,7 @@
   <https://github.com/john1hsu/usa-graph/id/great-seal-of-the-united-states> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/american-national-identity> .
   <https://github.com/john1hsu/usa-graph/id/great-seal-of-the-united-states> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/great-seal-of-the-united-states> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> .
+  <https://github.com/john1hsu/usa-graph/id/great-seal-of-the-united-states> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/great-seal-of-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#hasPart> <https://github.com/john1hsu/usa-graph/id/e-pluribus-unum> .
   <https://github.com/john1hsu/usa-graph/id/great-seal-of-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/thirteen-colonies> .
   <https://github.com/john1hsu/usa-graph/id/great-surveys-of-the-west> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/hayden-geological-survey-of-1871> .
@@ -38038,6 +38210,7 @@
   <https://github.com/john1hsu/usa-graph/id/hurricane-katrina> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/new-orleans> .
   <https://github.com/john1hsu/usa-graph/id/husband-e-kimmel> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/attack-on-pearl-harbor> .
   <https://github.com/john1hsu/usa-graph/id/hylton-v-united-states> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/judicial-review> .
+  <https://github.com/john1hsu/usa-graph/id/i-want-you-poster> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/ida-b-wells> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/muckrakers> .
   <https://github.com/john1hsu/usa-graph/id/ida-b-wells> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/womens-suffrage-movement> .
   <https://github.com/john1hsu/usa-graph/id/ida-tarbell> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/muckrakers> .
@@ -38196,6 +38369,7 @@
   <https://github.com/john1hsu/usa-graph/id/investigative-journalism> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/muckrakers> .
   <https://github.com/john1hsu/usa-graph/id/iraq-war> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/september-11-attacks> .
   <https://github.com/john1hsu/usa-graph/id/iraq-war> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/war-in-afghanistan> .
+  <https://github.com/john1hsu/usa-graph/id/isaac-mayo-journal> <https://github.com/john1hsu/usa-graph/ontology#challenges> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/isoroku-yamamoto> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/attack-on-pearl-harbor> .
   <https://github.com/john1hsu/usa-graph/id/jacksonian-democracy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/andrew-jackson> .
   <https://github.com/john1hsu/usa-graph/id/jacksons-bank-veto-message> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/andrew-jackson> .
@@ -38246,6 +38420,7 @@
   <https://github.com/john1hsu/usa-graph/id/james-monroe> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/monroe-doctrine> .
   <https://github.com/john1hsu/usa-graph/id/james-monroe> <https://github.com/john1hsu/usa-graph/ontology#introduced> <https://github.com/john1hsu/usa-graph/id/monroe-doctrine> .
   <https://github.com/john1hsu/usa-graph/id/james-monroe> <https://github.com/john1hsu/usa-graph/ontology#signed> <https://github.com/john1hsu/usa-graph/id/missouri-compromise> .
+  <https://github.com/john1hsu/usa-graph/id/james-montgomery-flagg> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/james-river> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/james-river> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Place> .
   <https://github.com/john1hsu/usa-graph/id/james-river> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/chesapeake-bay> .
@@ -39506,12 +39681,14 @@
   <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/liberty-bell> .
   <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/pledge-of-allegiance> .
   <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/star-spangled-banner> .
+  <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/betsy-ross-flag-myth> .
   <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/e-pluribus-unum> .
   <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/great-seal-of-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/liberty-bell> .
   <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/pledge-of-allegiance> .
   <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/star-spangled-banner> .
+  <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/war-of-1812> .
   <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/articles-of-confederation> .
   <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/constitutional-convention> .
@@ -40603,6 +40780,7 @@
   <https://github.com/john1hsu/usa-graph/id/samuel-morse> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Person> .
   <https://github.com/john1hsu/usa-graph/id/samuel-morse> <https://github.com/john1hsu/usa-graph/ontology#introduced> <https://github.com/john1hsu/usa-graph/id/telegraph> .
   <https://github.com/john1hsu/usa-graph/id/samuel-pierpont-langley> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/wright-brothers-first-flight> .
+  <https://github.com/john1hsu/usa-graph/id/samuel-wilson> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/san-andreas-fault> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/california> .
   <https://github.com/john1hsu/usa-graph/id/sand-creek-massacre> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/telegraph> .
   <https://github.com/john1hsu/usa-graph/id/sandra-day-oconnor> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/supreme-court-of-the-united-states> .
@@ -41071,6 +41249,7 @@
   <https://github.com/john1hsu/usa-graph/id/states-rights> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/federalism> .
   <https://github.com/john1hsu/usa-graph/id/statue-of-liberty> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/immigration-and-nationality-act-of-1965> .
   <https://github.com/john1hsu/usa-graph/id/statue-of-liberty> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/new-york-city> .
+  <https://github.com/john1hsu/usa-graph/id/statue-of-liberty> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/stephen-a-douglas> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/stephen-a-douglas> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Person> .
   <https://github.com/john1hsu/usa-graph/id/stephen-a-douglas> <https://github.com/john1hsu/usa-graph/ontology#introduced> <https://github.com/john1hsu/usa-graph/id/kansas-nebraska-act> .
@@ -41380,6 +41559,7 @@
   <https://github.com/john1hsu/usa-graph/id/thanksgiving> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Concept> .
   <https://github.com/john1hsu/usa-graph/id/thanksgiving> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
   <https://github.com/john1hsu/usa-graph/id/thanksgiving> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/federal-holidays-in-the-united-states> .
+  <https://github.com/john1hsu/usa-graph/id/thanksgiving> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/the-bronx> <https://github.com/john1hsu/usa-graph/ontology#originOf> <https://github.com/john1hsu/usa-graph/id/hip-hop> .
   <https://github.com/john1hsu/usa-graph/id/the-gilded-age-a-tale-of-today> <https://github.com/john1hsu/usa-graph/ontology#introduces> <https://github.com/john1hsu/usa-graph/id/gilded-age> .
   <https://github.com/john1hsu/usa-graph/id/the-grapes-of-wrath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/dust-bowl> .
@@ -41546,6 +41726,7 @@
   <https://github.com/john1hsu/usa-graph/id/thirteen-colonies> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/thomas-jefferson> .
   <https://github.com/john1hsu/usa-graph/id/thirteen-colonies> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/treaty-of-paris-1783> .
   <https://github.com/john1hsu/usa-graph/id/thirteen-colonies> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/twenty-sixth-amendment> .
+  <https://github.com/john1hsu/usa-graph/id/thirteen-colonies> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/thirteen-colonies> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/united-states-congress> .
   <https://github.com/john1hsu/usa-graph/id/thirteen-colonies> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/united-states-constitution> .
   <https://github.com/john1hsu/usa-graph/id/thirteen-colonies> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/war-of-1812> .
@@ -41649,6 +41830,7 @@
   <https://github.com/john1hsu/usa-graph/id/thomas-jefferson> <https://github.com/john1hsu/usa-graph/ontology#introduced> <https://github.com/john1hsu/usa-graph/id/lewis-and-clark-expedition> .
   <https://github.com/john1hsu/usa-graph/id/thomas-jefferson> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/thirteen-colonies> .
   <https://github.com/john1hsu/usa-graph/id/thomas-moran> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/hayden-geological-survey-of-1871> .
+  <https://github.com/john1hsu/usa-graph/id/thomas-nast> <https://github.com/john1hsu/usa-graph/ontology#influenced> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/three-fifths-clause> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/census-and-apportionment> .
   <https://github.com/john1hsu/usa-graph/id/three-fifths-clause> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/constitutional-convention> .
   <https://github.com/john1hsu/usa-graph/id/three-fifths-clause> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/house-of-representatives> .
@@ -41850,7 +42032,27 @@
   <https://github.com/john1hsu/usa-graph/id/ulysses-s-grant> <https://github.com/john1hsu/usa-graph/ontology#led> <https://github.com/john1hsu/usa-graph/id/siege-of-vicksburg> .
   <https://github.com/john1hsu/usa-graph/id/unangax-evacuation-and-internment> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/alaska> .
   <https://github.com/john1hsu/usa-graph/id/unangax> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/alaska> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/review/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/review/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/review/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Concept> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/american-national-identity> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/uncle-sam> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/american-revolutionary-war> .
+  <https://github.com/john1hsu/usa-graph/id/uncle-sam> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/thirteen-colonies> .
   <https://github.com/john1hsu/usa-graph/id/underground-railroad-quilt-code-myth> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/harriet-tubman> .
   <https://github.com/john1hsu/usa-graph/id/underground-railroad-quilt-code-myth> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/underground-railroad> .
   <https://github.com/john1hsu/usa-graph/id/underground-railroad/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Entity> .
@@ -42168,6 +42370,7 @@
   <https://github.com/john1hsu/usa-graph/id/united-states> <https://github.com/john1hsu/usa-graph/ontology#symbolizedBy> <https://github.com/john1hsu/usa-graph/id/national-symbols-of-the-united-states> .
   <https://github.com/john1hsu/usa-graph/id/united-states> <https://github.com/john1hsu/usa-graph/ontology#symbolizedBy> <https://github.com/john1hsu/usa-graph/id/pledge-of-allegiance> .
   <https://github.com/john1hsu/usa-graph/id/united-states> <https://github.com/john1hsu/usa-graph/ontology#symbolizedBy> <https://github.com/john1hsu/usa-graph/id/star-spangled-banner> .
+  <https://github.com/john1hsu/usa-graph/id/united-states> <https://github.com/john1hsu/usa-graph/ontology#symbolizedBy> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/universal-pictures> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/hollywood> .
   <https://github.com/john1hsu/usa-graph/id/university-of-pennsylvania> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/benjamin-franklin> .
   <https://github.com/john1hsu/usa-graph/id/university-of-virginia> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/thomas-jefferson> .
@@ -42392,9 +42595,11 @@
   <https://github.com/john1hsu/usa-graph/id/war-of-1812> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/chesapeake-bay> .
   <https://github.com/john1hsu/usa-graph/id/war-of-1812> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/detroit> .
   <https://github.com/john1hsu/usa-graph/id/war-of-1812> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/star-spangled-banner> .
+  <https://github.com/john1hsu/usa-graph/id/war-of-1812> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/war-of-1812> <https://github.com/john1hsu/usa-graph/ontology#participant> <https://github.com/john1hsu/usa-graph/id/andrew-jackson> .
   <https://github.com/john1hsu/usa-graph/id/war-of-1812> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/andrew-jackson> .
   <https://github.com/john1hsu/usa-graph/id/war-of-1812> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/star-spangled-banner> .
+  <https://github.com/john1hsu/usa-graph/id/war-of-1812> <https://github.com/john1hsu/usa-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/war-of-1812> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/thirteen-colonies> .
   <https://github.com/john1hsu/usa-graph/id/war-on-terror> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/usa-graph/id/war-in-afghanistan> .
   <https://github.com/john1hsu/usa-graph/id/war-on-terror> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/usa-graph/id/war-in-afghanistan> .
@@ -42605,6 +42810,7 @@
   <https://github.com/john1hsu/usa-graph/id/world-war-i> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/hollywood> .
   <https://github.com/john1hsu/usa-graph/id/world-war-i> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/huffman-prairie> .
   <https://github.com/john1hsu/usa-graph/id/world-war-i> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/progressive-era> .
+  <https://github.com/john1hsu/usa-graph/id/world-war-i> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/uncle-sam> .
   <https://github.com/john1hsu/usa-graph/id/world-war-i> <https://github.com/john1hsu/usa-graph/ontology#influenced> <https://github.com/john1hsu/usa-graph/id/great-migration> .
   <https://github.com/john1hsu/usa-graph/id/world-war-i> <https://github.com/john1hsu/usa-graph/ontology#participant> <https://github.com/john1hsu/usa-graph/id/herbert-hoover> .
   <https://github.com/john1hsu/usa-graph/id/world-war-i> <https://github.com/john1hsu/usa-graph/ontology#participant> <https://github.com/john1hsu/usa-graph/id/native-americans> .

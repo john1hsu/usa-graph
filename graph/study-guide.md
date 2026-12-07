@@ -2960,3 +2960,18 @@ Every review question (with its answer) and every myth-versus-fact in the graph,
 - **Q:** Why do historians and critics disagree about the third stanza's line about the "hireling and slave"?
   **A:** Key never explained it. Some read "slave" as the Colonial Marines, formerly enslaved men fighting for the British, and see the line as hostile to their bid for freedom; Mark Clague agrees it refers to them but argues it condemns the enemy rather than celebrating slavery; others read the phrase as stock language for the whole British force.
 
+### [Uncle Sam](../articles/symbols-and-national-identity/uncle-sam.md) — Symbol
+
+| Myth | Fact |
+|---|---|
+| Historians have proved that Uncle Sam was named after Samuel Wilson, whose army beef barrels were stamped "U.S." | The Wilson story is a long-standing tradition that Congress endorsed in 1961, but the earliest known use of "Uncle Sam" dates from March 1810, more than two years before the War of 1812, and early printed uses tie the name to the "U.S." initials in general rather than to Wilson. |
+
+**Why it matters:** A named person from a real town gives a symbol a satisfying birth story; Congress's 1961 resolution made the tradition look official, even though the National Park Service still treats the origin as uncertain.
+
+- **Q:** Why do historians doubt that Uncle Sam was named after Samuel Wilson?
+  **A:** The phrase "uncle Sam, as they call him" appears in Isaac Mayo's journal in March 1810, more than two years before the War of 1812 and Wilson's army supply work. The earliest newspaper use Albert Matthews found, in the Troy Post of September 7, 1813, credited the "U.S." letters on government wagons in general rather than Wilson, and the National Park Service still describes the origin as uncertain.
+- **Q:** How did Uncle Sam replace Brother Jonathan as the main figure for the United States?
+  **A:** Cartoonists used the two figures interchangeably from the early 1830s until 1861, but Brother Jonathan, born as a Revolutionary-era mockery of patriots, came to seem too youthful for a growing nation. During and after the Civil War Uncle Sam took on a Lincoln-like beard, and Thomas Nast's Harper's Weekly drawings made him a hero of the Union cause; by 1900 he was firmly established.
+- **Q:** How did a magazine cover become the best-known image of Uncle Sam?
+  **A:** Flagg's drawing of a stern Uncle Sam pointing at the viewer first ran on the July 6, 1916, Leslie's Weekly cover about military preparedness. When the United States entered World War I it was reissued as the "I Want You for U.S. Army" poster, printed in more than four million copies in 1917–1918 and used again in World War II, which fixed the figure's look for later generations.
+

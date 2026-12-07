@@ -31932,6 +31932,173 @@
   ]
  },
  {
+  "id": "us:uncle-sam",
+  "title": "Uncle Sam",
+  "aliases": [
+   "Uncle Sam (national personification)",
+   "Uncle Sam Wilson"
+  ],
+  "type": "Symbol",
+  "domain": "symbols-and-national-identity",
+  "level": "introductory",
+  "evidenceStatus": "contested",
+  "file": "articles/symbols-and-national-identity/uncle-sam.md",
+  "created": "2026-12-07",
+  "summary": "The tall, white-whiskered, top-hatted figure who personifies the United States and especially its federal government; the nickname was in use by 1810, became popular during the War of 1812, and was given its lasting look by nineteenth-century cartoonists and James Montgomery Flagg's World War I \"I Want You\" poster.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "us:national-symbols-of-the-united-states"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:war-of-1812"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:world-war-i"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:samuel-wilson"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:james-montgomery-flagg"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:i-want-you-poster"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:columbia-personification"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:statue-of-liberty"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:abraham-lincoln"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:thanksgiving"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:great-seal-of-the-united-states"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:betsy-ross-flag-myth"
+   },
+   {
+    "predicate": "uso:requires",
+    "object": "us:war-of-1812"
+   },
+   {
+    "predicate": "uso:symbolizes",
+    "object": "us:united-states",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:influencedBy",
+    "object": "us:brother-jonathan",
+    "source": "s7",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:influencedBy",
+    "object": "us:thomas-nast",
+    "source": "s7",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:challengedBy",
+    "object": "us:isaac-mayo-journal",
+    "source": "s5",
+    "confidence": "medium"
+   }
+  ],
+  "start": "1810-03-24",
+  "end": null,
+  "review": [
+   {
+    "question": "Why do historians doubt that Uncle Sam was named after Samuel Wilson?",
+    "answer": "The phrase \"uncle Sam, as they call him\" appears in Isaac Mayo's journal in March 1810, more than two years before the War of 1812 and Wilson's army supply work. The earliest newspaper use Albert Matthews found, in the Troy Post of September 7, 1813, credited the \"U.S.\" letters on government wagons in general rather than Wilson, and the National Park Service still describes the origin as uncertain."
+   },
+   {
+    "question": "How did Uncle Sam replace Brother Jonathan as the main figure for the United States?",
+    "answer": "Cartoonists used the two figures interchangeably from the early 1830s until 1861, but Brother Jonathan, born as a Revolutionary-era mockery of patriots, came to seem too youthful for a growing nation. During and after the Civil War Uncle Sam took on a Lincoln-like beard, and Thomas Nast's Harper's Weekly drawings made him a hero of the Union cause; by 1900 he was firmly established."
+   },
+   {
+    "question": "How did a magazine cover become the best-known image of Uncle Sam?",
+    "answer": "Flagg's drawing of a stern Uncle Sam pointing at the viewer first ran on the July 6, 1916, Leslie's Weekly cover about military preparedness. When the United States entered World War I it was reissued as the \"I Want You for U.S. Army\" poster, printed in more than four million copies in 1917–1918 and used again in World War II, which fixed the figure's look for later generations."
+   }
+  ],
+  "timeline": [
+   {
+    "date": "1766",
+    "event": "Samuel Wilson, the Troy, New York, meat packer later linked to the name, is born."
+   },
+   {
+    "date": "1810-03-24",
+    "event": "Midshipman Isaac Mayo writes \"uncle Sam, as they call him\" in his journal, the earliest known use of the name."
+   },
+   {
+    "date": "1813-09-07",
+    "event": "The Troy Post prints the earliest use Albert Matthews found in a newspaper, mocking the government's wartime losses."
+   },
+   {
+    "date": "1816",
+    "event": "The Adventures of Uncle Sam, a political satire by the pseudonymous \"Frederick Augustus Fidfaddy,\" becomes the first book to use the name."
+   },
+   {
+    "date": "1854",
+    "event": "Samuel Wilson dies in Troy at age 88."
+   },
+   {
+    "date": "1869",
+    "event": "Thomas Nast draws Uncle Sam hosting a Thanksgiving dinner for Americans of many origins under the words \"Free and Equal.\""
+   },
+   {
+    "date": "1908",
+    "event": "Albert Matthews publishes a study in the Proceedings of the American Antiquarian Society tracing the name's early printed uses."
+   },
+   {
+    "date": "1916-07-06",
+    "event": "Flagg's pointing Uncle Sam appears on the cover of Leslie's Weekly as \"What Are You Doing for Preparedness?\""
+   },
+   {
+    "date": "1917",
+    "event": "The image is reissued as the \"I Want You for U.S. Army\" recruiting poster; more than four million copies are printed in 1917–1918."
+   },
+   {
+    "date": "1961-09",
+    "event": "Congress passes a resolution saluting Samuel Wilson as the progenitor of the national symbol of Uncle Sam."
+   }
+  ],
+  "misconception": {
+   "myth": "Historians have proved that Uncle Sam was named after Samuel Wilson, whose army beef barrels were stamped \"U.S.\"",
+   "fact": "The Wilson story is a long-standing tradition that Congress endorsed in 1961, but the earliest known use of \"Uncle Sam\" dates from March 1810, more than two years before the War of 1812, and early printed uses tie the name to the \"U.S.\" initials in general rather than to Wilson.",
+   "why": "A named person from a real town gives a symbol a satisfying birth story; Congress's 1961 resolution made the tradition look official, even though the National Park Service still treats the origin as uncertain."
+  },
+  "source_urls": [
+   "https://www.nps.gov/articles/uncle-sam.htm",
+   "https://exhibitions.nysm.nysed.gov/Warof1812/biographies/wilson.html",
+   "https://gutenberg.org/files/45717/45717-h/45717-h.htm",
+   "https://www.loc.gov/exhibitions/world-war-i-american-experiences/about-this-exhibition/over-here/raising-an-army/i-want-you/",
+   "https://ussconstitutionmuseum.org/collection-items/isaac-mayos-private-journal-at-sea-from-1809-to-1819/",
+   "https://www.smithsonianmag.com/history/meet-brother-jonathan-the-predecessor-to-uncle-sam-180982818/",
+   "https://www.britannica.com/topic/Uncle-Sam",
+   "https://www.kansashistory.gov/kansapedia/uncle-sam-army-recruitment-poster/10169",
+   "https://blogs.loc.gov/teachers/2014/07/uncle-sam-american-symbol-american-icon/"
+  ]
+ },
+ {
   "id": "us:underground-railroad",
   "title": "Underground Railroad",
   "aliases": [

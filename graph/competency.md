@@ -94,6 +94,7 @@ _Which nodes are myths, contested or open to competing interpretations, and what
 
 | node | status | challenger |
 |---|---|---|
+| `us:uncle-sam` | contested | `us:isaac-mayo-journal` |
 | `us:abolitionism` | interpretive |  |
 | `us:abraham-lincoln` | interpretive |  |
 | `us:american-civil-war` | interpretive |  |
@@ -123,9 +124,8 @@ _Which nodes are myths, contested or open to competing interpretations, and what
 | `us:freedmens-bureau` | interpretive |  |
 | `us:fugitive-slave-act-of-1850` | interpretive |  |
 | `us:george-washington` | interpretive |  |
-| `us:gilded-age` | interpretive |  |
 
-…and 64 more.
+…and 65 more.
 
 ## Places with nothing tied to them (gap)
 

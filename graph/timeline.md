@@ -143,6 +143,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1763 | Odawa leader Pontiac (Obwandiyag) besieges the British fort, which is never taken. — [Detroit](../articles/regions-cities-and-landmarks/detroit.md) |
 | 1764 | French colonists begin building St. Louis across the river, amid what were probably hundreds of mounds. — [Cahokia](../articles/native-nations/cahokia.md) |
 | 1765 | The bell rings in protest as a ship carrying stamped paper for the Stamp Act approaches. — [Liberty Bell](../articles/symbols-and-national-identity/liberty-bell.md) |
+| 1766 | Samuel Wilson, the Troy, New York, meat packer later linked to the name, is born. — [Uncle Sam](../articles/symbols-and-national-identity/uncle-sam.md) |
 | 1767 | Mason and Dixon survey the boundary with Maryland. — [Pennsylvania](../articles/states-and-territories/pennsylvania.md) |
 | 1767-03-15 – 1845-06-08 | **[Andrew Jackson](../articles/presidents-and-founders/andrew-jackson.md)** (Person) |
 | 1767-03-15 | Born in the Waxhaw settlement on the Carolina frontier, a few months after his father's death. — [Andrew Jackson](../articles/presidents-and-founders/andrew-jackson.md) |
@@ -534,6 +535,8 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1809-03-01 | Signs the Non-Intercourse Act replacing the embargo, three days before leaving office. — [Thomas Jefferson](../articles/presidents-and-founders/thomas-jefferson.md) |
 | 1810 | Bought by John Dumont of West Park, New York, after being sold three times as a child. — [Sojourner Truth](../articles/people-who-shaped-america/sojourner-truth.md) |
 | 1810 | Kamehameha I unites the islands into one kingdom after Kauaʻi comes under his rule. — [Hawaii](../articles/states-and-territories/hawaii.md) |
+| 1810-03-24 | **[Uncle Sam](../articles/symbols-and-national-identity/uncle-sam.md)** (Symbol) |
+| 1810-03-24 | Midshipman Isaac Mayo writes "uncle Sam, as they call him" in his journal, the earliest known use of the name. — [Uncle Sam](../articles/symbols-and-national-identity/uncle-sam.md) |
 | 1811 | Congress declines to renew the First Bank's charter after a tie in the Senate is broken against it. — [Economic history of the United States](../articles/economy-and-work/economic-history-of-the-united-states.md) |
 | 1811 | More than eighty enslaved people launch the German Coast uprising upriver from New Orleans. — [Louisiana Purchase](../articles/early-republic-and-expansion/louisiana-purchase.md) |
 | 1812 | Louisiana is admitted as a state; President James Madison signs the statehood law. — [Louisiana Purchase](../articles/early-republic-and-expansion/louisiana-purchase.md) |
@@ -547,6 +550,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1812-08-16 | General William Hull surrenders Fort Detroit and about 2,500 men to British Major General Isaac Brock. — [Detroit](../articles/regions-cities-and-landmarks/detroit.md) |
 | 1812-08-19 | USS Constitution defeats HMS Guerriere and earns the nickname 'Old Ironsides'. — [War of 1812](../articles/early-republic-and-expansion/war-of-1812.md) |
 | 1813-01-22 | British, Canadian and Native forces rout a Kentucky army at the River Raisin; only 33 Americans escape. — [War of 1812](../articles/early-republic-and-expansion/war-of-1812.md) |
+| 1813-09-07 | The Troy Post prints the earliest use Albert Matthews found in a newspaper, mocking the government's wartime losses. — [Uncle Sam](../articles/symbols-and-national-identity/uncle-sam.md) |
 | 1813-09-10 | Oliver Hazard Perry's squadron wins the Battle of Lake Erie. — [War of 1812](../articles/early-republic-and-expansion/war-of-1812.md) |
 | 1813-10-05 | William Henry Harrison's army wins the Battle of the Thames in Upper Canada; Tecumseh is killed. — [War of 1812](../articles/early-republic-and-expansion/war-of-1812.md) |
 | 1814 | After Andrew Jackson's forces defeat the Creeks at Horseshoe Bend, the Creeks surrender more than twenty million acres. — [Indian Removal Act](../articles/native-nations/indian-removal-act.md) |
@@ -573,6 +577,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1815-01-08 | Defeats the British at New Orleans, weeks after the Treaty of Ghent was signed. — [Andrew Jackson](../articles/presidents-and-founders/andrew-jackson.md) |
 | 1815-02 | The United States ratifies the Treaty of Ghent, legally ending the war. — [War of 1812](../articles/early-republic-and-expansion/war-of-1812.md) |
 | 1816 | Signs the charter of the Second Bank of the United States. — [James Madison](../articles/presidents-and-founders/james-madison.md) |
+| 1816 | The Adventures of Uncle Sam, a political satire by the pseudonymous "Frederick Augustus Fidfaddy," becomes the first book to use the name. — [Uncle Sam](../articles/symbols-and-national-identity/uncle-sam.md) |
 | 1816 | The African Methodist Episcopal Church is organized as an independent denomination, with Allen elected its bishop. — [African Americans](../articles/society-and-people/african-americans.md) |
 | 1816 | The American Colonization Society is founded to resettle free Black Americans in Africa. — [Abolitionism](../articles/civil-war-and-reconstruction/abolitionism.md) |
 | 1816-01-25 | John Quincy Adams, U.S. minister in London, proposes disarmament on the Great Lakes. — [Canada](../articles/foreign-relations-and-military/canada.md) |
@@ -851,6 +856,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1853 | In O'Reilly v. Morse (December Term 1853) the Supreme Court upholds Morse's patent but strikes down his broadest claim. — [Electric telegraph](../articles/science-and-innovation/telegraph.md) |
 | 1853-12-30 | James Gadsden and Antonio López de Santa Anna sign the treaty for the Gadsden Purchase. — [Territorial expansion of the United States](../articles/early-republic-and-expansion/territorial-expansion-of-the-united-states.md) |
 | 1854 | Anthony Burns escapes from Richmond; he is arrested in Boston and returned to slavery under the 1850 law. — [Underground Railroad](../articles/civil-war-and-reconstruction/underground-railroad.md) |
+| 1854 | Samuel Wilson dies in Troy at age 88. — [Uncle Sam](../articles/symbols-and-national-identity/uncle-sam.md) |
 | 1854 | The Consolidation Act merges the city with all of Philadelphia County, growing it from about 2 to nearly 130 square miles. — [Philadelphia](../articles/regions-cities-and-landmarks/philadelphia.md) |
 | 1854 | The Kansas-Nebraska Act repeals the 36°30′ restriction after 34 years. — [Missouri Compromise](../articles/early-republic-and-expansion/missouri-compromise.md) |
 | 1854 | The state capital moves to Sacramento after stints in San Jose, Vallejo and Benicia. — [California](../articles/states-and-territories/california.md) |
@@ -1052,6 +1058,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1869 | Skilled garment cutters in Philadelphia found the Knights of Labor. — [Labor movement](../articles/economy-and-work/labor-movement.md) |
 | 1869 | The Central Pacific and Union Pacific railroads meet in Utah, completing the first transcontinental line. — [The West](../articles/regions-cities-and-landmarks/the-west.md) |
 | 1869 | The movement splits over the Fifteenth Amendment into the National and American Woman Suffrage Associations; Wyoming Territory enfranchises women. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
+| 1869 | Thomas Nast draws Uncle Sam hosting a Thanksgiving dinner for Americans of many origins under the words "Free and Equal." — [Uncle Sam](../articles/symbols-and-national-identity/uncle-sam.md) |
 | 1869 | With Stanton, forms the National Woman Suffrage Association after the movement splits over the Fifteenth Amendment. — [Susan B. Anthony](../articles/people-who-shaped-america/susan-b-anthony.md) |
 | 1869 | Wyoming Territory gives women the vote on equal terms with men, and keeps it at statehood. — [Nineteenth Amendment](../articles/democracy-and-elections/nineteenth-amendment.md) |
 | 1869-01-11 | Representative George Boutwell proposes a suffrage amendment in the House. — [Fifteenth Amendment](../articles/democracy-and-elections/fifteenth-amendment.md) |
@@ -1422,6 +1429,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1907-07-25 | Roosevelt proclaims the convention in force. — [Roosevelt Corollary](../articles/foreign-relations-and-military/roosevelt-corollary.md) |
 | 1907-12-30 | Abraham G. Mills dates the commission's report crediting Doubleday with the first diagram of the field in 1839. — [Abner Doubleday baseball myth](../articles/culture-and-arts/abner-doubleday-baseball-myth.md) |
 | 1908 | A treaty founds the International Boundary Commission to re-survey and map the boundary from the Atlantic to the Pacific. — [Canada](../articles/foreign-relations-and-military/canada.md) |
+| 1908 | Albert Matthews publishes a study in the Proceedings of the American Antiquarian Society tracing the name's early printed uses. — [Uncle Sam](../articles/symbols-and-national-identity/uncle-sam.md) |
 | 1908 | Ray Stannard Baker publishes Following the Color Line, on the oppression of Black Americans. — [Muckrakers](../articles/gilded-age-and-progressive-era/muckrakers.md) |
 | 1908 | The AME Zion Church opens the Harriet Tubman Home for aged and poor African Americans on land she had transferred to it in 1903. — [Harriet Tubman](../articles/people-who-shaped-america/harriet-tubman.md) |
 | 1908-12 | Edison, Biograph and other licensed producers form the Motion Picture Patents Company, a patent pool that tries to control American film production. — [Hollywood](../articles/culture-and-arts/hollywood.md) |
@@ -1522,10 +1530,12 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1916 | The Adamson Act sets the first federally mandated eight-hour day, for railroad workers. — [Progressive Era](../articles/gilded-age-and-progressive-era/progressive-era.md) |
 | 1916 | The Wright Company stops using the field after training 119 students there. — [Huffman Prairie Flying Field](../articles/science-and-innovation/huffman-prairie.md) |
 | 1916 | The flying school at Huffman Field closes after training 119 students since May 1910. — [Wright Company School of Aviation](../articles/science-and-innovation/wright-company-school-of-aviation.md) |
+| 1916-07-06 | Flagg's pointing Uncle Sam appears on the cover of Leslie's Weekly as "What Are You Doing for Preparedness?" — [Uncle Sam](../articles/symbols-and-national-identity/uncle-sam.md) |
 | 1916-09 | Carrie Chapman Catt unveils NAWSA's Winning Plan at its Atlantic City convention. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
 | 1917 | Appointed by Woodrow Wilson to head the U.S. Food Administration. — [Herbert Hoover](../articles/presidents-and-founders/herbert-hoover.md) |
 | 1917 | The Army leases the land around the field for Wilbur Wright Field, a World War I training post. — [Huffman Prairie Flying Field](../articles/science-and-innovation/huffman-prairie.md) |
 | 1917 | The Senate adopts its first cloture rule to limit filibusters. — [United States Congress](../articles/constitution-and-government/united-states-congress.md) |
+| 1917 | The image is reissued as the "I Want You for U.S. Army" recruiting poster; more than four million copies are printed in 1917–1918. — [Uncle Sam](../articles/symbols-and-national-identity/uncle-sam.md) |
 | 1917 | With European immigration cut off by World War I, northern labor agents recruit Black workers; almost half a million Black southerners leave in 1917–1918. — [Great Migration](../articles/gilded-age-and-progressive-era/great-migration.md) |
 | 1917-01 | Alice Paul's National Woman's Party begins picketing the White House. — [Progressive Era](../articles/gilded-age-and-progressive-era/progressive-era.md) |
 | 1917-01 | The National Woman's Party's Silent Sentinels begin picketing the White House. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
@@ -2077,6 +2087,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1961-05-25 | President John F. Kennedy asks Congress to commit to a crewed Moon landing before the decade is out. — [Apollo 11](../articles/science-and-innovation/apollo-11.md) |
 | 1961-08 | Young Jefferson County lawyers file suit in the U.S. District Court for the Middle District of Alabama, with M. O. Sims among the plaintiffs. — [Reynolds v. Sims](../articles/democracy-and-elections/reynolds-v-sims.md) |
 | 1961-09 | Congress honors Samuel Wilson of Troy, New York, as the progenitor of Uncle Sam. — [National symbols of the United States](../articles/symbols-and-national-identity/national-symbols-of-the-united-states.md) |
+| 1961-09 | Congress passes a resolution saluting Samuel Wilson as the progenitor of the national symbol of Uncle Sam. — [Uncle Sam](../articles/symbols-and-national-identity/uncle-sam.md) |
 | 1961-09-03 | Amendments extending coverage to large retail and service enterprises take effect. — [Minimum wage](../articles/economy-and-work/minimum-wage.md) |
 | 1961-10-07 | Leaves for Ghana to direct the Encyclopedia Africana project, days after applying to join the Communist Party. — [W. E. B. Du Bois](../articles/people-who-shaped-america/w-e-b-du-bois.md) |
 | 1961-12-01 | The final original generating unit, N-8, goes online. — [Hoover Dam](../articles/regions-cities-and-landmarks/hoover-dam.md) |

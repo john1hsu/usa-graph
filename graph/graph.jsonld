@@ -44469,6 +44469,132 @@
    "uso:sourceType": "museum"
   },
   {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s1",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "National Park Service",
+   "dcterms:title": "Uncle Sam and National Identity",
+   "schema:url": {
+    "@id": "https://www.nps.gov/articles/uncle-sam.htm"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s2",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "New York State Museum",
+   "dcterms:title": "Samuel Wilson (War of 1812 biographies)",
+   "schema:url": {
+    "@id": "https://exhibitions.nysm.nysed.gov/Warof1812/biographies/wilson.html"
+   },
+   "uso:sourceType": "museum"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s3",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "Albert Matthews; The Davis Press, Worcester, Mass. (Project Gutenberg edition)",
+   "dcterms:title": "Uncle Sam (reprinted from the Proceedings of the American Antiquarian Society, vol. XIX, 1908)",
+   "schema:url": {
+    "@id": "https://gutenberg.org/files/45717/45717-h/45717-h.htm"
+   },
+   "uso:sourceType": "academic"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s4",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "Library of Congress",
+   "dcterms:title": "I Want You — Echoes of the Great War: American Experiences of World War I",
+   "schema:url": {
+    "@id": "https://www.loc.gov/exhibitions/world-war-i-american-experiences/about-this-exhibition/over-here/raising-an-army/i-want-you/"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s5",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "USS Constitution Museum",
+   "dcterms:title": "Isaac Mayo's Private Journal at Sea from 1809 to 1819",
+   "schema:url": {
+    "@id": "https://ussconstitutionmuseum.org/collection-items/isaac-mayos-private-journal-at-sea-from-1809-to-1819/"
+   },
+   "uso:sourceType": "museum"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s6",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "Smithsonian Magazine",
+   "dcterms:title": "Meet Brother Jonathan, the Predecessor to Uncle Sam",
+   "schema:url": {
+    "@id": "https://www.smithsonianmag.com/history/meet-brother-jonathan-the-predecessor-to-uncle-sam-180982818/"
+   },
+   "uso:sourceType": "magazine"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s7",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "Encyclopaedia Britannica",
+   "dcterms:title": "Uncle Sam",
+   "schema:url": {
+    "@id": "https://www.britannica.com/topic/Uncle-Sam"
+   },
+   "uso:sourceType": "encyclopedia"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s8",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "Kansas Historical Society",
+   "dcterms:title": "Uncle Sam Army Recruitment Poster (Kansapedia)",
+   "schema:url": {
+    "@id": "https://www.kansashistory.gov/kansapedia/uncle-sam-army-recruitment-poster/10169"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s9",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "Library of Congress, Teaching with the Library blog",
+   "dcterms:title": "Uncle Sam: American Symbol, American Icon (Danna Bell, July 1, 2014)",
+   "schema:url": {
+    "@id": "https://blogs.loc.gov/teachers/2014/07/uncle-sam-american-symbol-american-icon/"
+   },
+   "uso:sourceType": "government"
+  },
+  {
    "@id": "https://github.com/john1hsu/usa-graph/id/source/underground-railroad/s1",
    "@type": "uso:Source",
    "dcterms:date": {
@@ -50320,6 +50446,130 @@
    "uso:date": {
     "@type": "xsd:date",
     "@value": "1971-03-10"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/misconception",
+   "@type": "uso:Misconception",
+   "uso:fact": "The Wilson story is a long-standing tradition that Congress endorsed in 1961, but the earliest known use of \"Uncle Sam\" dates from March 1810, more than two years before the War of 1812, and early printed uses tie the name to the \"U.S.\" initials in general rather than to Wilson.",
+   "uso:myth": "Historians have proved that Uncle Sam was named after Samuel Wilson, whose army beef barrels were stamped \"U.S.\"",
+   "uso:why": "A named person from a real town gives a symbol a satisfying birth story; Congress's 1961 resolution made the tradition look official, even though the National Park Service still treats the origin as uncertain."
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/review/1",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why do historians doubt that Uncle Sam was named after Samuel Wilson?",
+   "uso:answer": "The phrase \"uncle Sam, as they call him\" appears in Isaac Mayo's journal in March 1810, more than two years before the War of 1812 and Wilson's army supply work. The earliest newspaper use Albert Matthews found, in the Troy Post of September 7, 1813, credited the \"U.S.\" letters on government wagons in general rather than Wilson, and the National Park Service still describes the origin as uncertain.",
+   "uso:questionFor": {
+    "@id": "us:uncle-sam"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/review/2",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "How did Uncle Sam replace Brother Jonathan as the main figure for the United States?",
+   "uso:answer": "Cartoonists used the two figures interchangeably from the early 1830s until 1861, but Brother Jonathan, born as a Revolutionary-era mockery of patriots, came to seem too youthful for a growing nation. During and after the Civil War Uncle Sam took on a Lincoln-like beard, and Thomas Nast's Harper's Weekly drawings made him a hero of the Union cause; by 1900 he was firmly established.",
+   "uso:questionFor": {
+    "@id": "us:uncle-sam"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/review/3",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "How did a magazine cover become the best-known image of Uncle Sam?",
+   "uso:answer": "Flagg's drawing of a stern Uncle Sam pointing at the viewer first ran on the July 6, 1916, Leslie's Weekly cover about military preparedness. When the United States entered World War I it was reissued as the \"I Want You for U.S. Army\" poster, printed in more than four million copies in 1917–1918 and used again in World War II, which fixed the figure's look for later generations.",
+   "uso:questionFor": {
+    "@id": "us:uncle-sam"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/1",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Samuel Wilson, the Troy, New York, meat packer later linked to the name, is born.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1766"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/10",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Congress passes a resolution saluting Samuel Wilson as the progenitor of the national symbol of Uncle Sam.",
+   "uso:date": {
+    "@type": "xsd:gYearMonth",
+    "@value": "1961-09"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/2",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Midshipman Isaac Mayo writes \"uncle Sam, as they call him\" in his journal, the earliest known use of the name.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1810-03-24"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/3",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Troy Post prints the earliest use Albert Matthews found in a newspaper, mocking the government's wartime losses.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1813-09-07"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/4",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Adventures of Uncle Sam, a political satire by the pseudonymous \"Frederick Augustus Fidfaddy,\" becomes the first book to use the name.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1816"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/5",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Samuel Wilson dies in Troy at age 88.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1854"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/6",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Thomas Nast draws Uncle Sam hosting a Thanksgiving dinner for Americans of many origins under the words \"Free and Equal.\"",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1869"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/7",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Albert Matthews publishes a study in the Proceedings of the American Antiquarian Society tracing the name's early printed uses.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1908"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/8",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Flagg's pointing Uncle Sam appears on the cover of Leslie's Weekly as \"What Are You Doing for Preparedness?\"",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1916-07-06"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/9",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The image is reissued as the \"I Want You for U.S. Army\" recruiting poster; more than four million copies are printed in 1917–1918.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1917"
    }
   },
   {
@@ -80720,6 +80970,151 @@
     },
     {
      "@id": "https://github.com/john1hsu/usa-graph/id/twenty-sixth-amendment/timeline/9"
+    }
+   ]
+  },
+  {
+   "@id": "us:uncle-sam",
+   "@type": "uso:Symbol",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/uncle-sam/s9"
+    }
+   ],
+   "rdfs:label": "Uncle Sam",
+   "schema:startDate": {
+    "@type": "xsd:date",
+    "@value": "1810-03-24"
+   },
+   "skos:altLabel": [
+    "Uncle Sam (national personification)",
+    "Uncle Sam Wilson"
+   ],
+   "skos:broader": {
+    "@id": "us:national-symbols-of-the-united-states"
+   },
+   "skos:definition": "The tall, white-whiskered, top-hatted figure who personifies the United States and especially its federal government; the nickname was in use by 1810, became popular during the War of 1812, and was given its lasting look by nineteenth-century cartoonists and James Montgomery Flagg's World War I \"I Want You\" poster.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/scheme/symbols-and-national-identity"
+   },
+   "skos:prefLabel": "Uncle Sam",
+   "skos:related": [
+    {
+     "@id": "us:abraham-lincoln"
+    },
+    {
+     "@id": "us:betsy-ross-flag-myth"
+    },
+    {
+     "@id": "us:columbia-personification"
+    },
+    {
+     "@id": "us:great-seal-of-the-united-states"
+    },
+    {
+     "@id": "us:i-want-you-poster"
+    },
+    {
+     "@id": "us:james-montgomery-flagg"
+    },
+    {
+     "@id": "us:samuel-wilson"
+    },
+    {
+     "@id": "us:statue-of-liberty"
+    },
+    {
+     "@id": "us:thanksgiving"
+    },
+    {
+     "@id": "us:war-of-1812"
+    },
+    {
+     "@id": "us:world-war-i"
+    }
+   ],
+   "uso:challengedBy": {
+    "@id": "us:isaac-mayo-journal"
+   },
+   "uso:domain": "symbols-and-national-identity",
+   "uso:evidenceStatus": "contested",
+   "uso:file": "articles/symbols-and-national-identity/uncle-sam.md",
+   "uso:influencedBy": [
+    {
+     "@id": "us:brother-jonathan"
+    },
+    {
+     "@id": "us:thomas-nast"
+    }
+   ],
+   "uso:level": "introductory",
+   "uso:misconception": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/misconception"
+   },
+   "uso:requires": {
+    "@id": "us:war-of-1812"
+   },
+   "uso:symbolizes": {
+    "@id": "us:united-states"
+   },
+   "uso:timelineEntry": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/uncle-sam/timeline/9"
     }
    ]
   },
