@@ -20513,6 +20513,157 @@
    }
   },
   {
+   "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/misconception",
+   "@type": "uso:Misconception",
+   "uso:fact": "Governments outside the Deep South segregated by law and policy too, through Louisville's racial zoning ordinance, Wilson's segregation of federal offices, federal mortgage rules that redlined minority neighborhoods and barred sales to Black buyers in developments such as Levittown, segregated public housing, court enforcement of racial covenants until 1948, and California's separate \"Mexican\" schools.",
+   "uso:myth": "Segregation outside the South was \"de facto\" — the product of private choices and income differences, with no government involvement.",
+   "uso:why": "Whether segregation is seen as private or governmental decides whether courts and governments treat undoing it as their legal duty, as the Milliken v. Bradley decision showed."
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/review/1",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why did Buchanan v. Warley not end residential segregation, even though it struck down racial zoning in 1917?",
+   "uso:answer": "The Court rested its ruling on property rights, and segregation continued through other means — private restrictive covenants that courts enforced until Shelley v. Kraemer in 1948, and federal mortgage policies of the HOLC and FHA that refused to back loans in redlined neighborhoods and required all-white sales in developments like Levittown.",
+   "uso:questionFor": {
+    "@id": "us:racial-segregation-in-the-united-states"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/review/2",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "How did the Mendez v. Westminster case connect to Brown v. Board of Education?",
+   "uso:answer": "Mendez ended segregated \"Mexican\" schools in Orange County in 1946–47 and led California to outlaw school segregation; the NAACP's brief in the case, by lawyers including Thurgood Marshall, became a forerunner of the arguments it made in Brown in 1954.",
+   "uso:questionFor": {
+    "@id": "us:racial-segregation-in-the-united-states"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/review/3",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why does the difference between \"de jure\" and \"de facto\" segregation matter?",
+   "uso:answer": "Segregation created by law or official policy can be found unconstitutional and ordered undone, while segregation treated as the result of private choices may not be; in Milliken v. Bradley (1974) the Court refused a remedy covering Detroit's suburbs without proof that those districts had caused the segregation, and historians such as Richard Rothstein argue that much \"de facto\" segregation was in fact created by government.",
+   "uso:questionFor": {
+    "@id": "us:racial-segregation-in-the-united-states"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/1",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Plessy v. Ferguson accepts state-imposed separation under the \"separate but equal\" doctrine.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1896"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/10",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Brown v. Board of Education rules segregated public schools unconstitutional.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1954-05-17"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/11",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Brown II instructs states to begin desegregation plans but sets no deadline.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1955-05-31"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/12",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Fair Housing Act is passed; about 80 percent of Black southern schoolchildren still attend schools 90–100 percent nonwhite.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1968"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/13",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Milliken v. Bradley rejects a metropolitan school desegregation plan for Detroit and its suburbs.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1974-07-25"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/2",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Woodrow Wilson's administration segregates the federal workforce, starting with the Post Office and Treasury.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1913"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/3",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Louisville, Kentucky, approves an ordinance assigning city blocks to Black or white residents.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1914-05-11"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/4",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Buchanan v. Warley strikes down Louisville's racial zoning ordinance.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1917-11-05"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/5",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Federal Housing Administration is created; its underwriting rules favor all-white developments.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1934"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/6",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Judge Paul McCormick rules for the Mendez family against segregated \"Mexican\" schools in Orange County, California.",
+   "uso:date": {
+    "@type": "xsd:gYearMonth",
+    "@value": "1946-02"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/7",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Ninth Circuit upholds Mendez; Governor Earl Warren signs a law ending public school segregation in California.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1947"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/8",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Shelley v. Kraemer bars courts from enforcing racially restrictive covenants.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1948"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/9",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "President Truman signs Executive Order 9981 against segregation in the armed forces.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1948-07-26"
+   }
+  },
+  {
    "@id": "https://github.com/john1hsu/usa-graph/id/reconstruction-era/misconception",
    "@type": "uso:Misconception",
    "uso:fact": "This \"tragic era\" story, spread by William Dunning's Columbia school, Claude Bowers's The Tragic Era and films, has been rejected by historians; Southern corruption was no worse than national scandals, Black men held a small share of offices, and the Reconstruction governments built the South's first public school systems before being overthrown by violence.",
@@ -40379,6 +40530,132 @@
     "@id": "https://glencoe.mheducation.com/sites/0076654583/student_view0/chapter20/debating_the_past.html"
    },
    "uso:sourceType": "textbook"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/racial-segregation-in-the-united-states/s1",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "National Archives (Milestone Documents)",
+   "dcterms:title": "Executive Order 9981: Desegregation of the Armed Forces (1948)",
+   "schema:url": {
+    "@id": "https://www.archives.gov/milestone-documents/executive-order-9981"
+   },
+   "uso:sourceType": "primary"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/racial-segregation-in-the-united-states/s2",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "National Archives (Milestone Documents)",
+   "dcterms:title": "Brown v. Board of Education (1954)",
+   "schema:url": {
+    "@id": "https://www.archives.gov/milestone-documents/brown-v-board-of-education"
+   },
+   "uso:sourceType": "primary"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/racial-segregation-in-the-united-states/s3",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "National Park Service",
+   "dcterms:title": "Setting the Precedent: Mendez et al. v. Westminster School District of Orange County et al. and the U.S. Courthouse and Post Office",
+   "schema:url": {
+    "@id": "https://www.nps.gov/articles/000/setting-the-precedent-mendez-et-al-v-westminster-school-district-of-orange-county-et-al-and-the-us-courthouse-and-post-office.htm"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/racial-segregation-in-the-united-states/s4",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "The American Yawp (Stanford University Press)",
+   "dcterms:title": "26. The Affluent Society",
+   "schema:url": {
+    "@id": "https://www.americanyawp.com/text/26-the-affluent-society/"
+   },
+   "uso:sourceType": "textbook"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/racial-segregation-in-the-united-states/s5",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Legal Information Institute, Cornell Law School",
+   "dcterms:title": "Buchanan v. Warley, 245 U.S. 60 (1917)",
+   "schema:url": {
+    "@id": "https://www.law.cornell.edu/supremecourt/text/245/60"
+   },
+   "uso:sourceType": "primary"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/racial-segregation-in-the-united-states/s6",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Legal Information Institute (Wex), Cornell Law School",
+   "dcterms:title": "Shelley v. Kraemer (1948)",
+   "schema:url": {
+    "@id": "https://www.law.cornell.edu/wex/shelley_v_kraemer_%281948%29"
+   },
+   "uso:sourceType": "academic"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/racial-segregation-in-the-united-states/s7",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Berkeley Haas, University of California, Berkeley",
+   "dcterms:title": "How Woodrow Wilson's racist segregation order eroded the Black civil service",
+   "schema:url": {
+    "@id": "https://newsroom.haas.berkeley.edu/research/how-woodrow-wilsons-racist-segregation-order-eroded-the-black-civil-service/"
+   },
+   "uso:sourceType": "academic"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/racial-segregation-in-the-united-states/s8",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Oyez (Cornell LII, Justia, Chicago-Kent College of Law)",
+   "dcterms:title": "Milliken v. Bradley",
+   "schema:url": {
+    "@id": "https://api.oyez.org/cases/1973/73-434"
+   },
+   "uso:sourceType": "academic"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/racial-segregation-in-the-united-states/s9",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Richard Rothstein, Institute for Research on Poverty, University of Wisconsin–Madison",
+   "dcterms:title": "A history of residential segregation in the United States (Focus vol. 34, no. 4)",
+   "schema:url": {
+    "@id": "https://www.irp.wisc.edu/wp/wp-content/uploads/2019/03/Focus-34-4a.pdf"
+   },
+   "uso:sourceType": "academic"
   },
   {
    "@id": "https://github.com/john1hsu/usa-graph/id/source/reconstruction-era/s1",
@@ -75681,6 +75958,182 @@
     },
     {
      "@id": "https://github.com/john1hsu/usa-graph/id/progressive-era/timeline/9"
+    }
+   ]
+  },
+  {
+   "@id": "us:racial-segregation-in-the-united-states",
+   "@type": "uso:Policy",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/racial-segregation-in-the-united-states/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/racial-segregation-in-the-united-states/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/racial-segregation-in-the-united-states/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/racial-segregation-in-the-united-states/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/racial-segregation-in-the-united-states/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/racial-segregation-in-the-united-states/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/racial-segregation-in-the-united-states/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/racial-segregation-in-the-united-states/s8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/racial-segregation-in-the-united-states/s9"
+    }
+   ],
+   "rdfs:label": "Racial segregation in the United States",
+   "skos:altLabel": [
+    "American racial segregation",
+    "De jure and de facto segregation",
+    "Segregation in the United States"
+   ],
+   "skos:broader": [
+    {
+     "@id": "us:african-american-history"
+    },
+    {
+     "@id": "us:race-and-ethnicity-in-the-united-states"
+    }
+   ],
+   "skos:definition": "The separation of Americans by race in schools, housing, workplaces, the armed forces and public life, imposed by law, government programs, court enforcement and private discrimination, mainly against Black Americans but also against Mexican Americans and other groups, and dismantled only partly by court rulings, executive orders and civil rights laws from the 1940s onward.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/scheme/society-and-people"
+   },
+   "skos:prefLabel": "Racial segregation in the United States",
+   "skos:related": [
+    {
+     "@id": "us:civil-rights-act-of-1964"
+    },
+    {
+     "@id": "us:civil-rights-movement"
+    },
+    {
+     "@id": "us:desegregation-of-little-rock-central-high-school"
+    },
+    {
+     "@id": "us:fair-housing-act"
+    },
+    {
+     "@id": "us:great-migration"
+    },
+    {
+     "@id": "us:greensboro-sit-ins"
+    },
+    {
+     "@id": "us:jim-crow-laws"
+    },
+    {
+     "@id": "us:milliken-v-bradley"
+    },
+    {
+     "@id": "us:montgomery-bus-boycott"
+    },
+    {
+     "@id": "us:new-deal"
+    },
+    {
+     "@id": "us:plessy-v-ferguson"
+    },
+    {
+     "@id": "us:redlining"
+    },
+    {
+     "@id": "us:servicemens-readjustment-act-of-1944"
+    },
+    {
+     "@id": "us:woodrow-wilson"
+    }
+   ],
+   "uso:affected": [
+    {
+     "@id": "us:african-americans"
+    },
+    {
+     "@id": "us:mexican-americans"
+    }
+   ],
+   "uso:challengedBy": [
+    {
+     "@id": "us:brown-v-board-of-education"
+    },
+    {
+     "@id": "us:buchanan-v-warley"
+    },
+    {
+     "@id": "us:executive-order-9981"
+    },
+    {
+     "@id": "us:mendez-v-westminster"
+    },
+    {
+     "@id": "us:shelley-v-kraemer"
+    }
+   ],
+   "uso:domain": "society-and-people",
+   "uso:evidenceStatus": "interpretive",
+   "uso:file": "articles/society-and-people/racial-segregation-in-the-united-states.md",
+   "uso:level": "introductory",
+   "uso:misconception": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/misconception"
+   },
+   "uso:requires": {
+    "@id": "us:fourteenth-amendment"
+   },
+   "uso:timelineEntry": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/12"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/13"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states/timeline/9"
     }
    ]
   },

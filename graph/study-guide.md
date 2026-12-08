@@ -2700,6 +2700,21 @@ Every review question (with its answer) and every myth-versus-fact in the graph,
 - **Q:** How did the migrants reshape California's culture?
   **A:** They built "Little Oklahomas" in the Central Valley, brought evangelical Protestantism (especially Baptist and Pentecostal churches) and a love of country music that shaped the state's country music scene, from Bob Wills to Merle Haggard.
 
+### [Racial segregation in the United States](../articles/society-and-people/racial-segregation-in-the-united-states.md) — Policy
+
+| Myth | Fact |
+|---|---|
+| Segregation outside the South was "de facto" — the product of private choices and income differences, with no government involvement. | Governments outside the Deep South segregated by law and policy too, through Louisville's racial zoning ordinance, Wilson's segregation of federal offices, federal mortgage rules that redlined minority neighborhoods and barred sales to Black buyers in developments such as Levittown, segregated public housing, court enforcement of racial covenants until 1948, and California's separate "Mexican" schools. |
+
+**Why it matters:** Whether segregation is seen as private or governmental decides whether courts and governments treat undoing it as their legal duty, as the Milliken v. Bradley decision showed.
+
+- **Q:** Why did Buchanan v. Warley not end residential segregation, even though it struck down racial zoning in 1917?
+  **A:** The Court rested its ruling on property rights, and segregation continued through other means — private restrictive covenants that courts enforced until Shelley v. Kraemer in 1948, and federal mortgage policies of the HOLC and FHA that refused to back loans in redlined neighborhoods and required all-white sales in developments like Levittown.
+- **Q:** How did the Mendez v. Westminster case connect to Brown v. Board of Education?
+  **A:** Mendez ended segregated "Mexican" schools in Orange County in 1946–47 and led California to outlaw school segregation; the NAACP's brief in the case, by lawyers including Thurgood Marshall, became a forerunner of the arguments it made in Brown in 1954.
+- **Q:** Why does the difference between "de jure" and "de facto" segregation matter?
+  **A:** Segregation created by law or official policy can be found unconstitutional and ordered undone, while segregation treated as the result of private choices may not be; in Milliken v. Bradley (1974) the Court refused a remedy covering Detroit's suburbs without proof that those districts had caused the segregation, and historians such as Richard Rothstein argue that much "de facto" segregation was in fact created by government.
+
 ### [Slavery in the United States](../articles/society-and-people/slavery-in-the-united-states.md) — Concept
 
 | Myth | Fact |

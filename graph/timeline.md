@@ -1311,6 +1311,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1895-02-20 | Dies at Cedar Hill, his Washington home, after attending a meeting of the National Council of Women. — [Frederick Douglass](../articles/people-who-shaped-america/frederick-douglass.md) |
 | 1895-08 | U.S.-born Wong Kim Ark is refused reentry at San Francisco, starting the case that would confirm his citizenship. — [Chinese Americans](../articles/society-and-people/chinese-americans.md) |
 | 1896 | Black clubwomen including Mary Church Terrell, Ida B. Wells-Barnett and Harriet Tubman form the National Association of Colored Women. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
+| 1896 | Plessy v. Ferguson accepts state-imposed separation under the "separate but equal" doctrine. — [Racial segregation in the United States](../articles/society-and-people/racial-segregation-in-the-united-states.md) |
 | 1896 | Plessy v. Ferguson upholds state-mandated segregation under the separate but equal doctrine. — [Jim Crow laws](../articles/gilded-age-and-progressive-era/jim-crow-laws.md) |
 | 1896 | William McKinley, backed by business and the gold standard, defeats William Jennings Bryan for the presidency. — [Gilded Age](../articles/gilded-age-and-progressive-era/gilded-age.md) |
 | 1896-05-18 | **[Plessy v. Ferguson](../articles/gilded-age-and-progressive-era/plessy-v-ferguson.md)** (CourtCase) |
@@ -1491,6 +1492,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1913 | Charles Beard makes Federalist No. 10 the centrepiece of his economic critique of the framers. — [The Federalist Papers](../articles/constitution-and-government/federalist-papers.md) |
 | 1913 | The Seventeenth Amendment, providing for direct election of senators, is ratified. — [Muckrakers](../articles/gilded-age-and-progressive-era/muckrakers.md) |
 | 1913 | Washington's legislature passes a minimum wage law for women and minors, creating an Industrial Welfare Commission to set wage standards. — [West Coast Hotel Co. v. Parrish](../articles/rights-and-law/west-coast-hotel-co-v-parrish.md) |
+| 1913 | Woodrow Wilson's administration segregates the federal workforce, starting with the Post Office and Treasury. — [Racial segregation in the United States](../articles/society-and-people/racial-segregation-in-the-united-states.md) |
 | 1913-02-04 – 2005-10-24 | **[Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md)** (Person) |
 | 1913-02-04 | Born Rosa Louise McCauley in Tuskegee, Alabama, to James McCauley, a carpenter and stonemason, and Leona Edwards, a teacher. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1913-03-03 | Alice Paul's suffrage procession in Washington, held the day before Woodrow Wilson's inauguration, is attacked by hostile crowds. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
@@ -1513,6 +1515,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1914 | The Smith-Lever Act creates the Cooperative Extension System. — [Morrill Land-Grant College Act](../articles/science-and-innovation/morrill-land-grant-college-act.md) |
 | 1914-03-11 | Blanck and Harris settle 23 civil suits, paying $75 for each life lost. — [Triangle Shirtwaist Factory fire](../articles/economy-and-work/triangle-shirtwaist-factory-fire.md) |
 | 1914-03-19 | A Senate majority of 35 to 34 falls well short of the two-thirds needed. — [Nineteenth Amendment](../articles/democracy-and-elections/nineteenth-amendment.md) |
+| 1914-05-11 | Louisville, Kentucky, approves an ordinance assigning city blocks to Black or white residents. — [Racial segregation in the United States](../articles/society-and-people/racial-segregation-in-the-united-states.md) |
 | 1914-08-15 | **[Panama Canal](../articles/foreign-relations-and-military/panama-canal.md)** (Landmark) |
 | 1914-08-15 | The Ancon makes the canal's first official transit. — [Gatun Locks](../articles/regions-cities-and-landmarks/gatun-locks.md) |
 | 1914-08-15 | The cement boat Ancon makes the first official transit, opening the canal. — [Panama Canal](../articles/foreign-relations-and-military/panama-canal.md) |
@@ -1543,6 +1546,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1917-04-02 | Jeannette Rankin of Montana is sworn in as the first woman elected to Congress. — [United States House of Representatives](../articles/constitution-and-government/house-of-representatives.md) |
 | 1917-11 | New Orleans closes its Storyville red-light district. — [Jazz](../articles/culture-and-arts/jazz.md) |
 | 1917-11 | New York adopts woman suffrage. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
+| 1917-11-05 | Buchanan v. Warley strikes down Louisville's racial zoning ordinance. — [Racial segregation in the United States](../articles/society-and-people/racial-segregation-in-the-united-states.md) |
 | 1918 | A Navy band plays it at Game 1 of the World Series, starting a ballpark tradition. — [The Star-Spangled Banner](../articles/symbols-and-national-identity/star-spangled-banner.md) |
 | 1918 | Congress passes a minimum wage law for women and minors in the District of Columbia. — [Minimum wage](../articles/economy-and-work/minimum-wage.md) |
 | 1918 | The new National Park Service takes over management and the Army leaves. — [Yellowstone National Park](../articles/geography-and-environment/yellowstone-national-park.md) |
@@ -1690,6 +1694,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1933-12-26 | The Convention on Rights and Duties of States, whose Article 8 forbids intervention, is signed at Montevideo. — [Good Neighbor Policy](../articles/foreign-relations-and-military/good-neighbor-policy.md) |
 | 1934 | Franklin D. Roosevelt's Good Neighbor policy officially abandons the corollary. — [Roosevelt Corollary](../articles/foreign-relations-and-military/roosevelt-corollary.md) |
 | 1934 | The 1903 treaty with Cuba based on the Platt Amendment is abrogated, U.S. forces withdraw from Haiti, and Congress passes the Reciprocal Trade Agreements Act. — [Good Neighbor Policy](../articles/foreign-relations-and-military/good-neighbor-policy.md) |
+| 1934 | The Federal Housing Administration is created; its underwriting rules favor all-white developments. — [Racial segregation in the United States](../articles/society-and-people/racial-segregation-in-the-united-states.md) |
 | 1934 | The Indian Reorganization Act ends allotment; about 48 million acres remain in Native hands, down from about 138 million in 1887. — [Dawes Act](../articles/native-nations/dawes-act.md) |
 | 1934 | The Indian Reorganization Act ends the Dawes-era allotment policy and encourages tribal self-government. — [Great Depression](../articles/depression-and-world-war/great-depression.md) |
 | 1934 | The Indian Reorganization Act ends the allotment policy of the Dawes Act and encourages tribal self-government. — [New Deal](../articles/depression-and-world-war/new-deal.md) |
@@ -1893,6 +1898,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1945-11-15 | A Joint Congressional Committee opens the eighth and most thorough investigation of the attack. — [Attack on Pearl Harbor](../articles/depression-and-world-war/attack-on-pearl-harbor.md) |
 | 1946 | The Chinese War Brides Act lets wives of Chinese American servicemen enter outside the quota. — [Chinese Americans](../articles/society-and-people/chinese-americans.md) |
 | 1946 | The Legislative Reorganization Act reforms the committee system. — [United States Congress](../articles/constitution-and-government/united-states-congress.md) |
+| 1946-02 | Judge Paul McCormick rules for the Mendez family against segregated "Mexican" schools in Orange County, California. — [Racial segregation in the United States](../articles/society-and-people/racial-segregation-in-the-united-states.md) |
 | 1946-02-22 | Dizzy Gillespie makes the first major-label bebop recording, for RCA's Bluebird label. — [Jazz](../articles/culture-and-arts/jazz.md) |
 | 1946-02-22 | George F. Kennan sends his "Long Telegram" from the U.S. embassy in Moscow, urging containment of Soviet power. — [Cold War](../articles/cold-war-and-civil-rights/cold-war.md) |
 | 1946-02-25 | In Duncan v. Kahanamoku the Supreme Court voids military-tribunal convictions of civilians under martial law. — [Hawaii](../articles/states-and-territories/hawaii.md) |
@@ -1901,6 +1907,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1947 – 1957 | **[McCarthyism](../articles/cold-war-and-civil-rights/mccarthyism.md)** (Era) |
 | 1947 | Muddy Waters, now in Chicago, is recording for the Aristocrat label (later Chess). — [Blues](../articles/culture-and-arts/blues.md) |
 | 1947 | Named chairman of the first Hoover Commission on executive-branch organization. — [Herbert Hoover](../articles/presidents-and-founders/herbert-hoover.md) |
+| 1947 | The Ninth Circuit upholds Mendez; Governor Earl Warren signs a law ending public school segregation in California. — [Racial segregation in the United States](../articles/society-and-people/racial-segregation-in-the-united-states.md) |
 | 1947 | The Speaker becomes second in the line of presidential succession, after the vice president. — [United States House of Representatives](../articles/constitution-and-government/house-of-representatives.md) |
 | 1947 | Veterans make up 49 percent of students at American colleges. — [Servicemen's Readjustment Act of 1944](../articles/cold-war-and-civil-rights/servicemens-readjustment-act-of-1944.md) |
 | 1947-02-21 | The British Embassy tells the State Department that Britain can no longer give financial aid to Greece and Turkey, with support for Greece ending after March 31. — [Truman Doctrine](../articles/foreign-relations-and-military/truman-doctrine.md) |
@@ -1917,6 +1924,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1947-07 | George F. Kennan's anonymous "X" article in Foreign Affairs, "The Sources of Soviet Conduct", sets out the idea of containment. — [Truman Doctrine](../articles/foreign-relations-and-military/truman-doctrine.md) |
 | 1947-10-30 | Screenwriter Ring Lardner Jr. is removed from the stand at a House Un-American Activities Committee hearing; he and nine others become the blacklisted Hollywood Ten. — [Hollywood](../articles/culture-and-arts/hollywood.md) |
 | 1948 | Graduates from Morehouse College, where Benjamin E. Mays and George Kelsey shape his view of Christianity as a force for social change. — [Martin Luther King Jr.](../articles/people-who-shaped-america/martin-luther-king-jr.md) |
+| 1948 | Shelley v. Kraemer bars courts from enforcing racially restrictive covenants. — [Racial segregation in the United States](../articles/society-and-people/racial-segregation-in-the-united-states.md) |
 | 1948 | The National Park Service takes custody of the bell and Independence Hall. — [Liberty Bell](../articles/symbols-and-national-identity/liberty-bell.md) |
 | 1948 | The terrazzo floor receives its first repairs. — [Winged Figures of the Republic](../articles/culture-and-arts/winged-figures-of-the-republic.md) |
 | 1948-03 | Britain, France, Belgium, the Netherlands and Luxembourg sign the Brussels Treaty, a five-nation collective defense pact. — [North Atlantic Treaty Organization](../articles/foreign-relations-and-military/nato.md) |
@@ -1924,6 +1932,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1948-06 | The Soviets cut land and water routes to West Berlin; the Western Allies answer with an airlift. — [Cold War](../articles/cold-war-and-civil-rights/cold-war.md) |
 | 1948-06-11 | The Senate adopts the Vandenberg Resolution, backing U.S. association with regional collective-defense arrangements through constitutional processes. — [North Atlantic Treaty Organization](../articles/foreign-relations-and-military/nato.md) |
 | 1948-07-26 | Executive Order 9981 directs equal treatment and opportunity in the armed forces regardless of race. — [Civil rights movement](../articles/cold-war-and-civil-rights/civil-rights-movement.md) |
+| 1948-07-26 | President Truman signs Executive Order 9981 against segregation in the armed forces. — [Racial segregation in the United States](../articles/society-and-people/racial-segregation-in-the-united-states.md) |
 | 1948-08-03 | Whittaker Chambers testifies before HUAC, beginning the case that ends in Alger Hiss's perjury conviction. — [McCarthyism](../articles/cold-war-and-civil-rights/mccarthyism.md) |
 | 1948-12-17 | The Flyer is installed at the Smithsonian, 45 years to the day after it flew. — [Wright brothers' first flight](../articles/science-and-innovation/wright-brothers-first-flight.md) |
 | 1949 | Becomes adviser to the Montgomery NAACP's youth council. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
@@ -1982,6 +1991,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1954-03-16 | The Senate Permanent Subcommittee on Investigations opens its inquiry into McCarthy's clash with the U.S. Army; the hearings are televised nationally. — [McCarthyism](../articles/cold-war-and-civil-rights/mccarthyism.md) |
 | 1954-05-17 | **[Brown v. Board of Education](../articles/cold-war-and-civil-rights/brown-v-board-of-education.md)** (CourtCase) |
 | 1954-05-17 | Brown v. Board of Education rejects separate but equal in public education. — [Plessy v. Ferguson](../articles/gilded-age-and-progressive-era/plessy-v-ferguson.md) |
+| 1954-05-17 | Brown v. Board of Education rules segregated public schools unconstitutional. — [Racial segregation in the United States](../articles/society-and-people/racial-segregation-in-the-united-states.md) |
 | 1954-05-17 | The Court rules unanimously that segregated public schools violate the Equal Protection Clause; Bolling v. Sharpe is decided the same day. — [Brown v. Board of Education](../articles/cold-war-and-civil-rights/brown-v-board-of-education.md) |
 | 1954-05-17 | The Supreme Court rules in Brown v. Board of Education that segregated public schools are unconstitutional. — [Desegregation of Little Rock Central High School](../articles/cold-war-and-civil-rights/desegregation-of-little-rock-central-high-school.md) |
 | 1954-05-21 | Council president Jo Ann Robinson writes to the mayor that many local groups have discussed a city-wide boycott. — [Montgomery bus boycott](../articles/cold-war-and-civil-rights/montgomery-bus-boycott.md) |
@@ -1998,6 +2008,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1955 | West Germany joins; the Soviet Union answers with its own alliance of Eastern European states, the Warsaw Pact. — [North Atlantic Treaty Organization](../articles/foreign-relations-and-military/nato.md) |
 | 1955-03-02 | Fifteen-year-old Claudette Colvin is removed from a Montgomery bus and arrested for defying segregation. — [Montgomery bus boycott](../articles/cold-war-and-civil-rights/montgomery-bus-boycott.md) |
 | 1955-05-24 | The Little Rock School Board adopts Superintendent Virgil Blossom's gradual plan, beginning with token desegregation of Central High in 1957. — [Desegregation of Little Rock Central High School](../articles/cold-war-and-civil-rights/desegregation-of-little-rock-central-high-school.md) |
+| 1955-05-31 | Brown II instructs states to begin desegregation plans but sets no deadline. — [Racial segregation in the United States](../articles/society-and-people/racial-segregation-in-the-united-states.md) |
 | 1955-05-31 | In Brown II the Court orders desegregation to proceed with all deliberate speed under federal district courts. — [Brown v. Board of Education](../articles/cold-war-and-civil-rights/brown-v-board-of-education.md) |
 | 1955-08 | Attends a two-week desegregation workshop at the Highlander Folk School in Monteagle, Tennessee. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1955-11-27 | Attends a rally at Dexter Avenue Baptist Church where Dr. T. R. M. Howard speaks about Emmett Till's murder. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
@@ -2179,6 +2190,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1968 | Dennis Banks, Clyde Bellecourt and George Mitchell found the American Indian Movement in Minneapolis. — [Native Americans](../articles/native-nations/native-americans.md) |
 | 1968 | Pigmeat Markham's comic, funk-based "Here Comes the Judge" anticipates later rap boasting. — [Hip hop](../articles/culture-and-arts/hip-hop.md) |
 | 1968 | The Fair Housing Act follows the Chicago Freedom Movement's campaign against discriminatory housing in northern cities. — [Great Migration](../articles/gilded-age-and-progressive-era/great-migration.md) |
+| 1968 | The Fair Housing Act is passed; about 80 percent of Black southern schoolchildren still attend schools 90–100 percent nonwhite. — [Racial segregation in the United States](../articles/society-and-people/racial-segregation-in-the-united-states.md) |
 | 1968-03 | Oil companies announce the Prudhoe Bay discovery on the North Slope. — [Alaska](../articles/states-and-territories/alaska.md) |
 | 1968-04-03 | Gives his last speech at Bishop Charles J. Mason Temple in Memphis while supporting striking sanitation workers. — [Martin Luther King Jr.](../articles/people-who-shaped-america/martin-luther-king-jr.md) |
 | 1968-04-04 | Assassinated on a balcony of the Lorraine Motel in Memphis. — [Martin Luther King Jr.](../articles/people-who-shaped-america/martin-luther-king-jr.md) |
@@ -2234,6 +2246,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1973-08-11 | **[Hip hop](../articles/culture-and-arts/hip-hop.md)** (Tradition) |
 | 1973-08-11 | DJ Kool Herc plays the "Back to School Jam" organized by his sister Cindy Campbell at 1520 Sedgwick Avenue in the Bronx. — [Hip hop](../articles/culture-and-arts/hip-hop.md) |
 | 1974 | Domestic workers are brought under the law. — [Minimum wage](../articles/economy-and-work/minimum-wage.md) |
+| 1974-07-25 | Milliken v. Bradley rejects a metropolitan school desegregation plan for Detroit and its suburbs. — [Racial segregation in the United States](../articles/society-and-people/racial-segregation-in-the-united-states.md) |
 | 1974-11-20 | The Justice Department files a new antitrust suit seeking to separate AT&T from Western Electric and its local operating companies. — [Telephone](../articles/science-and-innovation/telephone.md) |
 | 1975 | Congress extends preclearance and updates the formula for the last time, using 1972 election data. — [Shelby County v. Holder](../articles/democracy-and-elections/shelby-county-v-holder.md) |
 | 1975 | Congress extends preclearance for seven years and adds protections for language-minority citizens. — [Voting Rights Act of 1965](../articles/democracy-and-elections/voting-rights-act-of-1965.md) |

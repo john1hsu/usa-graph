@@ -38,7 +38,7 @@ _Which nodes led to, established or affected the most other things in the graph?
 | `us:1964-alaska-earthquake` | 4 | California, federal-reconstruction-and-development-planning-commission-for-alaska, national-tsunami-warning-center, oregon |
 | `us:abolitionism` | 4 | Thirteenth Amendment, Women's suffrage movement, liberty-party, republican-party |
 | `us:chinese-exclusion-act` | 4 | Chinese Americans, chae-chan-ping-v-united-states, geary-act, paper-sons |
-| `us:civil-rights-movement` | 4 | Voting Rights Act of 1965, black-power-movement, civil-rights-act-of-1964, racial-segregation-in-the-united-states |
+| `us:civil-rights-movement` | 4 | Racial segregation in the United States, Voting Rights Act of 1965, black-power-movement, civil-rights-act-of-1964 |
 | `us:colorado-river` | 4 | California, arizona-v-california, colorado-river-compact, colorado-river-indian-tribes |
 | `us:dawes-act` | 4 | Native Americans, dawes-commission, indian-land-fractionation, lone-wolf-v-hitchcock |
 | `us:deepwater-horizon-oil-spill` | 4 | Bureau of Ocean Energy Management, louisiana, national-commission-on-the-bp-deepwater-horizon-oil-spill-and-offshore-drilling, restore-act |
@@ -57,7 +57,7 @@ _Which nodes led to, established or affected the most other things in the graph?
 | `us:attack-on-pearl-harbor` | 3 | Japanese American incarceration during World War II, day-of-infamy-speech, pearl-harbor-investigations |
 | `us:census-and-apportionment` | 3 | Native Americans, United States House of Representatives, redistricting-in-the-united-states |
 
-…and 116 more.
+…and 117 more.
 
 ## Happenings by era
 
@@ -125,7 +125,7 @@ _Which nodes are myths, contested or open to competing interpretations, and what
 | `us:fugitive-slave-act-of-1850` | interpretive |  |
 | `us:george-washington` | interpretive |  |
 
-…and 65 more.
+…and 70 more.
 
 ## Places with nothing tied to them (gap)
 

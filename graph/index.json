@@ -25729,6 +25729,220 @@
   ]
  },
  {
+  "id": "us:racial-segregation-in-the-united-states",
+  "title": "Racial segregation in the United States",
+  "aliases": [
+   "Segregation in the United States",
+   "American racial segregation",
+   "De jure and de facto segregation"
+  ],
+  "type": "Policy",
+  "domain": "society-and-people",
+  "level": "introductory",
+  "evidenceStatus": "interpretive",
+  "file": "articles/society-and-people/racial-segregation-in-the-united-states.md",
+  "created": "2026-12-08",
+  "summary": "The separation of Americans by race in schools, housing, workplaces, the armed forces and public life, imposed by law, government programs, court enforcement and private discrimination, mainly against Black Americans but also against Mexican Americans and other groups, and dismantled only partly by court rulings, executive orders and civil rights laws from the 1940s onward.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "us:african-american-history"
+   },
+   {
+    "predicate": "skos:broader",
+    "object": "us:race-and-ethnicity-in-the-united-states"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:jim-crow-laws"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:plessy-v-ferguson"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:civil-rights-movement"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:servicemens-readjustment-act-of-1944"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:great-migration"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:new-deal"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:montgomery-bus-boycott"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:greensboro-sit-ins"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:desegregation-of-little-rock-central-high-school"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:civil-rights-act-of-1964"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:redlining"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:fair-housing-act"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:milliken-v-bradley"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:woodrow-wilson"
+   },
+   {
+    "predicate": "uso:requires",
+    "object": "us:fourteenth-amendment"
+   },
+   {
+    "predicate": "uso:affected",
+    "object": "us:african-americans",
+    "source": "s4",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:affected",
+    "object": "us:mexican-americans",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:challengedBy",
+    "object": "us:buchanan-v-warley",
+    "source": "s5",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:challengedBy",
+    "object": "us:mendez-v-westminster",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:challengedBy",
+    "object": "us:shelley-v-kraemer",
+    "source": "s6",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:challengedBy",
+    "object": "us:executive-order-9981",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:challengedBy",
+    "object": "us:brown-v-board-of-education",
+    "source": "s2",
+    "confidence": "high"
+   }
+  ],
+  "start": null,
+  "end": null,
+  "review": [
+   {
+    "question": "Why did Buchanan v. Warley not end residential segregation, even though it struck down racial zoning in 1917?",
+    "answer": "The Court rested its ruling on property rights, and segregation continued through other means — private restrictive covenants that courts enforced until Shelley v. Kraemer in 1948, and federal mortgage policies of the HOLC and FHA that refused to back loans in redlined neighborhoods and required all-white sales in developments like Levittown."
+   },
+   {
+    "question": "How did the Mendez v. Westminster case connect to Brown v. Board of Education?",
+    "answer": "Mendez ended segregated \"Mexican\" schools in Orange County in 1946–47 and led California to outlaw school segregation; the NAACP's brief in the case, by lawyers including Thurgood Marshall, became a forerunner of the arguments it made in Brown in 1954."
+   },
+   {
+    "question": "Why does the difference between \"de jure\" and \"de facto\" segregation matter?",
+    "answer": "Segregation created by law or official policy can be found unconstitutional and ordered undone, while segregation treated as the result of private choices may not be; in Milliken v. Bradley (1974) the Court refused a remedy covering Detroit's suburbs without proof that those districts had caused the segregation, and historians such as Richard Rothstein argue that much \"de facto\" segregation was in fact created by government."
+   }
+  ],
+  "timeline": [
+   {
+    "date": "1896",
+    "event": "Plessy v. Ferguson accepts state-imposed separation under the \"separate but equal\" doctrine."
+   },
+   {
+    "date": "1913",
+    "event": "Woodrow Wilson's administration segregates the federal workforce, starting with the Post Office and Treasury."
+   },
+   {
+    "date": "1914-05-11",
+    "event": "Louisville, Kentucky, approves an ordinance assigning city blocks to Black or white residents."
+   },
+   {
+    "date": "1917-11-05",
+    "event": "Buchanan v. Warley strikes down Louisville's racial zoning ordinance."
+   },
+   {
+    "date": "1934",
+    "event": "The Federal Housing Administration is created; its underwriting rules favor all-white developments."
+   },
+   {
+    "date": "1946-02",
+    "event": "Judge Paul McCormick rules for the Mendez family against segregated \"Mexican\" schools in Orange County, California."
+   },
+   {
+    "date": "1947",
+    "event": "The Ninth Circuit upholds Mendez; Governor Earl Warren signs a law ending public school segregation in California."
+   },
+   {
+    "date": "1948",
+    "event": "Shelley v. Kraemer bars courts from enforcing racially restrictive covenants."
+   },
+   {
+    "date": "1948-07-26",
+    "event": "President Truman signs Executive Order 9981 against segregation in the armed forces."
+   },
+   {
+    "date": "1954-05-17",
+    "event": "Brown v. Board of Education rules segregated public schools unconstitutional."
+   },
+   {
+    "date": "1955-05-31",
+    "event": "Brown II instructs states to begin desegregation plans but sets no deadline."
+   },
+   {
+    "date": "1968",
+    "event": "The Fair Housing Act is passed; about 80 percent of Black southern schoolchildren still attend schools 90–100 percent nonwhite."
+   },
+   {
+    "date": "1974-07-25",
+    "event": "Milliken v. Bradley rejects a metropolitan school desegregation plan for Detroit and its suburbs."
+   }
+  ],
+  "misconception": {
+   "myth": "Segregation outside the South was \"de facto\" — the product of private choices and income differences, with no government involvement.",
+   "fact": "Governments outside the Deep South segregated by law and policy too, through Louisville's racial zoning ordinance, Wilson's segregation of federal offices, federal mortgage rules that redlined minority neighborhoods and barred sales to Black buyers in developments such as Levittown, segregated public housing, court enforcement of racial covenants until 1948, and California's separate \"Mexican\" schools.",
+   "why": "Whether segregation is seen as private or governmental decides whether courts and governments treat undoing it as their legal duty, as the Milliken v. Bradley decision showed."
+  },
+  "source_urls": [
+   "https://www.archives.gov/milestone-documents/executive-order-9981",
+   "https://www.archives.gov/milestone-documents/brown-v-board-of-education",
+   "https://www.nps.gov/articles/000/setting-the-precedent-mendez-et-al-v-westminster-school-district-of-orange-county-et-al-and-the-us-courthouse-and-post-office.htm",
+   "https://www.americanyawp.com/text/26-the-affluent-society/",
+   "https://www.law.cornell.edu/supremecourt/text/245/60",
+   "https://www.law.cornell.edu/wex/shelley_v_kraemer_%281948%29",
+   "https://newsroom.haas.berkeley.edu/research/how-woodrow-wilsons-racist-segregation-order-eroded-the-black-civil-service/",
+   "https://api.oyez.org/cases/1973/73-434",
+   "https://www.irp.wisc.edu/wp/wp-content/uploads/2019/03/Focus-34-4a.pdf"
+  ]
+ },
+ {
   "id": "us:reconstruction-era",
   "title": "Reconstruction era",
   "aliases": [
