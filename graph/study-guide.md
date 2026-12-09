@@ -164,6 +164,23 @@ Every review question (with its answer) and every myth-versus-fact in the graph,
 - **Q:** How did the Court's approach to remedies allow segregation to continue for years after 1954?
   **A:** The 1954 ruling did not say how or when schools must desegregate; Brown II in 1955 left it to federal district courts to proceed "with all deliberate speed," and opponents used that vague standard to delay, admit only token numbers of Black students, pass new segregation laws, or, as in Prince Edward County, close public schools from 1959 to 1964.
 
+### [Civil Rights Act of 1964](../articles/cold-war-and-civil-rights/civil-rights-act-of-1964.md) — Law
+
+| Myth | Fact |
+|---|---|
+| The ban on sex discrimination in Title VII was added as a joke, so women's job protections became law by accident. | Howard W. Smith, an opponent of the bill, offered the amendment amid laughter, and some contemporaries believed he meant to sink the bill; but he had backed the Equal Rights Amendment for about twenty years, the National Woman's Party had lobbied him to add sex, eleven of the twelve women in the House spoke for it, and it passed on a 168-to-133 vote. |
+
+**Why it matters:** Repeated by courts, scholars and the public, the "accident" story erases the organized women's lobbying behind the provision and implies it deserves less weight than the rest of the law.
+
+- **Q:** Why did the bill's fate depend on Everett Dirksen and Senate Republicans?
+  **A:** Southern senators were filibustering, and ending debate required 67 votes; with only about 40 strongly committed Democrats, the bill's managers needed Dirksen to bring most Republicans to the 71-to-29 cloture vote.
+- **Q:** How did the Supreme Court justify Title II's ban on segregation in a privately owned motel?
+  **A:** In Heart of Atlanta Motel it held that interstate travel is commerce and that Congress may regulate local businesses that substantially affect it, so the Commerce Clause supported the law despite the Civil Rights Cases of 1883.
+- **Q:** How did Title VI give the federal government leverage over school segregation?
+  **A:** It barred racial discrimination in any federally funded program, and combined with the federal school aid of 1965, officials could threaten to cut off funds to districts that would not desegregate.
+- **Q:** Why did historians and contemporaries disagree about Howard Smith's "sex" amendment?
+  **A:** Smith opposed the bill and the debate drew laughter, which suggested a ploy, but he had long supported the Equal Rights Amendment and was lobbied by the National Woman's Party, and most women in the House backed the change.
+
 ### [Civil rights movement](../articles/cold-war-and-civil-rights/civil-rights-movement.md) — Movement
 
 | Myth | Fact |

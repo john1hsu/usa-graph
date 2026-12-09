@@ -6618,6 +6618,209 @@
   ]
  },
  {
+  "id": "us:civil-rights-act-of-1964",
+  "title": "Civil Rights Act of 1964",
+  "aliases": [
+   "H.R. 7152 (1964)",
+   "Public Law 88-352"
+  ],
+  "type": "Law",
+  "domain": "cold-war-and-civil-rights",
+  "level": "introductory",
+  "evidenceStatus": "legal-text",
+  "file": "articles/cold-war-and-civil-rights/civil-rights-act-of-1964.md",
+  "created": "2026-12-09",
+  "summary": "The federal statute, signed by President Lyndon B. Johnson on July 2, 1964, that outlawed racial segregation in public accommodations and public facilities, barred discrimination in federally funded programs, and banned employment discrimination based on race, color, religion, sex or national origin, creating the Equal Employment Opportunity Commission.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "us:civil-rights-law-in-the-united-states"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:civil-rights-movement"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:voting-rights-act-of-1965"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:jim-crow-laws"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:heart-of-atlanta-motel-v-united-states"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:civil-rights-cases"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:equal-employment-opportunity-commission"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:brown-v-board-of-education"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:greensboro-sit-ins"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:march-on-washington-for-jobs-and-freedom"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:everett-dirksen"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:hubert-humphrey"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:howard-w-smith"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:martha-griffiths"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:fourteenth-amendment"
+   },
+   {
+    "predicate": "uso:requires",
+    "object": "us:jim-crow-laws"
+   },
+   {
+    "predicate": "uso:enactedBy",
+    "object": "us:united-states-congress",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:signedBy",
+    "object": "us:lyndon-b-johnson",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:introducedBy",
+    "object": "us:john-f-kennedy",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:affected",
+    "object": "us:racial-segregation-in-the-united-states",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:protects",
+    "object": "us:right-to-vote",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "uso:influencedBy",
+    "object": "us:national-womans-party",
+    "source": "s7",
+    "confidence": "medium"
+   }
+  ],
+  "start": "1964-07-02",
+  "end": null,
+  "review": [
+   {
+    "question": "Why did the bill's fate depend on Everett Dirksen and Senate Republicans?",
+    "answer": "Southern senators were filibustering, and ending debate required 67 votes; with only about 40 strongly committed Democrats, the bill's managers needed Dirksen to bring most Republicans to the 71-to-29 cloture vote."
+   },
+   {
+    "question": "How did the Supreme Court justify Title II's ban on segregation in a privately owned motel?",
+    "answer": "In Heart of Atlanta Motel it held that interstate travel is commerce and that Congress may regulate local businesses that substantially affect it, so the Commerce Clause supported the law despite the Civil Rights Cases of 1883."
+   },
+   {
+    "question": "How did Title VI give the federal government leverage over school segregation?",
+    "answer": "It barred racial discrimination in any federally funded program, and combined with the federal school aid of 1965, officials could threaten to cut off funds to districts that would not desegregate."
+   },
+   {
+    "question": "Why did historians and contemporaries disagree about Howard Smith's \"sex\" amendment?",
+    "answer": "Smith opposed the bill and the debate drew laughter, which suggested a ploy, but he had long supported the Equal Rights Amendment and was lobbied by the National Woman's Party, and most women in the House backed the change."
+   }
+  ],
+  "timeline": [
+   {
+    "date": "1963-06-19",
+    "event": "Eight days after President John F. Kennedy's televised civil rights address, Representative Emanuel Celler introduces the administration's bill in the House."
+   },
+   {
+    "date": "1963-11-20",
+    "event": "The House Judiciary Committee sends a strengthened bill to the Rules Committee, chaired by Howard W. Smith of Virginia."
+   },
+   {
+    "date": "1963-11-27",
+    "event": "Five days after Kennedy's assassination, President Lyndon B. Johnson urges Congress to pass the bill in an address to a joint session."
+   },
+   {
+    "date": "1963-12-12",
+    "event": "Supporters file a discharge petition to pry the bill out of the Rules Committee."
+   },
+   {
+    "date": "1964-02-08",
+    "event": "Smith offers an amendment adding \"sex\" to the employment title; the House adopts it 168 to 133."
+   },
+   {
+    "date": "1964-02-10",
+    "event": "The House passes H.R. 7152, 290 to 130."
+   },
+   {
+    "date": "1964-05-26",
+    "event": "Senator Everett Dirksen introduces the bipartisan Dirksen–Mansfield substitute during a Southern-led filibuster."
+   },
+   {
+    "date": "1964-06-10",
+    "event": "The Senate invokes cloture 71 to 29, the first time it has ever done so on a civil rights bill."
+   },
+   {
+    "date": "1964-06-19",
+    "event": "The Senate passes the amended bill 73 to 27."
+   },
+   {
+    "date": "1964-07-02",
+    "event": "The House accepts the Senate version 289 to 126, and Johnson signs the Act that evening."
+   },
+   {
+    "date": "1964-12-14",
+    "event": "In Heart of Atlanta Motel v. United States the Supreme Court upholds Title II under the Commerce Clause."
+   },
+   {
+    "date": "1967-10-13",
+    "event": "Executive Order 11375 adds sex to the federal contractors' nondiscrimination order after women's groups object to its omission."
+   }
+  ],
+  "misconception": {
+   "myth": "The ban on sex discrimination in Title VII was added as a joke, so women's job protections became law by accident.",
+   "fact": "Howard W. Smith, an opponent of the bill, offered the amendment amid laughter, and some contemporaries believed he meant to sink the bill; but he had backed the Equal Rights Amendment for about twenty years, the National Woman's Party had lobbied him to add sex, eleven of the twelve women in the House spoke for it, and it passed on a 168-to-133 vote.",
+   "why": "Repeated by courts, scholars and the public, the \"accident\" story erases the organized women's lobbying behind the provision and implies it deserves less weight than the rest of the law."
+  },
+  "source_urls": [
+   "https://www.archives.gov/milestone-documents/civil-rights-act",
+   "https://www.senate.gov/legislative/landmark-legislation/civil-rights-act-of-1964/cloture-and-final-passage-of-the-civil-rights-act-of-1964-essay.htm",
+   "https://www.senate.gov/about/powers-procedures/filibusters-cloture/civil-rights-filibuster-ended.htm",
+   "https://encyclopediavirginia.org/entries/civil-rights-act-of-1964/",
+   "https://www.archives.gov/women/1964-civil-rights-act",
+   "https://supreme.justia.com/cases/federal/us/379/241",
+   "https://openyls.law.yale.edu/entities/publication/61e3c31f-64f4-4053-933b-7bb58d47f33e",
+   "https://www.smithsonianmag.com/history/deep-look-politicians-passed-civil-rights-act-1964-180951799/",
+   "https://www.archives.gov/legislative/features/civil-rights-1964/index.html"
+  ]
+ },
+ {
   "id": "us:civil-rights-movement",
   "title": "Civil rights movement",
   "aliases": [

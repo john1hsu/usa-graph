@@ -3939,6 +3939,119 @@
 <https://github.com/john1hsu/usa-graph/id/chunkey> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/chunkey/timeline/8> .
 <https://github.com/john1hsu/usa-graph/id/chunkey> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/chunkey/timeline/9> .
 <https://github.com/john1hsu/usa-graph/id/chunkey> <https://schema.org/startDate> "0600"^^<http://www.w3.org/2001/XMLSchema#gYear> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Misconception> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/misconception> <https://github.com/john1hsu/usa-graph/ontology#fact> "Howard W. Smith, an opponent of the bill, offered the amendment amid laughter, and some contemporaries believed he meant to sink the bill; but he had backed the Equal Rights Amendment for about twenty years, the National Woman's Party had lobbied him to add sex, eleven of the twelve women in the House spoke for it, and it passed on a 168-to-133 vote." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/misconception> <https://github.com/john1hsu/usa-graph/ontology#myth> "The ban on sex discrimination in Title VII was added as a joke, so women's job protections became law by accident." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/misconception> <https://github.com/john1hsu/usa-graph/ontology#why> "Repeated by courts, scholars and the public, the \"accident\" story erases the organized women's lobbying behind the provision and implies it deserves less weight than the rest of the law." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/1> <http://www.w3.org/2000/01/rdf-schema#label> "Why did the bill's fate depend on Everett Dirksen and Senate Republicans?" .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/1> <https://github.com/john1hsu/usa-graph/ontology#answer> "Southern senators were filibustering, and ending debate required 67 votes; with only about 40 strongly committed Democrats, the bill's managers needed Dirksen to bring most Republicans to the 71-to-29 cloture vote." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/1> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/2> <http://www.w3.org/2000/01/rdf-schema#label> "How did the Supreme Court justify Title II's ban on segregation in a privately owned motel?" .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/2> <https://github.com/john1hsu/usa-graph/ontology#answer> "In Heart of Atlanta Motel it held that interstate travel is commerce and that Congress may regulate local businesses that substantially affect it, so the Commerce Clause supported the law despite the Civil Rights Cases of 1883." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/2> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/3> <http://www.w3.org/2000/01/rdf-schema#label> "How did Title VI give the federal government leverage over school segregation?" .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/3> <https://github.com/john1hsu/usa-graph/ontology#answer> "It barred racial discrimination in any federally funded program, and combined with the federal school aid of 1965, officials could threaten to cut off funds to districts that would not desegregate." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/3> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#ReviewQuestion> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/4> <http://www.w3.org/2000/01/rdf-schema#label> "Why did historians and contemporaries disagree about Howard Smith's \"sex\" amendment?" .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/4> <https://github.com/john1hsu/usa-graph/ontology#answer> "Smith opposed the bill and the debate drew laughter, which suggested a ploy, but he had long supported the Equal Rights Amendment and was lobbied by the National Woman's Party, and most women in the House backed the change." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/4> <https://github.com/john1hsu/usa-graph/ontology#questionFor> <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/10> <http://www.w3.org/2000/01/rdf-schema#label> "The House accepts the Senate version 289 to 126, and Johnson signs the Act that evening." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/10> <https://github.com/john1hsu/usa-graph/ontology#date> "1964-07-02"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/11> <http://www.w3.org/2000/01/rdf-schema#label> "In Heart of Atlanta Motel v. United States the Supreme Court upholds Title II under the Commerce Clause." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/11> <https://github.com/john1hsu/usa-graph/ontology#date> "1964-12-14"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/12> <http://www.w3.org/2000/01/rdf-schema#label> "Executive Order 11375 adds sex to the federal contractors' nondiscrimination order after women's groups object to its omission." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/12> <https://github.com/john1hsu/usa-graph/ontology#date> "1967-10-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/1> <http://www.w3.org/2000/01/rdf-schema#label> "Eight days after President John F. Kennedy's televised civil rights address, Representative Emanuel Celler introduces the administration's bill in the House." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/1> <https://github.com/john1hsu/usa-graph/ontology#date> "1963-06-19"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/2> <http://www.w3.org/2000/01/rdf-schema#label> "The House Judiciary Committee sends a strengthened bill to the Rules Committee, chaired by Howard W. Smith of Virginia." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/2> <https://github.com/john1hsu/usa-graph/ontology#date> "1963-11-20"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/3> <http://www.w3.org/2000/01/rdf-schema#label> "Five days after Kennedy's assassination, President Lyndon B. Johnson urges Congress to pass the bill in an address to a joint session." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/3> <https://github.com/john1hsu/usa-graph/ontology#date> "1963-11-27"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/4> <http://www.w3.org/2000/01/rdf-schema#label> "Supporters file a discharge petition to pry the bill out of the Rules Committee." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/4> <https://github.com/john1hsu/usa-graph/ontology#date> "1963-12-12"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/5> <http://www.w3.org/2000/01/rdf-schema#label> "Smith offers an amendment adding \"sex\" to the employment title; the House adopts it 168 to 133." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/5> <https://github.com/john1hsu/usa-graph/ontology#date> "1964-02-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/6> <http://www.w3.org/2000/01/rdf-schema#label> "The House passes H.R. 7152, 290 to 130." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/6> <https://github.com/john1hsu/usa-graph/ontology#date> "1964-02-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/7> <http://www.w3.org/2000/01/rdf-schema#label> "Senator Everett Dirksen introduces the bipartisan Dirksen–Mansfield substitute during a Southern-led filibuster." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/7> <https://github.com/john1hsu/usa-graph/ontology#date> "1964-05-26"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/8> <http://www.w3.org/2000/01/rdf-schema#label> "The Senate invokes cloture 71 to 29, the first time it has ever done so on a civil rights bill." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/8> <https://github.com/john1hsu/usa-graph/ontology#date> "1964-06-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#TimelineEntry> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/9> <http://www.w3.org/2000/01/rdf-schema#label> "The Senate passes the amended bill 73 to 27." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/9> <https://github.com/john1hsu/usa-graph/ontology#date> "1964-06-19"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://purl.org/dc/terms/created> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Law> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2000/01/rdf-schema#label> "Civil Rights Act of 1964" .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#altLabel> "H.R. 7152 (1964)" .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#altLabel> "Public Law 88-352" .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/usa-graph/id/civil-rights-law-in-the-united-states> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#definition> "The federal statute, signed by President Lyndon B. Johnson on July 2, 1964, that outlawed racial segregation in public accommodations and public facilities, barred discrimination in federally funded programs, and banned employment discrimination based on race, color, religion, sex or national origin, creating the Equal Employment Opportunity Commission." .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/usa-graph/id/scheme/cold-war-and-civil-rights> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#prefLabel> "Civil Rights Act of 1964" .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/brown-v-board-of-education> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/civil-rights-cases> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/civil-rights-movement> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/equal-employment-opportunity-commission> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/everett-dirksen> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/fourteenth-amendment> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/greensboro-sit-ins> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/heart-of-atlanta-motel-v-united-states> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/howard-w-smith> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/hubert-humphrey> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/march-on-washington-for-jobs-and-freedom> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/martha-griffiths> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/usa-graph/id/voting-rights-act-of-1965> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s1> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s2> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s3> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s4> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s5> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s6> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s7> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s8> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s9> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#affected> <https://github.com/john1hsu/usa-graph/id/racial-segregation-in-the-united-states> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#domain> "cold-war-and-civil-rights" .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#enactedBy> <https://github.com/john1hsu/usa-graph/id/united-states-congress> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#evidenceStatus> "legal-text" .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#file> "articles/cold-war-and-civil-rights/civil-rights-act-of-1964.md" .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#influencedBy> <https://github.com/john1hsu/usa-graph/id/national-womans-party> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#introducedBy> <https://github.com/john1hsu/usa-graph/id/john-f-kennedy> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#level> "introductory" .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#misconception> <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/misconception> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#protects> <https://github.com/john1hsu/usa-graph/id/right-to-vote> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#requires> <https://github.com/john1hsu/usa-graph/id/jim-crow-laws> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#signedBy> <https://github.com/john1hsu/usa-graph/id/lyndon-b-johnson> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/10> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/11> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/12> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/1> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/2> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/3> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/4> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/5> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/6> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/7> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/8> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://github.com/john1hsu/usa-graph/ontology#timelineEntry> <https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/9> .
+<https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964> <https://schema.org/startDate> "1964-07-02"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/usa-graph/id/civil-rights-movement/misconception> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Misconception> .
 <https://github.com/john1hsu/usa-graph/id/civil-rights-movement/misconception> <https://github.com/john1hsu/usa-graph/ontology#fact> "The movement was built by many organizations and local people, especially students and Black women such as Ella Baker, Diane Nash, Clara Luper and Gloria Richardson, and it confronted segregation in housing, schools and jobs in Northern cities too, as the 1966 Chicago campaign showed." .
 <https://github.com/john1hsu/usa-graph/id/civil-rights-movement/misconception> <https://github.com/john1hsu/usa-graph/ontology#myth> "The civil rights movement was a Southern story, led from the top by Martin Luther King Jr., against a problem confined to the South." .
@@ -18766,6 +18879,60 @@
 <https://github.com/john1hsu/usa-graph/id/source/chunkey/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
 <https://github.com/john1hsu/usa-graph/id/source/chunkey/s9> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
 <https://github.com/john1hsu/usa-graph/id/source/chunkey/s9> <https://schema.org/url> <https://apps.jefpat.maryland.gov/curatorschoice/CCIssues/2011-01.aspx> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s1> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s1> <http://purl.org/dc/terms/publisher> "National Archives, Milestone Documents" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s1> <http://purl.org/dc/terms/title> "Civil Rights Act (1964)" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s1> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s1> <https://schema.org/url> <https://www.archives.gov/milestone-documents/civil-rights-act> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s2> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s2> <http://purl.org/dc/terms/publisher> "U.S. Senate Historical Office" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s2> <http://purl.org/dc/terms/title> "Civil Rights Act of 1964: Cloture and Final Passage of the Civil Rights Act of 1964" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s2> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s2> <https://schema.org/url> <https://www.senate.gov/legislative/landmark-legislation/civil-rights-act-of-1964/cloture-and-final-passage-of-the-civil-rights-act-of-1964-essay.htm> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s3> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s3> <http://purl.org/dc/terms/publisher> "U.S. Senate Historical Office" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s3> <http://purl.org/dc/terms/title> "Civil Rights Filibuster Ended" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s3> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s3> <https://schema.org/url> <https://www.senate.gov/about/powers-procedures/filibusters-cloture/civil-rights-filibuster-ended.htm> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s4> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s4> <http://purl.org/dc/terms/publisher> "Susan Breitzer, Encyclopedia Virginia (Virginia Humanities)" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s4> <http://purl.org/dc/terms/title> "Civil Rights Act of 1964" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s4> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "scholarly-encyclopedia" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s4> <https://schema.org/url> <https://encyclopediavirginia.org/entries/civil-rights-act-of-1964/> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s5> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s5> <http://purl.org/dc/terms/publisher> "Allen Fisher, Lyndon B. Johnson Presidential Library, National Archives" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s5> <http://purl.org/dc/terms/title> "Women's Rights and the Civil Rights Act of 1964" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s5> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s5> <https://schema.org/url> <https://www.archives.gov/women/1964-civil-rights-act> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s6> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s6> <http://purl.org/dc/terms/publisher> "U.S. Supreme Court (via Justia)" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s6> <http://purl.org/dc/terms/title> "Heart of Atlanta Motel, Inc. v. United States, 379 U.S. 241 (1964)" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s6> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s6> <https://schema.org/url> <https://supreme.justia.com/cases/federal/us/379/241> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s7> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s7> <http://purl.org/dc/terms/publisher> "Yale Journal of Law and Feminism, vol. 20 (2009), via Yale Law School repository" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s7> <http://purl.org/dc/terms/title> "Origins of a Myth: Why Courts, Scholars, and the Public Think Title VII's Ban on Sex Discrimination Was an Accident" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s7> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s7> <https://schema.org/url> <https://openyls.law.yale.edu/entities/publication/61e3c31f-64f4-4053-933b-7bb58d47f33e> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s8> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s8> <http://purl.org/dc/terms/publisher> "Smithsonian magazine" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s8> <http://purl.org/dc/terms/title> "A Deeper Look at the Politicians Who Passed the Civil Rights Act of 1964" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s8> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "magazine" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s8> <https://schema.org/url> <https://www.smithsonianmag.com/history/deep-look-politicians-passed-civil-rights-act-1964-180951799/> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s9> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s9> <http://purl.org/dc/terms/publisher> "National Archives, Center for Legislative Archives" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s9> <http://purl.org/dc/terms/title> "Congress and the Civil Rights Act of 1964" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/usa-graph/ontology#Source> .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s9> <https://github.com/john1hsu/usa-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s9> <https://schema.org/url> <https://www.archives.gov/legislative/features/civil-rights-1964/index.html> .
 <https://github.com/john1hsu/usa-graph/id/source/civil-rights-movement/s10> <http://purl.org/dc/terms/date> "2026-11-14"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/usa-graph/id/source/civil-rights-movement/s10> <http://purl.org/dc/terms/publisher> "Oxford University Press, Oxford Learning Link (Black Liberation from Reconstruction to Black Lives Matter)" .
 <https://github.com/john1hsu/usa-graph/id/source/civil-rights-movement/s10> <http://purl.org/dc/terms/title> "Historian: Jacquelyn Dowd Hall (excerpt from 'The Long Civil Rights Movement and the Political Uses of the Past')" .

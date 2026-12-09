@@ -16,15 +16,15 @@ Pairs of written nodes that share many neighbours but are not yet connected (Ada
 | 3.31 | `us:lawes-divine-morall-and-martiall` | `us:virginia` | `us:anglo-powhatan-wars`, `us:colony-of-virginia`, `us:jamestown`, `us:powhatan`, `us:virginia-general-assembly` |
 | 3.29 | `us:united-states` | `us:war-of-1812` | `us:canada`, `us:chesapeake-bay`, `us:indian-removal-act`, `us:louisiana-purchase`, `us:national-symbols-of-the-united-states` |
 | 3.25 | `us:american-revolutionary-war` | `us:slavery-in-the-united-states` | `us:african-americans`, `us:andrew-jackson`, `us:benjamin-franklin`, `us:chesapeake-bay`, `us:declaration-of-independence` |
-| 3.24 | `us:constitutional-convention` | `us:second-continental-congress` | `us:articles-of-confederation`, `us:benjamin-franklin`, `us:confederation-period`, `us:declaration-of-independence`, `us:george-washington` |
 | 3.23 | `us:cherokee-nation-v-georgia` | `us:dawes-act` | `us:federal-indian-law`, `us:federal-trust-responsibility`, `us:indian-removal-act`, `us:native-americans`, `us:tribal-sovereignty` |
+| 3.23 | `us:constitutional-convention` | `us:second-continental-congress` | `us:articles-of-confederation`, `us:benjamin-franklin`, `us:confederation-period`, `us:declaration-of-independence`, `us:george-washington` |
 | 3.19 | `us:declaration-of-independence` | `us:treaty-of-paris-1783` | `us:american-revolutionary-war`, `us:articles-of-confederation`, `us:benjamin-franklin`, `us:founding-documents-of-the-united-states`, `us:second-continental-congress` |
 | 3.15 | `us:affordable-care-act` | `us:social-security-act` | `us:medicaid`, `us:medicare`, `us:united-states-congress` |
-| 3.14 | `us:martin-luther-king-jr` | `us:racial-segregation-in-the-united-states` | `us:african-american-history`, `us:african-americans`, `us:brown-v-board-of-education`, `us:civil-rights-act-of-1964`, `us:civil-rights-movement` |
 | 3.07 | `us:constitutional-convention` | `us:thomas-jefferson` | `us:benjamin-franklin`, `us:bill-of-rights`, `us:census-and-apportionment`, `us:declaration-of-independence`, `us:electoral-college` |
 | 3.02 | `us:chunkey` | `us:indian-removal-act` | `us:cahokia`, `us:cherokee-nation`, `us:chickasaw-nation`, `us:native-americans` |
 | 2.96 | `us:abolitionism` | `us:pennsylvania` | `us:benjamin-franklin`, `us:harriet-tubman`, `us:liberty-bell`, `us:pennsylvania-gradual-abolition-act`, `us:quakers` |
 | 2.94 | `us:house-of-representatives` | `us:slavery-in-the-united-states` | `us:abraham-lincoln`, `us:census-and-apportionment`, `us:electoral-college`, `us:james-madison`, `us:john-marshall` |
+| 2.94 | `us:martin-luther-king-jr` | `us:racial-segregation-in-the-united-states` | `us:african-american-history`, `us:african-americans`, `us:brown-v-board-of-education`, `us:civil-rights-act-of-1964`, `us:civil-rights-movement` |
 | 2.82 | `us:george-washington` | `us:james-madison` | `us:alexander-hamilton`, `us:articles-of-confederation`, `us:bill-of-rights`, `us:constitutional-convention`, `us:presidency-of-the-united-states` |
 | 2.76 | `us:native-americans` | `us:united-states-congress` | `us:census-and-apportionment`, `us:covid-19-pandemic-in-the-united-states`, `us:dawes-act`, `us:hayden-geological-survey-of-1871`, `us:indian-removal-act` |
 | 2.73 | `us:james-madison` | `us:united-states-congress` | `us:articles-of-confederation`, `us:bill-of-rights`, `us:constitutional-convention`, `us:electoral-college`, `us:house-of-representatives` |

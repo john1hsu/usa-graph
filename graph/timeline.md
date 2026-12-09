@@ -2114,14 +2114,20 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1963 | In Arizona v. California the Supreme Court settles the Lower Basin division and recognizes reserved water rights for five reservations. — [Colorado River](../articles/geography-and-environment/colorado-river.md) |
 | 1963 | In Gray v. Sanders the Court strikes down Georgia's county-unit system, declaring the principle of one person, one vote. — [Reynolds v. Sims](../articles/democracy-and-elections/reynolds-v-sims.md) |
 | 1963-04 | Arrested during SCLC's Birmingham campaign; writes his Letter from Birmingham Jail. — [Martin Luther King Jr.](../articles/people-who-shaped-america/martin-luther-king-jr.md) |
+| 1963-06-19 | Eight days after President John F. Kennedy's televised civil rights address, Representative Emanuel Celler introduces the administration's bill in the House. — [Civil Rights Act of 1964](../articles/cold-war-and-civil-rights/civil-rights-act-of-1964.md) |
 | 1963-08-27 | Dies in Ghana as a Ghanaian citizen, the day before the March on Washington. — [W. E. B. Du Bois](../articles/people-who-shaped-america/w-e-b-du-bois.md) |
 | 1963-08-28 | More than 200,000 people join the March on Washington for Jobs and Freedom. — [Civil rights movement](../articles/cold-war-and-civil-rights/civil-rights-movement.md) |
 | 1963-08-28 | Speaks at the March on Washington for Jobs and Freedom before more than 200,000 people. — [Martin Luther King Jr.](../articles/people-who-shaped-america/martin-luther-king-jr.md) |
 | 1963-10 | Attorney General Robert Kennedy authorizes FBI wiretaps on King's home and SCLC offices. — [Martin Luther King Jr.](../articles/people-who-shaped-america/martin-luther-king-jr.md) |
 | 1963-11-13 | The Supreme Court hears oral argument in Reynolds v. Sims. — [Reynolds v. Sims](../articles/democracy-and-elections/reynolds-v-sims.md) |
+| 1963-11-20 | The House Judiciary Committee sends a strengthened bill to the Rules Committee, chaired by Howard W. Smith of Virginia. — [Civil Rights Act of 1964](../articles/cold-war-and-civil-rights/civil-rights-act-of-1964.md) |
+| 1963-11-27 | Five days after Kennedy's assassination, President Lyndon B. Johnson urges Congress to pass the bill in an address to a joint session. — [Civil Rights Act of 1964](../articles/cold-war-and-civil-rights/civil-rights-act-of-1964.md) |
+| 1963-12-12 | Supporters file a discharge petition to pry the bill out of the Rules Committee. — [Civil Rights Act of 1964](../articles/cold-war-and-civil-rights/civil-rights-act-of-1964.md) |
 | 1964 | A riot over flying Panama's flag in the Canal Zone briefly breaks U.S.-Panamanian relations. — [Panama Canal](../articles/foreign-relations-and-military/panama-canal.md) |
 | 1964 | B.B. King records the album Live at the Regal at Chicago's Regal Theater. — [Blues](../articles/culture-and-arts/blues.md) |
 | 1964 | In Wesberry v. Sanders the Court requires congressional districts to be as equal in population as practicable. — [Reynolds v. Sims](../articles/democracy-and-elections/reynolds-v-sims.md) |
+| 1964-02-08 | Smith offers an amendment adding "sex" to the employment title; the House adopts it 168 to 133. — [Civil Rights Act of 1964](../articles/cold-war-and-civil-rights/civil-rights-act-of-1964.md) |
+| 1964-02-10 | The House passes H.R. 7152, 290 to 130. — [Civil Rights Act of 1964](../articles/cold-war-and-civil-rights/civil-rights-act-of-1964.md) |
 | 1964-03-27 | **[1964 Alaska earthquake](../articles/geography-and-environment/1964-alaska-earthquake.md)** (Event) |
 | 1964-03-27 | A magnitude 9.2 earthquake, the largest recorded in U.S. history, and its tsunamis kill 129 people. — [Alaska](../articles/states-and-territories/alaska.md) |
 | 1964-03-27 | About four hours after the quake the open-ocean tsunami reaches Oregon; it kills four children at Beverly Beach and 12 people at Crescent City, California. — [1964 Alaska earthquake](../articles/geography-and-environment/1964-alaska-earthquake.md) |
@@ -2130,15 +2136,21 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1964-03-28 | President Johnson declares Alaska a disaster area and directs federal agencies and the military to assist. — [1964 Alaska earthquake](../articles/geography-and-environment/1964-alaska-earthquake.md) |
 | 1964-04-02 | Executive Order 11150 creates the Federal Reconstruction and Development Planning Commission for Alaska. — [1964 Alaska earthquake](../articles/geography-and-environment/1964-alaska-earthquake.md) |
 | 1964-05-25 | The U.S. Supreme Court rules against Prince Edward County in Griffin, and the schools reopen. — [Virginia](../articles/states-and-territories/virginia.md) |
+| 1964-05-26 | Senator Everett Dirksen introduces the bipartisan Dirksen–Mansfield substitute during a Southern-led filibuster. — [Civil Rights Act of 1964](../articles/cold-war-and-civil-rights/civil-rights-act-of-1964.md) |
+| 1964-06-10 | The Senate invokes cloture 71 to 29, the first time it has ever done so on a civil rights bill. — [Civil Rights Act of 1964](../articles/cold-war-and-civil-rights/civil-rights-act-of-1964.md) |
 | 1964-06-15 | **[Reynolds v. Sims](../articles/democracy-and-elections/reynolds-v-sims.md)** (CourtCase) |
 | 1964-06-15 | The Court decides Reynolds 8 to 1 along with companion cases from New York, Maryland, Virginia, Delaware and Colorado. — [Reynolds v. Sims](../articles/democracy-and-elections/reynolds-v-sims.md) |
+| 1964-06-19 | The Senate passes the amended bill 73 to 27. — [Civil Rights Act of 1964](../articles/cold-war-and-civil-rights/civil-rights-act-of-1964.md) |
 | 1964-06-21 | Mississippi Freedom Summer begins; James Chaney, Andrew Goodman and Michael Schwerner are murdered by Klansmen in Neshoba County. — [Civil rights movement](../articles/cold-war-and-civil-rights/civil-rights-movement.md) |
+| 1964-07-02 | **[Civil Rights Act of 1964](../articles/cold-war-and-civil-rights/civil-rights-act-of-1964.md)** (Law) |
 | 1964-07-02 | President Lyndon B. Johnson signs the Civil Rights Act of 1964. — [Civil rights movement](../articles/cold-war-and-civil-rights/civil-rights-movement.md) |
 | 1964-07-02 | The Civil Rights Act outlaws segregation in businesses such as theaters, restaurants and hotels. — [Jim Crow laws](../articles/gilded-age-and-progressive-era/jim-crow-laws.md) |
+| 1964-07-02 | The House accepts the Senate version 289 to 126, and Johnson signs the Act that evening. — [Civil Rights Act of 1964](../articles/cold-war-and-civil-rights/civil-rights-act-of-1964.md) |
 | 1964-07-19 | Cahokia Mounds is designated a National Historic Landmark. — [Cahokia](../articles/native-nations/cahokia.md) |
 | 1964-09-08 | Prince Edward County's public schools reopen after the Supreme Court's Griffin decision. — [Brown v. Board of Education](../articles/cold-war-and-civil-rights/brown-v-board-of-education.md) |
 | 1964-10-20 | Dies in New York City at age 90; buried at West Branch, Iowa. — [Herbert Hoover](../articles/presidents-and-founders/herbert-hoover.md) |
 | 1964-12 | Receives the Nobel Peace Prize. — [Martin Luther King Jr.](../articles/people-who-shaped-america/martin-luther-king-jr.md) |
+| 1964-12-14 | In Heart of Atlanta Motel v. United States the Supreme Court upholds Title II under the Commerce Clause. — [Civil Rights Act of 1964](../articles/cold-war-and-civil-rights/civil-rights-act-of-1964.md) |
 | 1965 | Joins the staff of U.S. Representative John Conyers, where she works until 1988. — [Rosa Parks](../articles/people-who-shaped-america/rosa-parks.md) |
 | 1965 | Medicare is created through the Social Security system. — [Social Security Act](../articles/depression-and-world-war/social-security-act.md) |
 | 1965 | The Immigration and Nationality Act ends the national-origins quota system. — [Chinese Exclusion Act](../articles/gilded-age-and-progressive-era/chinese-exclusion-act.md) |
@@ -2183,6 +2195,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1967-06-12 | Loving v. Virginia unanimously strikes down a state ban on interracial marriage. — [Jim Crow laws](../articles/gilded-age-and-progressive-era/jim-crow-laws.md) |
 | 1967-07-23 | A police raid on an unlicensed bar on 12th Street sets off five days of unrest in which 43 people die. — [Detroit](../articles/regions-cities-and-landmarks/detroit.md) |
 | 1967-10-02 | Thurgood Marshall is sworn in as the first African American justice. — [Supreme Court of the United States](../articles/constitution-and-government/supreme-court-of-the-united-states.md) |
+| 1967-10-13 | Executive Order 11375 adds sex to the federal contractors' nondiscrimination order after women's groups object to its omission. — [Civil Rights Act of 1964](../articles/cold-war-and-civil-rights/civil-rights-act-of-1964.md) |
 | 1967-11 | Announces the Poor People's Campaign. — [Martin Luther King Jr.](../articles/people-who-shaped-america/martin-luther-king-jr.md) |
 | 1968 | A new Civil Rights Act prohibits discrimination in housing. — [Jim Crow laws](../articles/gilded-age-and-progressive-era/jim-crow-laws.md) |
 | 1968 | About 1,300 Black sanitation workers in AFSCME Local 1733 strike in Memphis for 65 days. — [Labor movement](../articles/economy-and-work/labor-movement.md) |

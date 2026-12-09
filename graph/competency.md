@@ -38,7 +38,7 @@ _Which nodes led to, established or affected the most other things in the graph?
 | `us:1964-alaska-earthquake` | 4 | California, federal-reconstruction-and-development-planning-commission-for-alaska, national-tsunami-warning-center, oregon |
 | `us:abolitionism` | 4 | Thirteenth Amendment, Women's suffrage movement, liberty-party, republican-party |
 | `us:chinese-exclusion-act` | 4 | Chinese Americans, chae-chan-ping-v-united-states, geary-act, paper-sons |
-| `us:civil-rights-movement` | 4 | Racial segregation in the United States, Voting Rights Act of 1965, black-power-movement, civil-rights-act-of-1964 |
+| `us:civil-rights-movement` | 4 | Civil Rights Act of 1964, Racial segregation in the United States, Voting Rights Act of 1965, black-power-movement |
 | `us:colorado-river` | 4 | California, arizona-v-california, colorado-river-compact, colorado-river-indian-tribes |
 | `us:dawes-act` | 4 | Native Americans, dawes-commission, indian-land-fractionation, lone-wolf-v-hitchcock |
 | `us:deepwater-horizon-oil-spill` | 4 | Bureau of Ocean Energy Management, louisiana, national-commission-on-the-bp-deepwater-horizon-oil-spill-and-offshore-drilling, restore-act |
@@ -57,7 +57,7 @@ _Which nodes led to, established or affected the most other things in the graph?
 | `us:attack-on-pearl-harbor` | 3 | Japanese American incarceration during World War II, day-of-infamy-speech, pearl-harbor-investigations |
 | `us:census-and-apportionment` | 3 | Native Americans, United States House of Representatives, redistricting-in-the-united-states |
 
-…and 117 more.
+…and 118 more.
 
 ## Happenings by era
 
@@ -182,6 +182,7 @@ _Which amendments, laws and court cases protect each right?_ — `queries/11-rig
 | `us:equal-protection` | `us:obergefell-v-hodges` |
 | `us:freedom-from-slavery-and-involuntary-servitude` | `us:thirteenth-amendment` |
 | `us:right-to-marry` | `us:obergefell-v-hodges` |
+| `us:right-to-vote` | `us:civil-rights-act-of-1964` |
 | `us:right-to-vote` | `us:fifteenth-amendment` |
 | `us:right-to-vote` | `us:nineteenth-amendment` |
 | `us:right-to-vote` | `us:twenty-sixth-amendment` |

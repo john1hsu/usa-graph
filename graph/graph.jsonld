@@ -5384,6 +5384,157 @@
    }
   },
   {
+   "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/misconception",
+   "@type": "uso:Misconception",
+   "uso:fact": "Howard W. Smith, an opponent of the bill, offered the amendment amid laughter, and some contemporaries believed he meant to sink the bill; but he had backed the Equal Rights Amendment for about twenty years, the National Woman's Party had lobbied him to add sex, eleven of the twelve women in the House spoke for it, and it passed on a 168-to-133 vote.",
+   "uso:myth": "The ban on sex discrimination in Title VII was added as a joke, so women's job protections became law by accident.",
+   "uso:why": "Repeated by courts, scholars and the public, the \"accident\" story erases the organized women's lobbying behind the provision and implies it deserves less weight than the rest of the law."
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/1",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why did the bill's fate depend on Everett Dirksen and Senate Republicans?",
+   "uso:answer": "Southern senators were filibustering, and ending debate required 67 votes; with only about 40 strongly committed Democrats, the bill's managers needed Dirksen to bring most Republicans to the 71-to-29 cloture vote.",
+   "uso:questionFor": {
+    "@id": "us:civil-rights-act-of-1964"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/2",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "How did the Supreme Court justify Title II's ban on segregation in a privately owned motel?",
+   "uso:answer": "In Heart of Atlanta Motel it held that interstate travel is commerce and that Congress may regulate local businesses that substantially affect it, so the Commerce Clause supported the law despite the Civil Rights Cases of 1883.",
+   "uso:questionFor": {
+    "@id": "us:civil-rights-act-of-1964"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/3",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "How did Title VI give the federal government leverage over school segregation?",
+   "uso:answer": "It barred racial discrimination in any federally funded program, and combined with the federal school aid of 1965, officials could threaten to cut off funds to districts that would not desegregate.",
+   "uso:questionFor": {
+    "@id": "us:civil-rights-act-of-1964"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/review/4",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why did historians and contemporaries disagree about Howard Smith's \"sex\" amendment?",
+   "uso:answer": "Smith opposed the bill and the debate drew laughter, which suggested a ploy, but he had long supported the Equal Rights Amendment and was lobbied by the National Woman's Party, and most women in the House backed the change.",
+   "uso:questionFor": {
+    "@id": "us:civil-rights-act-of-1964"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/1",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Eight days after President John F. Kennedy's televised civil rights address, Representative Emanuel Celler introduces the administration's bill in the House.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1963-06-19"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/10",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The House accepts the Senate version 289 to 126, and Johnson signs the Act that evening.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1964-07-02"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/11",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "In Heart of Atlanta Motel v. United States the Supreme Court upholds Title II under the Commerce Clause.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1964-12-14"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/12",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Executive Order 11375 adds sex to the federal contractors' nondiscrimination order after women's groups object to its omission.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1967-10-13"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/2",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The House Judiciary Committee sends a strengthened bill to the Rules Committee, chaired by Howard W. Smith of Virginia.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1963-11-20"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/3",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Five days after Kennedy's assassination, President Lyndon B. Johnson urges Congress to pass the bill in an address to a joint session.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1963-11-27"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/4",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Supporters file a discharge petition to pry the bill out of the Rules Committee.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1963-12-12"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/5",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Smith offers an amendment adding \"sex\" to the employment title; the House adopts it 168 to 133.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1964-02-08"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/6",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The House passes H.R. 7152, 290 to 130.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1964-02-10"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/7",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Senator Everett Dirksen introduces the bipartisan Dirksen–Mansfield substitute during a Southern-led filibuster.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1964-05-26"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/8",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Senate invokes cloture 71 to 29, the first time it has ever done so on a civil rights bill.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1964-06-10"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/9",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Senate passes the amended bill 73 to 27.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1964-06-19"
+   }
+  },
+  {
    "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-movement/misconception",
    "@type": "uso:Misconception",
    "uso:fact": "The movement was built by many organizations and local people, especially students and Black women such as Ella Baker, Diane Nash, Clara Luper and Gloria Richardson, and it confronted segregation in housing, schools and jobs in Northern cities too, as the 1966 Chicago campaign showed.",
@@ -27510,6 +27661,132 @@
     "@id": "https://apps.jefpat.maryland.gov/curatorschoice/CCIssues/2011-01.aspx"
    },
    "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s1",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "National Archives, Milestone Documents",
+   "dcterms:title": "Civil Rights Act (1964)",
+   "schema:url": {
+    "@id": "https://www.archives.gov/milestone-documents/civil-rights-act"
+   },
+   "uso:sourceType": "primary"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s2",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "U.S. Senate Historical Office",
+   "dcterms:title": "Civil Rights Act of 1964: Cloture and Final Passage of the Civil Rights Act of 1964",
+   "schema:url": {
+    "@id": "https://www.senate.gov/legislative/landmark-legislation/civil-rights-act-of-1964/cloture-and-final-passage-of-the-civil-rights-act-of-1964-essay.htm"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s3",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "U.S. Senate Historical Office",
+   "dcterms:title": "Civil Rights Filibuster Ended",
+   "schema:url": {
+    "@id": "https://www.senate.gov/about/powers-procedures/filibusters-cloture/civil-rights-filibuster-ended.htm"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s4",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "Susan Breitzer, Encyclopedia Virginia (Virginia Humanities)",
+   "dcterms:title": "Civil Rights Act of 1964",
+   "schema:url": {
+    "@id": "https://encyclopediavirginia.org/entries/civil-rights-act-of-1964/"
+   },
+   "uso:sourceType": "scholarly-encyclopedia"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s5",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "Allen Fisher, Lyndon B. Johnson Presidential Library, National Archives",
+   "dcterms:title": "Women's Rights and the Civil Rights Act of 1964",
+   "schema:url": {
+    "@id": "https://www.archives.gov/women/1964-civil-rights-act"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s6",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "U.S. Supreme Court (via Justia)",
+   "dcterms:title": "Heart of Atlanta Motel, Inc. v. United States, 379 U.S. 241 (1964)",
+   "schema:url": {
+    "@id": "https://supreme.justia.com/cases/federal/us/379/241"
+   },
+   "uso:sourceType": "primary"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s7",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "Yale Journal of Law and Feminism, vol. 20 (2009), via Yale Law School repository",
+   "dcterms:title": "Origins of a Myth: Why Courts, Scholars, and the Public Think Title VII's Ban on Sex Discrimination Was an Accident",
+   "schema:url": {
+    "@id": "https://openyls.law.yale.edu/entities/publication/61e3c31f-64f4-4053-933b-7bb58d47f33e"
+   },
+   "uso:sourceType": "academic"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s8",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "Smithsonian magazine",
+   "dcterms:title": "A Deeper Look at the Politicians Who Passed the Civil Rights Act of 1964",
+   "schema:url": {
+    "@id": "https://www.smithsonianmag.com/history/deep-look-politicians-passed-civil-rights-act-1964-180951799/"
+   },
+   "uso:sourceType": "magazine"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s9",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "National Archives, Center for Legislative Archives",
+   "dcterms:title": "Congress and the Civil Rights Act of 1964",
+   "schema:url": {
+    "@id": "https://www.archives.gov/legislative/features/civil-rights-1964/index.html"
+   },
+   "uso:sourceType": "primary"
   },
   {
    "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-movement/s1",
@@ -59649,6 +59926,170 @@
     },
     {
      "@id": "https://github.com/john1hsu/usa-graph/id/chunkey/timeline/9"
+    }
+   ]
+  },
+  {
+   "@id": "us:civil-rights-act-of-1964",
+   "@type": "uso:Law",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/civil-rights-act-of-1964/s9"
+    }
+   ],
+   "rdfs:label": "Civil Rights Act of 1964",
+   "schema:startDate": {
+    "@type": "xsd:date",
+    "@value": "1964-07-02"
+   },
+   "skos:altLabel": [
+    "H.R. 7152 (1964)",
+    "Public Law 88-352"
+   ],
+   "skos:broader": {
+    "@id": "us:civil-rights-law-in-the-united-states"
+   },
+   "skos:definition": "The federal statute, signed by President Lyndon B. Johnson on July 2, 1964, that outlawed racial segregation in public accommodations and public facilities, barred discrimination in federally funded programs, and banned employment discrimination based on race, color, religion, sex or national origin, creating the Equal Employment Opportunity Commission.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/scheme/cold-war-and-civil-rights"
+   },
+   "skos:prefLabel": "Civil Rights Act of 1964",
+   "skos:related": [
+    {
+     "@id": "us:brown-v-board-of-education"
+    },
+    {
+     "@id": "us:civil-rights-cases"
+    },
+    {
+     "@id": "us:civil-rights-movement"
+    },
+    {
+     "@id": "us:equal-employment-opportunity-commission"
+    },
+    {
+     "@id": "us:everett-dirksen"
+    },
+    {
+     "@id": "us:fourteenth-amendment"
+    },
+    {
+     "@id": "us:greensboro-sit-ins"
+    },
+    {
+     "@id": "us:heart-of-atlanta-motel-v-united-states"
+    },
+    {
+     "@id": "us:howard-w-smith"
+    },
+    {
+     "@id": "us:hubert-humphrey"
+    },
+    {
+     "@id": "us:jim-crow-laws"
+    },
+    {
+     "@id": "us:march-on-washington-for-jobs-and-freedom"
+    },
+    {
+     "@id": "us:martha-griffiths"
+    },
+    {
+     "@id": "us:voting-rights-act-of-1965"
+    }
+   ],
+   "uso:affected": {
+    "@id": "us:racial-segregation-in-the-united-states"
+   },
+   "uso:domain": "cold-war-and-civil-rights",
+   "uso:enactedBy": {
+    "@id": "us:united-states-congress"
+   },
+   "uso:evidenceStatus": "legal-text",
+   "uso:file": "articles/cold-war-and-civil-rights/civil-rights-act-of-1964.md",
+   "uso:influencedBy": {
+    "@id": "us:national-womans-party"
+   },
+   "uso:introducedBy": {
+    "@id": "us:john-f-kennedy"
+   },
+   "uso:level": "introductory",
+   "uso:misconception": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/misconception"
+   },
+   "uso:protects": {
+    "@id": "us:right-to-vote"
+   },
+   "uso:requires": {
+    "@id": "us:jim-crow-laws"
+   },
+   "uso:signedBy": {
+    "@id": "us:lyndon-b-johnson"
+   },
+   "uso:timelineEntry": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/12"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/civil-rights-act-of-1964/timeline/9"
     }
    ]
   },
