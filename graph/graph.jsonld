@@ -129,6 +129,130 @@
    }
   },
   {
+   "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/misconception",
+   "@type": "uso:Misconception",
+   "uso:fact": "The 2020 questionnaire had no citizenship question. The administration sought to add one, but the Supreme Court ruled against the plan in June 2019, finding the government's stated reason contrived, and the census went ahead without it.",
+   "uso:myth": "The 2020 census form asked every household whether its members were U.S. citizens.",
+   "uso:why": "The question was announced in 2018 and fought over in the courts for more than a year, so many people heard about the plan but not its outcome; earlier censuses had asked about citizenship or birthplace, and the American Community Survey still does."
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/review/1",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why were the 2020 apportionment counts delivered in April 2021 rather than by the end of 2020?",
+   "uso:answer": "COVID-19 forced the Census Bureau to pause field operations and push door-to-door follow-up back about three months to mid-July 2020, with field data collection running until October 15, so processing could not finish in time for the December 31, 2020 deadline and the counts reached the President on April 26, 2021.",
+   "uso:questionFor": {
+    "@id": "us:2020-united-states-census"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/review/2",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "How did the Supreme Court's 2019 decision shape the 2020 questionnaire?",
+   "uso:answer": "The Court held that the Constitution allows a census to ask about citizenship, but it found the Commerce Department's Voting Rights Act rationale contrived and sent the decision back to the agency, and the 2020 form was printed and fielded without a citizenship question.",
+   "uso:questionFor": {
+    "@id": "us:2020-united-states-census"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/review/3",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why does it matter that the Post-Enumeration Survey found undercounts of some groups even though the national total was accurate?",
+   "uso:answer": "Census counts steer House seats, redistricting and an estimated $1.5 trillion or more a year in federal funds, so a 4.99 percent undercount of Hispanic residents, 3.30 percent of Black residents and 5.64 percent of American Indians on reservations shifts representation and resources away from those communities while overcounted groups gain.",
+   "uso:questionFor": {
+    "@id": "us:2020-united-states-census"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/1",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Commerce Secretary Wilbur Ross announces in a memo that a citizenship question will be added to the 2020 census.",
+   "uso:date": {
+    "@type": "xsd:gYearMonth",
+    "@value": "2018-03"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/10",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The same redistricting data are delivered to states and the public in an easier-to-use format.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "2021-09-16"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/2",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Supreme Court decides Department of Commerce v. New York, finding the stated reason for the question contrived and sending the matter back to the agency.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "2019-06-27"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/3",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Enumeration begins in remote Alaska, the first part of the country counted.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "2020-01-21"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/4",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Households begin responding online, by phone and by mail.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "2020-03-12"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/5",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Census Day, the reference date for the count.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "2020-04-01"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/6",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Door-to-door Nonresponse Followup begins, about three months late because of COVID-19.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "2020-07-16"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/7",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Self-response and all field data collection end.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "2020-10-15"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/8",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Commerce Secretary Gina Raimondo delivers apportionment counts to the President, missing the December 31, 2020 statutory deadline.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "2021-04-26"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/9",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Redistricting data are released in legacy format, showing a far more diverse and multiracial nation.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "2021-08-12"
+   }
+  },
+  {
    "@id": "https://github.com/john1hsu/usa-graph/id/abner-doubleday-baseball-myth/misconception",
    "@type": "uso:Misconception",
    "uso:fact": "Doubleday was a West Point cadet throughout 1839, never claimed any part in baseball, and left dozens of diaries that never mention it. The only witness was a man who was five years old in 1839, and Americans were playing base ball and printing its name decades earlier. Historians describe the game as evolving from older bat-and-ball games, not as one person's invention.",
@@ -22957,6 +23081,118 @@
     "@id": "https://oregonencyclopedia.org/articles/oregon_tsunami_hazard_mitigation_program"
    },
    "uso:sourceType": "scholarly-encyclopedia"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/2020-united-states-census/s1",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "U.S. Census Bureau",
+   "dcterms:title": "2020 Census Operational Timeline and Adjustments Due to COVID-19",
+   "schema:url": {
+    "@id": "https://census.gov/programs-surveys/decennial-census/decade/2020/planning-management/operational-adjustments.html"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/2020-united-states-census/s2",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "U.S. Census Bureau",
+   "dcterms:title": "U.S. Census Bureau Today Delivers State Population Totals for Congressional Apportionment",
+   "schema:url": {
+    "@id": "https://census.gov/library/stories/2021/04/2020-census-data-release.html"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/2020-united-states-census/s3",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "U.S. Census Bureau",
+   "dcterms:title": "Census Bureau Releases Estimates of Undercount and Overcount in the 2020 Census",
+   "schema:url": {
+    "@id": "https://www.census.gov/newsroom/press-releases/2022/2020-census-estimates-of-undercount-and-overcount.html"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/2020-united-states-census/s4",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "U.S. Census Bureau",
+   "dcterms:title": "2020 Census Statistics Highlight Local Population Changes and Nation's Racial and Ethnic Diversity",
+   "schema:url": {
+    "@id": "https://www.census.gov/newsroom/press-releases/2021/population-changes-nations-diversity.html"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/2020-united-states-census/s5",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "U.S. Census Bureau",
+   "dcterms:title": "2020 Census Illuminates Racial and Ethnic Composition of the Country",
+   "schema:url": {
+    "@id": "https://census.gov/library/stories/2021/08/improved-race-ethnicity-measures-reveal-united-states-population-much-more-multiracial.html"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/2020-united-states-census/s6",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "U.S. Census Bureau",
+   "dcterms:title": "2019 Census Test Report",
+   "schema:url": {
+    "@id": "https://www.census.gov/programs-surveys/decennial-census/decade/2020/planning-management/plan/testing-activities/2019-census-test/2019-census-test-report.html"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/2020-united-states-census/s7",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Supreme Court of the United States",
+   "dcterms:title": "Department of Commerce v. New York, 588 U.S. ___ (2019), No. 18-966 (slip opinion)",
+   "schema:url": {
+    "@id": "https://supremecourt.gov/opinions/18pdf/18-966_bq7c.Pdf"
+   },
+   "uso:sourceType": "primary"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/2020-united-states-census/s8",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Pew Research Center (D'Vera Cohn)",
+   "dcterms:title": "What to know about the 2020 census",
+   "schema:url": {
+    "@id": "https://www.pewresearch.org/short-reads/2020/03/12/what-to-know-about-the-2020-census/"
+   },
+   "uso:sourceType": "institutional"
   },
   {
    "@id": "https://github.com/john1hsu/usa-graph/id/source/abner-doubleday-baseball-myth/s1",
@@ -54358,6 +54594,151 @@
     },
     {
      "@id": "https://github.com/john1hsu/usa-graph/id/1964-alaska-earthquake/timeline/8"
+    }
+   ]
+  },
+  {
+   "@id": "us:2020-united-states-census",
+   "@type": "uso:Event",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/2020-united-states-census/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/2020-united-states-census/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/2020-united-states-census/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/2020-united-states-census/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/2020-united-states-census/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/2020-united-states-census/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/2020-united-states-census/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/2020-united-states-census/s8"
+    }
+   ],
+   "rdfs:label": "2020 United States census",
+   "schema:endDate": {
+    "@type": "xsd:date",
+    "@value": "2021-09-16"
+   },
+   "schema:startDate": {
+    "@type": "xsd:date",
+    "@value": "2020-01-21"
+   },
+   "skos:altLabel": [
+    "2020 census",
+    "2020 decennial census",
+    "Census 2020",
+    "Twenty-fourth United States census"
+   ],
+   "skos:broader": {
+    "@id": "us:census-and-apportionment"
+   },
+   "skos:definition": "The twenty-fourth federal count of everyone living in the United States, taken as of April 1, 2020, which found a resident population of 331,449,281; carried out during the COVID-19 pandemic and after a Supreme Court fight over a citizenship question, it reapportioned the House in April 2021 and supplied the data for a new round of redistricting.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/scheme/contemporary-america"
+   },
+   "skos:prefLabel": "2020 United States census",
+   "skos:related": [
+    {
+     "@id": "us:african-americans"
+    },
+    {
+     "@id": "us:asian-americans"
+    },
+    {
+     "@id": "us:covid-19-pandemic-in-the-united-states"
+    },
+    {
+     "@id": "us:department-of-commerce-v-new-york"
+    },
+    {
+     "@id": "us:hispanic-and-latino-americans"
+    },
+    {
+     "@id": "us:house-of-representatives"
+    },
+    {
+     "@id": "us:native-americans"
+    },
+    {
+     "@id": "us:redistricting-in-the-united-states"
+    },
+    {
+     "@id": "us:united-states-constitution"
+    }
+   ],
+   "uso:affected": [
+    {
+     "@id": "us:house-of-representatives"
+    },
+    {
+     "@id": "us:native-americans"
+    }
+   ],
+   "uso:domain": "contemporary-america",
+   "uso:evidenceStatus": "established",
+   "uso:file": "articles/contemporary-america/2020-united-states-census.md",
+   "uso:influencedBy": {
+    "@id": "us:department-of-commerce-v-new-york"
+   },
+   "uso:ledTo": {
+    "@id": "us:redistricting-in-the-united-states"
+   },
+   "uso:level": "introductory",
+   "uso:misconception": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/misconception"
+   },
+   "uso:occurredIn": {
+    "@id": "us:united-states"
+   },
+   "uso:requires": {
+    "@id": "us:census-and-apportionment"
+   },
+   "uso:timelineEntry": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/2020-united-states-census/timeline/9"
     }
    ]
   },

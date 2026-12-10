@@ -2523,24 +2523,30 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 2016-06-26 | Panama's expanded canal opens with new locks on both coasts. — [Third Locks Project](../articles/foreign-relations-and-military/third-locks-project.md) |
 | 2016-06-26 | The inaugural transit of the expanded canal begins at the new Agua Clara Locks on the Atlantic side. — [Gatun Locks](../articles/regions-cities-and-landmarks/gatun-locks.md) |
 | 2017-06-28 | A section of the counter goes on permanent display at the Smithsonian's National Museum of American History. — [Greensboro sit-ins](../articles/cold-war-and-civil-rights/greensboro-sit-ins.md) |
+| 2018-03 | Commerce Secretary Wilbur Ross announces in a memo that a citizenship question will be added to the 2020 census. — [2020 United States census](../articles/contemporary-america/2020-united-states-census.md) |
 | 2018-09-12 | The U.S. Commission on Civil Rights unanimously recommends that Congress restore preclearance. — [Shelby County v. Holder](../articles/democracy-and-elections/shelby-county-v-holder.md) |
 | 2018-11-16 | The Cybersecurity and Infrastructure Security Agency Act creates CISA within the department. — [Department of Homeland Security](../articles/contemporary-america/department-of-homeland-security.md) |
 | 2018-12-20 | Congress awards a collective Congressional Gold Medal to Chinese American veterans of World War II. — [Chinese Americans](../articles/society-and-people/chinese-americans.md) |
 | 2019 | The USGS reports the aquifer's water level down 16.5 feet on average, and its stored water down about 10 percent, since predevelopment. — [Great Plains](../articles/geography-and-environment/great-plains.md) |
 | 2019 | The penalty for going without coverage falls to $0 under the 2017 tax law. — [Affordable Care Act](../articles/contemporary-america/affordable-care-act.md) |
 | 2019-06-18 | Governor Gavin Newsom formally apologizes on behalf of the State of California to California Native peoples. — [California Gold Rush](../articles/early-republic-and-expansion/california-gold-rush.md) |
+| 2019-06-27 | The Supreme Court decides Department of Commerce v. New York, finding the stated reason for the question contrived and sending the matter back to the agency. — [2020 United States census](../articles/contemporary-america/2020-united-states-census.md) |
 | 2019-08-01 | IEEE dedicates a milestone plaque at Lick Observatory for the 1969 experiment. — [Lunar Laser Ranging Experiment](../articles/science-and-innovation/lunar-laser-ranging-experiment.md) |
 | 2020 | McGirt v. Oklahoma holds that only Congress, by clear statement, can disestablish a reservation. — [Tribal sovereignty](../articles/native-nations/tribal-sovereignty.md) |
 | 2020 | The census counts 2,746,388 residents, third behind New York City and Los Angeles. — [Chicago](../articles/regions-cities-and-landmarks/chicago.md) |
 | 2020-01-20 – 2023-05-11 | **[COVID-19 pandemic in the United States](../articles/contemporary-america/covid-19-pandemic-in-the-united-states.md)** (Event) |
 | 2020-01-20 | CDC reports the first laboratory-confirmed U.S. case, in Washington state, and activates its Emergency Operations Center. — [COVID-19 pandemic in the United States](../articles/contemporary-america/covid-19-pandemic-in-the-united-states.md) |
+| 2020-01-21 – 2021-09-16 | **[2020 United States census](../articles/contemporary-america/2020-united-states-census.md)** (Event) |
+| 2020-01-21 | Enumeration begins in remote Alaska, the first part of the country counted. — [2020 United States census](../articles/contemporary-america/2020-united-states-census.md) |
 | 2020-01-31 | HHS Secretary Alex Azar declares a public health emergency; WHO declares a public health emergency of international concern the same day. — [COVID-19 pandemic in the United States](../articles/contemporary-america/covid-19-pandemic-in-the-united-states.md) |
 | 2020-02-29 | The United States and the Taliban sign the Agreement for Bringing Peace to Afghanistan in Doha, Qatar, setting a 14-month withdrawal timeline. — [War in Afghanistan (2001–2021)](../articles/foreign-relations-and-military/war-in-afghanistan.md) |
 | 2020-02-29 | The first U.S. death from laboratory-confirmed COVID-19 is reported in Washington state. — [COVID-19 pandemic in the United States](../articles/contemporary-america/covid-19-pandemic-in-the-united-states.md) |
 | 2020-03 | Visitor access to the plaza closes during the COVID-19 pandemic. — [Winged Figures of the Republic](../articles/culture-and-arts/winged-figures-of-the-republic.md) |
 | 2020-03-11 | WHO declares COVID-19 a pandemic. — [COVID-19 pandemic in the United States](../articles/contemporary-america/covid-19-pandemic-in-the-united-states.md) |
+| 2020-03-12 | Households begin responding online, by phone and by mail. — [2020 United States census](../articles/contemporary-america/2020-united-states-census.md) |
 | 2020-03-13 | The Trump administration declares a nationwide emergency. — [COVID-19 pandemic in the United States](../articles/contemporary-america/covid-19-pandemic-in-the-united-states.md) |
 | 2020-03-27 | The CARES Act (Public Law 116-136) is approved. — [COVID-19 pandemic in the United States](../articles/contemporary-america/covid-19-pandemic-in-the-united-states.md) |
+| 2020-04-01 | Census Day, the reference date for the count. — [2020 United States census](../articles/contemporary-america/2020-united-states-census.md) |
 | 2020-04-01 | The 2020 census counts 3.7 million people who identify as American Indian and Alaska Native alone and 9.7 million alone or in combination. — [Native Americans](../articles/native-nations/native-americans.md) |
 | 2020-04-01 | The 2020 census counts 383,997 residents. — [New Orleans](../articles/regions-cities-and-landmarks/new-orleans.md) |
 | 2020-04-01 | The 2020 census counts 46.9 million people who identify as Black alone or in combination with another race. — [African Americans](../articles/society-and-people/african-americans.md) |
@@ -2562,20 +2568,25 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 2020-05-28 | Recorded U.S. COVID-19 deaths pass 100,000. — [COVID-19 pandemic in the United States](../articles/contemporary-america/covid-19-pandemic-in-the-united-states.md) |
 | 2020-07-01 | The United States–Mexico–Canada Agreement (USMCA) enters into force, replacing NAFTA. — [Canada](../articles/foreign-relations-and-military/canada.md) |
 | 2020-07-06 | In Chiafalo v. Washington, the Supreme Court rules that states may enforce electors' pledges to vote for their party's nominee. — [Electoral College](../articles/democracy-and-elections/electoral-college.md) |
+| 2020-07-16 | Door-to-door Nonresponse Followup begins, about three months late because of COVID-19. — [2020 United States census](../articles/contemporary-america/2020-united-states-census.md) |
 | 2020-08-07 | A federal court in New York terminates the Paramount consent decrees after more than seventy years. — [Hollywood](../articles/culture-and-arts/hollywood.md) |
+| 2020-10-15 | Self-response and all field data collection end. — [2020 United States census](../articles/contemporary-america/2020-united-states-census.md) |
 | 2020-12-11 | FDA issues the first COVID-19 vaccine emergency use authorization, for the Pfizer-BioNTech vaccine. — [COVID-19 pandemic in the United States](../articles/contemporary-america/covid-19-pandemic-in-the-united-states.md) |
 | 2020-12-14 | New York nurse Sandra Lindsay becomes the first American outside clinical trials to receive a COVID-19 vaccine. — [COVID-19 pandemic in the United States](../articles/contemporary-america/covid-19-pandemic-in-the-united-states.md) |
 | 2021 | The Smithsonian releases the Smithsonian Anthology of Hip-Hop and Rap, 129 tracks on nine CDs. — [Hip hop](../articles/culture-and-arts/hip-hop.md) |
 | 2021-04-08 | A study in Geoarchaeology reports no physical evidence for the long-accepted theory that deforestation caused floods that doomed Cahokia. — [Cahokia](../articles/native-nations/cahokia.md) |
 | 2021-04-14 | President Biden announces a final withdrawal to begin May 1, later setting August 31 as the end of the military mission. — [War in Afghanistan (2001–2021)](../articles/foreign-relations-and-military/war-in-afghanistan.md) |
+| 2021-04-26 | Commerce Secretary Gina Raimondo delivers apportionment counts to the President, missing the December 31, 2020 statutory deadline. — [2020 United States census](../articles/contemporary-america/2020-united-states-census.md) |
 | 2021-04-26 | The Census Bureau delivers 2020 apportionment counts; Texas gains two seats and seven states lose one. — [Census and apportionment](../articles/democracy-and-elections/census-and-apportionment.md) |
 | 2021-06 | The City Council votes to rename Lake Shore Drive in honor of DuSable. — [Chicago](../articles/regions-cities-and-landmarks/chicago.md) |
 | 2021-06-01 | The Delta variant becomes dominant in the United States. — [COVID-19 pandemic in the United States](../articles/contemporary-america/covid-19-pandemic-in-the-united-states.md) |
 | 2021-06-17 | In California v. Texas the Court, 7 to 2, dismisses a challenge to the law for lack of standing. — [Affordable Care Act](../articles/contemporary-america/affordable-care-act.md) |
+| 2021-08-12 | Redistricting data are released in legacy format, showing a far more diverse and multiracial nation. — [2020 United States census](../articles/contemporary-america/2020-united-states-census.md) |
 | 2021-08-15 | The Taliban enter Kabul and President Ashraf Ghani flees the country. — [War in Afghanistan (2001–2021)](../articles/foreign-relations-and-military/war-in-afghanistan.md) |
 | 2021-08-16 | The Bureau of Reclamation declares the first shortage in Lake Mead's history, cutting 2022 deliveries to Arizona, Nevada and Mexico. — [Colorado River](../articles/geography-and-environment/colorado-river.md) |
 | 2021-08-26 | A suicide bombing claimed by the Islamic State affiliate at a Kabul airport gate kills 13 U.S. service members and dozens of Afghans. — [War in Afghanistan (2001–2021)](../articles/foreign-relations-and-military/war-in-afghanistan.md) |
 | 2021-08-30 | The last U.S. forces leave Kabul, ending the U.S. military and diplomatic withdrawal. — [War in Afghanistan (2001–2021)](../articles/foreign-relations-and-military/war-in-afghanistan.md) |
+| 2021-09-16 | The same redistricting data are delivered to states and the public in an easier-to-use format. — [2020 United States census](../articles/contemporary-america/2020-united-states-census.md) |
 | 2021-11 | The Senate fails to invoke cloture on the John Lewis Voting Rights Advancement Act, which the House had passed. — [Shelby County v. Holder](../articles/democracy-and-elections/shelby-county-v-holder.md) |
 | 2021-12-01 | The first U.S. case of the Omicron variant is detected in California. — [COVID-19 pandemic in the United States](../articles/contemporary-america/covid-19-pandemic-in-the-united-states.md) |
 | 2022 | Reclamation contractors begin a full restoration; the figures are sandblasted and repatinated and the old star map is demolished to install drainage. — [Winged Figures of the Republic](../articles/culture-and-arts/winged-figures-of-the-republic.md) |

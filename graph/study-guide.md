@@ -596,6 +596,21 @@ Every review question (with its answer) and every myth-versus-fact in the graph,
 
 ## contemporary-america
 
+### [2020 United States census](../articles/contemporary-america/2020-united-states-census.md) — Event
+
+| Myth | Fact |
+|---|---|
+| The 2020 census form asked every household whether its members were U.S. citizens. | The 2020 questionnaire had no citizenship question. The administration sought to add one, but the Supreme Court ruled against the plan in June 2019, finding the government's stated reason contrived, and the census went ahead without it. |
+
+**Why it matters:** The question was announced in 2018 and fought over in the courts for more than a year, so many people heard about the plan but not its outcome; earlier censuses had asked about citizenship or birthplace, and the American Community Survey still does.
+
+- **Q:** Why were the 2020 apportionment counts delivered in April 2021 rather than by the end of 2020?
+  **A:** COVID-19 forced the Census Bureau to pause field operations and push door-to-door follow-up back about three months to mid-July 2020, with field data collection running until October 15, so processing could not finish in time for the December 31, 2020 deadline and the counts reached the President on April 26, 2021.
+- **Q:** How did the Supreme Court's 2019 decision shape the 2020 questionnaire?
+  **A:** The Court held that the Constitution allows a census to ask about citizenship, but it found the Commerce Department's Voting Rights Act rationale contrived and sent the decision back to the agency, and the 2020 form was printed and fielded without a citizenship question.
+- **Q:** Why does it matter that the Post-Enumeration Survey found undercounts of some groups even though the national total was accurate?
+  **A:** Census counts steer House seats, redistricting and an estimated $1.5 trillion or more a year in federal funds, so a 4.99 percent undercount of Hispanic residents, 3.30 percent of Black residents and 5.64 percent of American Indians on reservations shifts representation and resources away from those communities while overcounted groups gain.
+
 ### [Affordable Care Act](../articles/contemporary-america/affordable-care-act.md) — Law
 
 | Myth | Fact |

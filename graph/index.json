@@ -183,6 +183,172 @@
   ]
  },
  {
+  "id": "us:2020-united-states-census",
+  "title": "2020 United States census",
+  "aliases": [
+   "2020 census",
+   "Census 2020",
+   "Twenty-fourth United States census",
+   "2020 decennial census"
+  ],
+  "type": "Event",
+  "domain": "contemporary-america",
+  "level": "introductory",
+  "evidenceStatus": "established",
+  "file": "articles/contemporary-america/2020-united-states-census.md",
+  "created": "2026-12-10",
+  "summary": "The twenty-fourth federal count of everyone living in the United States, taken as of April 1, 2020, which found a resident population of 331,449,281; carried out during the COVID-19 pandemic and after a Supreme Court fight over a citizenship question, it reapportioned the House in April 2021 and supplied the data for a new round of redistricting.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "us:census-and-apportionment"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:covid-19-pandemic-in-the-united-states"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:house-of-representatives"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:redistricting-in-the-united-states"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:department-of-commerce-v-new-york"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:hispanic-and-latino-americans"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:asian-americans"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:african-americans"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:native-americans"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:united-states-constitution"
+   },
+   {
+    "predicate": "uso:requires",
+    "object": "us:census-and-apportionment"
+   },
+   {
+    "predicate": "uso:occurredIn",
+    "object": "us:united-states",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:affected",
+    "object": "us:house-of-representatives",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:ledTo",
+    "object": "us:redistricting-in-the-united-states",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:influencedBy",
+    "object": "us:department-of-commerce-v-new-york",
+    "source": "s8",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:affected",
+    "object": "us:native-americans",
+    "source": "s3",
+    "confidence": "medium"
+   }
+  ],
+  "start": "2020-01-21",
+  "end": "2021-09-16",
+  "review": [
+   {
+    "question": "Why were the 2020 apportionment counts delivered in April 2021 rather than by the end of 2020?",
+    "answer": "COVID-19 forced the Census Bureau to pause field operations and push door-to-door follow-up back about three months to mid-July 2020, with field data collection running until October 15, so processing could not finish in time for the December 31, 2020 deadline and the counts reached the President on April 26, 2021."
+   },
+   {
+    "question": "How did the Supreme Court's 2019 decision shape the 2020 questionnaire?",
+    "answer": "The Court held that the Constitution allows a census to ask about citizenship, but it found the Commerce Department's Voting Rights Act rationale contrived and sent the decision back to the agency, and the 2020 form was printed and fielded without a citizenship question."
+   },
+   {
+    "question": "Why does it matter that the Post-Enumeration Survey found undercounts of some groups even though the national total was accurate?",
+    "answer": "Census counts steer House seats, redistricting and an estimated $1.5 trillion or more a year in federal funds, so a 4.99 percent undercount of Hispanic residents, 3.30 percent of Black residents and 5.64 percent of American Indians on reservations shifts representation and resources away from those communities while overcounted groups gain."
+   }
+  ],
+  "timeline": [
+   {
+    "date": "2018-03",
+    "event": "Commerce Secretary Wilbur Ross announces in a memo that a citizenship question will be added to the 2020 census."
+   },
+   {
+    "date": "2019-06-27",
+    "event": "The Supreme Court decides Department of Commerce v. New York, finding the stated reason for the question contrived and sending the matter back to the agency."
+   },
+   {
+    "date": "2020-01-21",
+    "event": "Enumeration begins in remote Alaska, the first part of the country counted."
+   },
+   {
+    "date": "2020-03-12",
+    "event": "Households begin responding online, by phone and by mail."
+   },
+   {
+    "date": "2020-04-01",
+    "event": "Census Day, the reference date for the count."
+   },
+   {
+    "date": "2020-07-16",
+    "event": "Door-to-door Nonresponse Followup begins, about three months late because of COVID-19."
+   },
+   {
+    "date": "2020-10-15",
+    "event": "Self-response and all field data collection end."
+   },
+   {
+    "date": "2021-04-26",
+    "event": "Commerce Secretary Gina Raimondo delivers apportionment counts to the President, missing the December 31, 2020 statutory deadline."
+   },
+   {
+    "date": "2021-08-12",
+    "event": "Redistricting data are released in legacy format, showing a far more diverse and multiracial nation."
+   },
+   {
+    "date": "2021-09-16",
+    "event": "The same redistricting data are delivered to states and the public in an easier-to-use format."
+   }
+  ],
+  "misconception": {
+   "myth": "The 2020 census form asked every household whether its members were U.S. citizens.",
+   "fact": "The 2020 questionnaire had no citizenship question. The administration sought to add one, but the Supreme Court ruled against the plan in June 2019, finding the government's stated reason contrived, and the census went ahead without it.",
+   "why": "The question was announced in 2018 and fought over in the courts for more than a year, so many people heard about the plan but not its outcome; earlier censuses had asked about citizenship or birthplace, and the American Community Survey still does."
+  },
+  "source_urls": [
+   "https://census.gov/programs-surveys/decennial-census/decade/2020/planning-management/operational-adjustments.html",
+   "https://census.gov/library/stories/2021/04/2020-census-data-release.html",
+   "https://www.census.gov/newsroom/press-releases/2022/2020-census-estimates-of-undercount-and-overcount.html",
+   "https://www.census.gov/newsroom/press-releases/2021/population-changes-nations-diversity.html",
+   "https://census.gov/library/stories/2021/08/improved-race-ethnicity-measures-reveal-united-states-population-much-more-multiracial.html",
+   "https://www.census.gov/programs-surveys/decennial-census/decade/2020/planning-management/plan/testing-activities/2019-census-test/2019-census-test-report.html",
+   "https://supremecourt.gov/opinions/18pdf/18-966_bq7c.Pdf",
+   "https://www.pewresearch.org/short-reads/2020/03/12/what-to-know-about-the-2020-census/"
+  ]
+ },
+ {
   "id": "us:abner-doubleday-baseball-myth",
   "title": "Abner Doubleday baseball myth",
   "aliases": [
