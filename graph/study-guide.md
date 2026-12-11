@@ -1110,6 +1110,23 @@ Every review question (with its answer) and every myth-versus-fact in the graph,
 - **Q:** How did the act divide responsibility between the federal government and the states?
   **A:** Old-age insurance was run directly by the federal government and paid for by payroll taxes, while unemployment insurance and aid to older people, dependent children and blind people ran through state programs supported by federal grants, so states such as Georgia could delay or shape their benefits.
 
+### [World War I](../articles/depression-and-world-war/world-war-i.md) — Conflict
+
+| Myth | Fact |
+|---|---|
+| The sinking of the Lusitania brought the United States into World War I. | The Lusitania was sunk on May 7, 1915, almost two years before the United States declared war in April 1917. Wilson answered it with diplomacy, Germany gave the Sussex pledge in 1916, and Wilson won reelection that year on the slogan "He kept us out of war." What tipped the country into war was Germany's resumption of unrestricted submarine warfare on February 1, 1917, together with the Zimmermann Telegram. |
+
+**Why it matters:** The Lusitania was a dramatic early atrocity that stirred American anger, so it is easy to collapse the long road from 1915 to 1917 into a single cause.
+
+- **Q:** Why did the United States finally enter the war in April 1917 after more than two years of neutrality?
+  **A:** Germany resumed unrestricted submarine warfare on February 1, 1917, breaking the Sussex pledge, and the Zimmermann Telegram revealed a German offer to help Mexico recover lost territory in return for an alliance. The State Department's historians call the submarine campaign the primary motivation.
+- **Q:** How was American "neutrality" from 1914 to 1917 not entirely even-handed?
+  **A:** The United States kept trading with all sides, but Britain's blockade meant exports to the Allies quadrupled to about $3 billion while exports to Germany fell to about $30 million, and private American banks lent hundreds of millions of dollars to Britain.
+- **Q:** How did the war affect civil liberties at home?
+  **A:** The Espionage Act of 1917 and the Sedition Act of 1918 punished criticism of the war; more than 2,000 people were charged and over 1,000 convicted, including Eugene Debs, and in Schenck v. United States (1919) the Supreme Court upheld such a conviction under its "clear and present danger" test.
+- **Q:** Why did the United States never join the League of Nations that Wilson had proposed?
+  **A:** Senate opponents led by Henry Cabot Lodge objected that the League covenant, especially Article 10, threatened American sovereignty; the Treaty of Versailles fell seven votes short of ratification in March 1920, and the United States made a separate peace with Germany in 1921.
+
 ### [World War II and the United States](../articles/depression-and-world-war/world-war-ii-and-the-united-states.md) — Conflict
 
 | Myth | Fact |

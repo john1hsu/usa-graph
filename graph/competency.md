@@ -49,15 +49,15 @@ _Which nodes led to, established or affected the most other things in the graph?
 | `us:reconstruction-era` | 4 | African Americans, Fifteenth Amendment, Fourteenth Amendment, sharecropping |
 | `us:september-11-attacks` | 4 | Department of Homeland Security, War in Afghanistan (2001–2021), national-commission-on-terrorist-attacks-upon-the-united-states, usa-patriot-act |
 | `us:treaty-of-paris-1783` | 4 | Haudenosaunee, Mississippi River, loyalists, treaty-of-fort-stanwix-1784 |
+| `us:world-war-i` | 4 | espionage-act-of-1917, indian-citizenship-act-of-1924, selective-service-act-of-1917, treaty-of-versailles |
 | `us:world-war-ii-and-the-united-states` | 4 | Japanese American incarceration during World War II, bracero-program, double-v-campaign, japanese-instrument-of-surrender |
 | `us:2020-united-states-census` | 3 | Native Americans, United States House of Representatives, redistricting-in-the-united-states |
 | `us:affordable-care-act` | 3 | california-v-texas, medicaid, nfib-v-sebelius |
 | `us:american-civil-war` | 3 | Reconstruction era, Thirteenth Amendment, emancipation-proclamation |
 | `us:american-revolutionary-war` | 3 | African Americans, Haudenosaunee, Treaty of Paris (1783) |
 | `us:articles-of-confederation` | 3 | Constitutional Convention, Haudenosaunee, tenth-amendment |
-| `us:attack-on-pearl-harbor` | 3 | Japanese American incarceration during World War II, day-of-infamy-speech, pearl-harbor-investigations |
 
-…and 119 more.
+…and 120 more.
 
 ## Happenings by era
 

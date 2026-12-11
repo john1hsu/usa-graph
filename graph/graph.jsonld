@@ -47107,6 +47107,132 @@
    "uso:sourceType": "government"
   },
   {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-i/s1",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "U.S. Department of State, Office of the Historian (Milestones)",
+   "dcterms:title": "U.S. Entry into World War I, 1917",
+   "schema:url": {
+    "@id": "https://history.state.gov/milestones/1914-1920/wwi"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-i/s2",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "National Archives (Milestone Documents)",
+   "dcterms:title": "Joint Address to Congress Leading to a Declaration of War Against Germany (1917)",
+   "schema:url": {
+    "@id": "https://www.archives.gov/milestone-documents/address-to-congress-declaration-of-war-against-germany"
+   },
+   "uso:sourceType": "primary"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-i/s3",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "OpenStax, Rice University",
+   "dcterms:title": "U.S. History, 23.1 American Isolationism and the European Origins of War",
+   "schema:url": {
+    "@id": "https://openstax.org/books/us-history/pages/23-1-american-isolationism-and-the-european-origins-of-war"
+   },
+   "uso:sourceType": "textbook"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-i/s4",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "OpenStax, Rice University",
+   "dcterms:title": "U.S. History, 23.2 The United States Prepares for War",
+   "schema:url": {
+    "@id": "https://openstax.org/books/us-history/pages/23-2-the-united-states-prepares-for-war"
+   },
+   "uso:sourceType": "textbook"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-i/s5",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "The American Yawp (Stanford University Press edition, open text)",
+   "dcterms:title": "The American Yawp, Chapter 21: World War I & Its Aftermath",
+   "schema:url": {
+    "@id": "https://www.americanyawp.com/text/21-world-war-i/"
+   },
+   "uso:sourceType": "textbook"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-i/s6",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "National Park Service, World War I Memorial",
+   "dcterms:title": "The United States and the First World War",
+   "schema:url": {
+    "@id": "https://www.nps.gov/wwim/wwioverview.htm"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-i/s7",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "U.S. Department of State, Office of the Historian (Milestones)",
+   "dcterms:title": "The Paris Peace Conference and the Treaty of Versailles",
+   "schema:url": {
+    "@id": "https://history.state.gov/milestones/1914-1920/paris-peace"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-i/s8",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "U.S. Department of State, Office of the Historian (Milestones)",
+   "dcterms:title": "Wilson's Fourteen Points, 1918",
+   "schema:url": {
+    "@id": "https://history.state.gov/milestones/1914-1920/fourteen-points"
+   },
+   "uso:sourceType": "government"
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-i/s9",
+   "@type": "uso:Source",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "U.S. Department of Veterans Affairs, VA History Office (100 Objects)",
+   "dcterms:title": "Object 52: Native American Recruits",
+   "schema:url": {
+    "@id": "https://department.va.gov/history/100-objects/object-52-native-american-recruits/"
+   },
+   "uso:sourceType": "government"
+  },
+  {
    "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-ii-and-the-united-states/s1",
    "@type": "uso:Source",
    "dcterms:date": {
@@ -53496,6 +53622,193 @@
    "uso:date": {
     "@type": "xsd:gYear",
     "@value": "1896"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/misconception",
+   "@type": "uso:Misconception",
+   "uso:fact": "The Lusitania was sunk on May 7, 1915, almost two years before the United States declared war in April 1917. Wilson answered it with diplomacy, Germany gave the Sussex pledge in 1916, and Wilson won reelection that year on the slogan \"He kept us out of war.\" What tipped the country into war was Germany's resumption of unrestricted submarine warfare on February 1, 1917, together with the Zimmermann Telegram.",
+   "uso:myth": "The sinking of the Lusitania brought the United States into World War I.",
+   "uso:why": "The Lusitania was a dramatic early atrocity that stirred American anger, so it is easy to collapse the long road from 1915 to 1917 into a single cause."
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/review/1",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why did the United States finally enter the war in April 1917 after more than two years of neutrality?",
+   "uso:answer": "Germany resumed unrestricted submarine warfare on February 1, 1917, breaking the Sussex pledge, and the Zimmermann Telegram revealed a German offer to help Mexico recover lost territory in return for an alliance. The State Department's historians call the submarine campaign the primary motivation.",
+   "uso:questionFor": {
+    "@id": "us:world-war-i"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/review/2",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "How was American \"neutrality\" from 1914 to 1917 not entirely even-handed?",
+   "uso:answer": "The United States kept trading with all sides, but Britain's blockade meant exports to the Allies quadrupled to about $3 billion while exports to Germany fell to about $30 million, and private American banks lent hundreds of millions of dollars to Britain.",
+   "uso:questionFor": {
+    "@id": "us:world-war-i"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/review/3",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "How did the war affect civil liberties at home?",
+   "uso:answer": "The Espionage Act of 1917 and the Sedition Act of 1918 punished criticism of the war; more than 2,000 people were charged and over 1,000 convicted, including Eugene Debs, and in Schenck v. United States (1919) the Supreme Court upheld such a conviction under its \"clear and present danger\" test.",
+   "uso:questionFor": {
+    "@id": "us:world-war-i"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/review/4",
+   "@type": "uso:ReviewQuestion",
+   "rdfs:label": "Why did the United States never join the League of Nations that Wilson had proposed?",
+   "uso:answer": "Senate opponents led by Henry Cabot Lodge objected that the League covenant, especially Article 10, threatened American sovereignty; the Treaty of Versailles fell seven votes short of ratification in March 1920, and the United States made a separate peace with Germany in 1921.",
+   "uso:questionFor": {
+    "@id": "us:world-war-i"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/1",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "In the summer, the assassination of Archduke Franz Ferdinand ignites a continental war in Europe; President Wilson almost immediately declares American neutrality.",
+   "uso:date": {
+    "@type": "xsd:gYear",
+    "@value": "1914"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/10",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Wilson presents his Fourteen Points to a joint session of Congress.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1918-01-08"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/11",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The U.S. 1st Division attacks at Cantigny.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1918-05-28"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/12",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Meuse-Argonne Offensive begins; over 47 days it involves 1.2 million American troops.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1918-09-26"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/13",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "An armistice takes effect at 11 a.m., ending the fighting.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1918-11-11"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/14",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Treaty of Versailles is signed; the U.S. Senate later refuses to ratify it.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1919-06-28"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/15",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The Senate's final vote on the Treaty of Versailles falls seven votes short of ratification.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1920-03-19"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/16",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The United States signs a separate peace, the Treaty of Berlin, with Germany.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1921-08-25"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/2",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "A German submarine sinks the British liner Lusitania; almost 1,200 civilians die, 128 of them Americans.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1915-05-07"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/3",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "After the sinking of the Sussex, Germany accepts Wilson's terms and pledges to stop attacking passenger ships (the Sussex pledge).",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1916-05-04"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/4",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "British naval intelligence intercepts and decrypts the Zimmermann Telegram proposing a German alliance with Mexico.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1917-01-19"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/5",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Germany resumes unrestricted submarine warfare; two days later Wilson tells Congress he has broken diplomatic relations with Germany.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1917-02-01"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/6",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "Wilson asks a joint session of Congress to declare war on Germany.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1917-04-02"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/7",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The House concurs in the war resolution the Senate approved on April 4, and the United States is at war with Germany.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1917-04-06"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/8",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The first elements of the American Expeditionary Forces under General John J. Pershing arrive in France.",
+   "uso:date": {
+    "@type": "xsd:gYearMonth",
+    "@value": "1917-06"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/9",
+   "@type": "uso:TimelineEntry",
+   "rdfs:label": "The United States declares war on Austria-Hungary.",
+   "uso:date": {
+    "@type": "xsd:date",
+    "@value": "1917-12-07"
    }
   },
   {
@@ -84589,6 +84902,205 @@
     },
     {
      "@id": "https://github.com/john1hsu/usa-graph/id/womens-suffrage-movement/timeline/9"
+    }
+   ]
+  },
+  {
+   "@id": "us:world-war-i",
+   "@type": "uso:Conflict",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-i/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-i/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-i/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-i/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-i/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-i/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-i/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-i/s8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/source/world-war-i/s9"
+    }
+   ],
+   "rdfs:label": "World War I",
+   "schema:endDate": {
+    "@type": "xsd:date",
+    "@value": "1918-11-11"
+   },
+   "schema:startDate": {
+    "@type": "xsd:gYear",
+    "@value": "1914"
+   },
+   "skos:altLabel": [
+    "American involvement in World War I",
+    "First World War",
+    "The Great War",
+    "United States in World War I",
+    "WWI",
+    "World War One"
+   ],
+   "skos:broader": [
+    {
+     "@id": "us:foreign-relations-of-the-united-states"
+    },
+    {
+     "@id": "us:wars-of-the-united-states"
+    }
+   ],
+   "skos:definition": "The global war of 1914–1918, which the United States watched as a neutral trading nation for more than two and a half years before declaring war on Germany in April 1917; some two million Americans then fought in France before the armistice of November 11, 1918, and the war reshaped the American economy, civil liberties and the country's place in the world.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/scheme/depression-and-world-war"
+   },
+   "skos:prefLabel": "World War I",
+   "skos:related": [
+    {
+     "@id": "us:1918-influenza-pandemic"
+    },
+    {
+     "@id": "us:african-americans"
+    },
+    {
+     "@id": "us:fourteen-points"
+    },
+    {
+     "@id": "us:great-migration"
+    },
+    {
+     "@id": "us:herbert-hoover"
+    },
+    {
+     "@id": "us:indian-citizenship-act-of-1924"
+    },
+    {
+     "@id": "us:league-of-nations"
+    },
+    {
+     "@id": "us:meuse-argonne-offensive"
+    },
+    {
+     "@id": "us:native-americans"
+    },
+    {
+     "@id": "us:progressive-era"
+    },
+    {
+     "@id": "us:red-summer"
+    },
+    {
+     "@id": "us:schenck-v-united-states"
+    },
+    {
+     "@id": "us:sinking-of-the-lusitania"
+    },
+    {
+     "@id": "us:uncle-sam"
+    },
+    {
+     "@id": "us:world-war-ii-and-the-united-states"
+    },
+    {
+     "@id": "us:zimmermann-telegram"
+    }
+   ],
+   "uso:domain": "depression-and-world-war",
+   "uso:evidenceStatus": "established",
+   "uso:file": "articles/depression-and-world-war/world-war-i.md",
+   "uso:ledBy": [
+    {
+     "@id": "us:john-j-pershing"
+    },
+    {
+     "@id": "us:woodrow-wilson"
+    }
+   ],
+   "uso:ledTo": [
+    {
+     "@id": "us:espionage-act-of-1917"
+    },
+    {
+     "@id": "us:indian-citizenship-act-of-1924"
+    },
+    {
+     "@id": "us:selective-service-act-of-1917"
+    },
+    {
+     "@id": "us:treaty-of-versailles"
+    }
+   ],
+   "uso:level": "introductory",
+   "uso:misconception": {
+    "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/misconception"
+   },
+   "uso:occurredIn": {
+    "@id": "us:france"
+   },
+   "uso:timelineEntry": [
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/12"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/13"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/14"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/15"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/16"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/usa-graph/id/world-war-i/timeline/9"
     }
    ]
   },

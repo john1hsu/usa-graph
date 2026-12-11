@@ -35263,6 +35263,243 @@
   ]
  },
  {
+  "id": "us:world-war-i",
+  "title": "World War I",
+  "aliases": [
+   "First World War",
+   "The Great War",
+   "World War One",
+   "WWI",
+   "United States in World War I",
+   "American involvement in World War I"
+  ],
+  "type": "Conflict",
+  "domain": "depression-and-world-war",
+  "level": "introductory",
+  "evidenceStatus": "established",
+  "file": "articles/depression-and-world-war/world-war-i.md",
+  "created": "2026-12-11",
+  "summary": "The global war of 1914–1918, which the United States watched as a neutral trading nation for more than two and a half years before declaring war on Germany in April 1917; some two million Americans then fought in France before the armistice of November 11, 1918, and the war reshaped the American economy, civil liberties and the country's place in the world.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "us:wars-of-the-united-states"
+   },
+   {
+    "predicate": "skos:broader",
+    "object": "us:foreign-relations-of-the-united-states"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:progressive-era"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:great-migration"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:herbert-hoover"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:native-americans"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:african-americans"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:uncle-sam"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:world-war-ii-and-the-united-states"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:1918-influenza-pandemic"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:red-summer"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:indian-citizenship-act-of-1924"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:zimmermann-telegram"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:sinking-of-the-lusitania"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:fourteen-points"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:league-of-nations"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:schenck-v-united-states"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "us:meuse-argonne-offensive"
+   },
+   {
+    "predicate": "uso:ledBy",
+    "object": "us:woodrow-wilson",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:ledBy",
+    "object": "us:john-j-pershing",
+    "source": "s6",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:occurredIn",
+    "object": "us:france",
+    "source": "s6",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:ledTo",
+    "object": "us:selective-service-act-of-1917",
+    "source": "s4",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:ledTo",
+    "object": "us:espionage-act-of-1917",
+    "source": "s4",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:ledTo",
+    "object": "us:treaty-of-versailles",
+    "source": "s7",
+    "confidence": "high"
+   },
+   {
+    "predicate": "uso:ledTo",
+    "object": "us:indian-citizenship-act-of-1924",
+    "source": "s9",
+    "confidence": "medium"
+   }
+  ],
+  "start": "1914",
+  "end": "1918-11-11",
+  "review": [
+   {
+    "question": "Why did the United States finally enter the war in April 1917 after more than two years of neutrality?",
+    "answer": "Germany resumed unrestricted submarine warfare on February 1, 1917, breaking the Sussex pledge, and the Zimmermann Telegram revealed a German offer to help Mexico recover lost territory in return for an alliance. The State Department's historians call the submarine campaign the primary motivation."
+   },
+   {
+    "question": "How was American \"neutrality\" from 1914 to 1917 not entirely even-handed?",
+    "answer": "The United States kept trading with all sides, but Britain's blockade meant exports to the Allies quadrupled to about $3 billion while exports to Germany fell to about $30 million, and private American banks lent hundreds of millions of dollars to Britain."
+   },
+   {
+    "question": "How did the war affect civil liberties at home?",
+    "answer": "The Espionage Act of 1917 and the Sedition Act of 1918 punished criticism of the war; more than 2,000 people were charged and over 1,000 convicted, including Eugene Debs, and in Schenck v. United States (1919) the Supreme Court upheld such a conviction under its \"clear and present danger\" test."
+   },
+   {
+    "question": "Why did the United States never join the League of Nations that Wilson had proposed?",
+    "answer": "Senate opponents led by Henry Cabot Lodge objected that the League covenant, especially Article 10, threatened American sovereignty; the Treaty of Versailles fell seven votes short of ratification in March 1920, and the United States made a separate peace with Germany in 1921."
+   }
+  ],
+  "timeline": [
+   {
+    "date": "1914",
+    "event": "In the summer, the assassination of Archduke Franz Ferdinand ignites a continental war in Europe; President Wilson almost immediately declares American neutrality."
+   },
+   {
+    "date": "1915-05-07",
+    "event": "A German submarine sinks the British liner Lusitania; almost 1,200 civilians die, 128 of them Americans."
+   },
+   {
+    "date": "1916-05-04",
+    "event": "After the sinking of the Sussex, Germany accepts Wilson's terms and pledges to stop attacking passenger ships (the Sussex pledge)."
+   },
+   {
+    "date": "1917-01-19",
+    "event": "British naval intelligence intercepts and decrypts the Zimmermann Telegram proposing a German alliance with Mexico."
+   },
+   {
+    "date": "1917-02-01",
+    "event": "Germany resumes unrestricted submarine warfare; two days later Wilson tells Congress he has broken diplomatic relations with Germany."
+   },
+   {
+    "date": "1917-04-02",
+    "event": "Wilson asks a joint session of Congress to declare war on Germany."
+   },
+   {
+    "date": "1917-04-06",
+    "event": "The House concurs in the war resolution the Senate approved on April 4, and the United States is at war with Germany."
+   },
+   {
+    "date": "1917-06",
+    "event": "The first elements of the American Expeditionary Forces under General John J. Pershing arrive in France."
+   },
+   {
+    "date": "1917-12-07",
+    "event": "The United States declares war on Austria-Hungary."
+   },
+   {
+    "date": "1918-01-08",
+    "event": "Wilson presents his Fourteen Points to a joint session of Congress."
+   },
+   {
+    "date": "1918-05-28",
+    "event": "The U.S. 1st Division attacks at Cantigny."
+   },
+   {
+    "date": "1918-09-26",
+    "event": "The Meuse-Argonne Offensive begins; over 47 days it involves 1.2 million American troops."
+   },
+   {
+    "date": "1918-11-11",
+    "event": "An armistice takes effect at 11 a.m., ending the fighting."
+   },
+   {
+    "date": "1919-06-28",
+    "event": "The Treaty of Versailles is signed; the U.S. Senate later refuses to ratify it."
+   },
+   {
+    "date": "1920-03-19",
+    "event": "The Senate's final vote on the Treaty of Versailles falls seven votes short of ratification."
+   },
+   {
+    "date": "1921-08-25",
+    "event": "The United States signs a separate peace, the Treaty of Berlin, with Germany."
+   }
+  ],
+  "misconception": {
+   "myth": "The sinking of the Lusitania brought the United States into World War I.",
+   "fact": "The Lusitania was sunk on May 7, 1915, almost two years before the United States declared war in April 1917. Wilson answered it with diplomacy, Germany gave the Sussex pledge in 1916, and Wilson won reelection that year on the slogan \"He kept us out of war.\" What tipped the country into war was Germany's resumption of unrestricted submarine warfare on February 1, 1917, together with the Zimmermann Telegram.",
+   "why": "The Lusitania was a dramatic early atrocity that stirred American anger, so it is easy to collapse the long road from 1915 to 1917 into a single cause."
+  },
+  "source_urls": [
+   "https://history.state.gov/milestones/1914-1920/wwi",
+   "https://www.archives.gov/milestone-documents/address-to-congress-declaration-of-war-against-germany",
+   "https://openstax.org/books/us-history/pages/23-1-american-isolationism-and-the-european-origins-of-war",
+   "https://openstax.org/books/us-history/pages/23-2-the-united-states-prepares-for-war",
+   "https://www.americanyawp.com/text/21-world-war-i/",
+   "https://www.nps.gov/wwim/wwioverview.htm",
+   "https://history.state.gov/milestones/1914-1920/paris-peace",
+   "https://history.state.gov/milestones/1914-1920/fourteen-points",
+   "https://department.va.gov/history/100-objects/object-52-native-american-recruits/"
+  ]
+ },
+ {
   "id": "us:world-war-ii-and-the-united-states",
   "title": "World War II and the United States",
   "aliases": [

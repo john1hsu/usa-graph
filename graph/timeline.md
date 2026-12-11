@@ -1507,10 +1507,12 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1913-09-26 | The tug Gatun makes the first trial lockage, with valves worked by hand. — [Gatun Locks](../articles/regions-cities-and-landmarks/gatun-locks.md) |
 | 1913-10-10 | The Gamboa dike is destroyed, joining Gatun Lake with the Culebra Cut. — [Gatun Locks](../articles/regions-cities-and-landmarks/gatun-locks.md) |
 | 1913-12-23 | President Woodrow Wilson signs the Federal Reserve Act, creating a central bank after the Panic of 1907. — [Economic history of the United States](../articles/economy-and-work/economic-history-of-the-united-states.md) |
+| 1914 – 1918-11-11 | **[World War I](../articles/depression-and-world-war/world-war-i.md)** (Conflict) |
 | 1914 | Cecil B. DeMille makes Hollywood his permanent studio home. — [Hollywood](../articles/culture-and-arts/hollywood.md) |
 | 1914 | Explores an uncharted river in Brazil. — [Theodore Roosevelt](../articles/presidents-and-founders/theodore-roosevelt.md) |
 | 1914 | Ford begins paying five dollars for an eight-hour day. — [Detroit](../articles/regions-cities-and-landmarks/detroit.md) |
 | 1914 | Handy publishes "St. Louis Blues," his best-known composition. — [Blues](../articles/culture-and-arts/blues.md) |
+| 1914 | In the summer, the assassination of Archduke Franz Ferdinand ignites a continental war in Europe; President Wilson almost immediately declares American neutrality. — [World War I](../articles/depression-and-world-war/world-war-i.md) |
 | 1914 | The Clayton Antitrust Act and the Federal Trade Commission law are enacted. — [Progressive Era](../articles/gilded-age-and-progressive-era/progressive-era.md) |
 | 1914 | The Smith-Lever Act creates the Cooperative Extension System. — [Morrill Land-Grant College Act](../articles/science-and-innovation/morrill-land-grant-college-act.md) |
 | 1914-03-11 | Blanck and Harris settle 23 civil suits, paying $75 for each life lost. — [Triangle Shirtwaist Factory fire](../articles/economy-and-work/triangle-shirtwaist-factory-fire.md) |
@@ -1523,6 +1525,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1915 | Boll weevil damage and floods in 1915–1916 ruin cotton crops and push sharecroppers off the land. — [Great Migration](../articles/gilded-age-and-progressive-era/great-migration.md) |
 | 1915 | Guinn v. United States unanimously strikes down Oklahoma's grandfather clause. — [Fifteenth Amendment](../articles/democracy-and-elections/fifteenth-amendment.md) |
 | 1915 | Tom Brown's band leaves New Orleans for Chicago. — [Jazz](../articles/culture-and-arts/jazz.md) |
+| 1915-05-07 | A German submarine sinks the British liner Lusitania; almost 1,200 civilians die, 128 of them Americans. — [World War I](../articles/depression-and-world-war/world-war-i.md) |
 | 1915-06 | In Guinn v. United States the Supreme Court rules Oklahoma's grandfather clause violates the Fifteenth Amendment. — [Jim Crow laws](../articles/gilded-age-and-progressive-era/jim-crow-laws.md) |
 | 1915-07 | U.S. Marines land in Haiti after the assassination of President Jean Vilbrun Guillaume Sam, beginning a nineteen-year occupation. — [Good Neighbor Policy](../articles/foreign-relations-and-military/good-neighbor-policy.md) |
 | 1915-07-05 | The bell leaves on its last journey, a tour of more than 10,000 miles to the Panama-Pacific Exposition in San Francisco. — [Liberty Bell](../articles/symbols-and-national-identity/liberty-bell.md) |
@@ -1533,6 +1536,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1916 | The Adamson Act sets the first federally mandated eight-hour day, for railroad workers. — [Progressive Era](../articles/gilded-age-and-progressive-era/progressive-era.md) |
 | 1916 | The Wright Company stops using the field after training 119 students there. — [Huffman Prairie Flying Field](../articles/science-and-innovation/huffman-prairie.md) |
 | 1916 | The flying school at Huffman Field closes after training 119 students since May 1910. — [Wright Company School of Aviation](../articles/science-and-innovation/wright-company-school-of-aviation.md) |
+| 1916-05-04 | After the sinking of the Sussex, Germany accepts Wilson's terms and pledges to stop attacking passenger ships (the Sussex pledge). — [World War I](../articles/depression-and-world-war/world-war-i.md) |
 | 1916-07-06 | Flagg's pointing Uncle Sam appears on the cover of Leslie's Weekly as "What Are You Doing for Preparedness?" — [Uncle Sam](../articles/symbols-and-national-identity/uncle-sam.md) |
 | 1916-09 | Carrie Chapman Catt unveils NAWSA's Winning Plan at its Atlantic City convention. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
 | 1917 | Appointed by Woodrow Wilson to head the U.S. Food Administration. — [Herbert Hoover](../articles/presidents-and-founders/herbert-hoover.md) |
@@ -1542,17 +1546,27 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1917 | With European immigration cut off by World War I, northern labor agents recruit Black workers; almost half a million Black southerners leave in 1917–1918. — [Great Migration](../articles/gilded-age-and-progressive-era/great-migration.md) |
 | 1917-01 | Alice Paul's National Woman's Party begins picketing the White House. — [Progressive Era](../articles/gilded-age-and-progressive-era/progressive-era.md) |
 | 1917-01 | The National Woman's Party's Silent Sentinels begin picketing the White House. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
+| 1917-01-19 | British naval intelligence intercepts and decrypts the Zimmermann Telegram proposing a German alliance with Mexico. — [World War I](../articles/depression-and-world-war/world-war-i.md) |
 | 1917-02 | The Original Dixieland Jazz Band makes the first commercial jazz recordings in New York City. — [Jazz](../articles/culture-and-arts/jazz.md) |
+| 1917-02-01 | Germany resumes unrestricted submarine warfare; two days later Wilson tells Congress he has broken diplomatic relations with Germany. — [World War I](../articles/depression-and-world-war/world-war-i.md) |
 | 1917-04-02 | Jeannette Rankin of Montana is sworn in as the first woman elected to Congress. — [United States House of Representatives](../articles/constitution-and-government/house-of-representatives.md) |
+| 1917-04-02 | Wilson asks a joint session of Congress to declare war on Germany. — [World War I](../articles/depression-and-world-war/world-war-i.md) |
+| 1917-04-06 | The House concurs in the war resolution the Senate approved on April 4, and the United States is at war with Germany. — [World War I](../articles/depression-and-world-war/world-war-i.md) |
+| 1917-06 | The first elements of the American Expeditionary Forces under General John J. Pershing arrive in France. — [World War I](../articles/depression-and-world-war/world-war-i.md) |
 | 1917-11 | New Orleans closes its Storyville red-light district. — [Jazz](../articles/culture-and-arts/jazz.md) |
 | 1917-11 | New York adopts woman suffrage. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
 | 1917-11-05 | Buchanan v. Warley strikes down Louisville's racial zoning ordinance. — [Racial segregation in the United States](../articles/society-and-people/racial-segregation-in-the-united-states.md) |
+| 1917-12-07 | The United States declares war on Austria-Hungary. — [World War I](../articles/depression-and-world-war/world-war-i.md) |
 | 1918 | A Navy band plays it at Game 1 of the World Series, starting a ballpark tradition. — [The Star-Spangled Banner](../articles/symbols-and-national-identity/star-spangled-banner.md) |
 | 1918 | Congress passes a minimum wage law for women and minors in the District of Columbia. — [Minimum wage](../articles/economy-and-work/minimum-wage.md) |
 | 1918 | The new National Park Service takes over management and the Army leaves. — [Yellowstone National Park](../articles/geography-and-environment/yellowstone-national-park.md) |
+| 1918-01-08 | Wilson presents his Fourteen Points to a joint session of Congress. — [World War I](../articles/depression-and-world-war/world-war-i.md) |
 | 1918-01-10 | The House narrowly reaches a two-thirds majority for the amendment. — [Nineteenth Amendment](../articles/democracy-and-elections/nineteenth-amendment.md) |
+| 1918-05-28 | The U.S. 1st Division attacks at Cantigny. — [World War I](../articles/depression-and-world-war/world-war-i.md) |
+| 1918-09-26 | The Meuse-Argonne Offensive begins; over 47 days it involves 1.2 million American troops. — [World War I](../articles/depression-and-world-war/world-war-i.md) |
 | 1918-09-30 | President Wilson addresses the Senate to urge passage of the amendment, which fails the next day. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
 | 1918-10-01 | A day after President Woodrow Wilson addresses the Senate in its favor, the amendment fails 53 to 31, two votes short. — [Nineteenth Amendment](../articles/democracy-and-elections/nineteenth-amendment.md) |
+| 1918-11-11 | An armistice takes effect at 11 a.m., ending the fighting. — [World War I](../articles/depression-and-world-war/world-war-i.md) |
 | 1919 | Five days of racial violence leave 23 Black Chicagoans dead and about 300 wounded. — [Chicago](../articles/regions-cities-and-landmarks/chicago.md) |
 | 1919 | Takes part in a Pan-African congress in Paris on the fate of Africa's colonies after the First World War. — [W. E. B. Du Bois](../articles/people-who-shaped-america/w-e-b-du-bois.md) |
 | 1919 | The Red Summer brings anti-Black riots in northern and southern cities as white residents react to demographic change. — [Great Migration](../articles/gilded-age-and-progressive-era/great-migration.md) |
@@ -1565,11 +1579,13 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1919-06-04 | The Senate passes the amendment 56 to 25, sending it to the states. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
 | 1919-06-10 | Wisconsin becomes the first state to ratify. — [Women's suffrage movement](../articles/gilded-age-and-progressive-era/womens-suffrage-movement.md) |
 | 1919-06-10 | Wisconsin, Illinois and Michigan ratify; Wisconsin is counted as the first state. — [Nineteenth Amendment](../articles/democracy-and-elections/nineteenth-amendment.md) |
+| 1919-06-28 | The Treaty of Versailles is signed; the U.S. Senate later refuses to ratify it. — [World War I](../articles/depression-and-world-war/world-war-i.md) |
 | 1919-07-03 | Missouri ratifies the Nineteenth Amendment, the eleventh state to do so. — [Minor v. Happersett](../articles/rights-and-law/minor-v-happersett.md) |
 | 1920 | During the 1920s about 810,000 Black southerners leave the region, including 260,000 Georgians. — [Great Migration](../articles/gilded-age-and-progressive-era/great-migration.md) |
 | 1920 | Mamie Smith records "Crazy Blues," the first commercial vaudeville blues record by a Black vocalist. — [Blues](../articles/culture-and-arts/blues.md) |
 | 1920 | The census shows a shift to cities; Congress fails to reapportion for the only time. — [Census and apportionment](../articles/democracy-and-elections/census-and-apportionment.md) |
 | 1920-01-27 | Wyoming ratifies the Nineteenth Amendment. — [Wyoming](../articles/states-and-territories/wyoming.md) |
+| 1920-03-19 | The Senate's final vote on the Treaty of Versailles falls seven votes short of ratification. — [World War I](../articles/depression-and-world-war/world-war-i.md) |
 | 1920-08 | Ratification by 36 states makes the Nineteenth Amendment part of the Constitution. — [Minor v. Happersett](../articles/rights-and-law/minor-v-happersett.md) |
 | 1920-08-18 | **[Nineteenth Amendment](../articles/democracy-and-elections/nineteenth-amendment.md)** (Law) |
 | 1920-08-18 | Tennessee becomes the 36th state to ratify the Nineteenth Amendment, the same year national Prohibition under the Eighteenth Amendment takes effect. — [Progressive Era](../articles/gilded-age-and-progressive-era/progressive-era.md) |
@@ -1582,6 +1598,7 @@ Every dated article (bold, with its span) and every timeline entry in the graph,
 | 1921 | Becomes secretary of commerce under Warren Harding, a post he keeps under Calvin Coolidge. — [Herbert Hoover](../articles/presidents-and-founders/herbert-hoover.md) |
 | 1921-08 | Stricken with polio at Campobello, New Brunswick; he never again walks unaided. — [Franklin D. Roosevelt](../articles/presidents-and-founders/franklin-d-roosevelt.md) |
 | 1921-08 | The Dow Jones Industrial Average stands at 63. — [Stock market crash of 1929](../articles/economy-and-work/stock-market-crash-of-1929.md) |
+| 1921-08-25 | The United States signs a separate peace, the Treaty of Berlin, with Germany. — [World War I](../articles/depression-and-world-war/world-war-i.md) |
 | 1922 | Kid Ory's band records in California, the first recording by a Black New Orleans jazz band; Louis Armstrong joins King Oliver's Creole Jazz Band in Chicago. — [Jazz](../articles/culture-and-arts/jazz.md) |
 | 1922 | Producers form the Motion Picture Producers and Distributors of America under Will H. Hays to head off government censorship through self-regulation. — [Hollywood](../articles/culture-and-arts/hollywood.md) |
 | 1922 | Reclamation surveyors J. G. Tierney and Harold Connelly drown in the Colorado River while studying possible dam sites. — [Hoover Dam](../articles/regions-cities-and-landmarks/hoover-dam.md) |

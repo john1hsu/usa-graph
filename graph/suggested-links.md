@@ -20,12 +20,12 @@ Pairs of written nodes that share many neighbours but are not yet connected (Ada
 | 3.23 | `us:cherokee-nation-v-georgia` | `us:dawes-act` | `us:federal-indian-law`, `us:federal-trust-responsibility`, `us:indian-removal-act`, `us:native-americans`, `us:tribal-sovereignty` |
 | 3.19 | `us:declaration-of-independence` | `us:treaty-of-paris-1783` | `us:american-revolutionary-war`, `us:articles-of-confederation`, `us:benjamin-franklin`, `us:founding-documents-of-the-united-states`, `us:second-continental-congress` |
 | 3.15 | `us:affordable-care-act` | `us:social-security-act` | `us:medicaid`, `us:medicare`, `us:united-states-congress` |
+| 3.13 | `us:african-americans` | `us:native-americans` | `us:2020-united-states-census`, `us:chesapeake-bay`, `us:lewis-and-clark-expedition`, `us:new-deal`, `us:racial-and-ethnic-groups-in-the-united-states` |
 | 3.07 | `us:constitutional-convention` | `us:thomas-jefferson` | `us:benjamin-franklin`, `us:bill-of-rights`, `us:census-and-apportionment`, `us:declaration-of-independence`, `us:electoral-college` |
 | 3.01 | `us:chunkey` | `us:indian-removal-act` | `us:cahokia`, `us:cherokee-nation`, `us:chickasaw-nation`, `us:native-americans` |
 | 2.96 | `us:abolitionism` | `us:pennsylvania` | `us:benjamin-franklin`, `us:harriet-tubman`, `us:liberty-bell`, `us:pennsylvania-gradual-abolition-act`, `us:quakers` |
 | 2.96 | `us:native-americans` | `us:united-states-constitution` | `us:2020-united-states-census`, `us:census-and-apportionment`, `us:cherokee-nation-v-georgia`, `us:haudenosaunee`, `us:louisiana-purchase` |
 | 2.94 | `us:house-of-representatives` | `us:slavery-in-the-united-states` | `us:abraham-lincoln`, `us:census-and-apportionment`, `us:electoral-college`, `us:james-madison`, `us:john-marshall` |
-| 2.94 | `us:martin-luther-king-jr` | `us:racial-segregation-in-the-united-states` | `us:african-american-history`, `us:african-americans`, `us:brown-v-board-of-education`, `us:civil-rights-act-of-1964`, `us:civil-rights-movement` |
-| 2.87 | `us:chinese-americans` | `us:native-americans` | `us:2020-united-states-census`, `us:california`, `us:california-gold-rush`, `us:immigration-to-the-united-states`, `us:racial-and-ethnic-groups-in-the-united-states` |
-| 2.82 | `us:african-americans` | `us:native-americans` | `us:2020-united-states-census`, `us:chesapeake-bay`, `us:lewis-and-clark-expedition`, `us:new-deal`, `us:racial-and-ethnic-groups-in-the-united-states` |
+| 2.93 | `us:martin-luther-king-jr` | `us:racial-segregation-in-the-united-states` | `us:african-american-history`, `us:african-americans`, `us:brown-v-board-of-education`, `us:civil-rights-act-of-1964`, `us:civil-rights-movement` |
+| 2.86 | `us:chinese-americans` | `us:native-americans` | `us:2020-united-states-census`, `us:california`, `us:california-gold-rush`, `us:immigration-to-the-united-states`, `us:racial-and-ethnic-groups-in-the-united-states` |
 | 2.82 | `us:george-washington` | `us:james-madison` | `us:alexander-hamilton`, `us:articles-of-confederation`, `us:bill-of-rights`, `us:constitutional-convention`, `us:presidency-of-the-united-states` |
